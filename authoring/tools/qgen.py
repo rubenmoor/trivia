@@ -1075,6 +1075,17 @@ def retire(bundle, sub, slots, skipped):
     progress.detail(f"  {sub}: retired {', '.join(why)}")
 
 
+def retire_overlap(q, reason):
+    """A draft dropped for overlap retires its concept, so top-ups don't draw it again (decision 841)."""
+    bundle, sub = q.get("bundle", "base"), q["subcategory"]
+    lst = concepts.load(bundle, sub)
+    for c in (lst or {"concepts": []})["concepts"]:
+        if c["name"] == q.get("concept") and not c.get("retired"):
+            c["retired"] = reason
+            concepts.save(bundle, sub, lst)
+            return
+
+
 def option_key(text):
     """norm(), or the casefolded text where norm() drops everything (punctuation only)."""
     text = re.sub(r"(?<![\w)])[-−–]\s?(?=\d)", "neg ", text)  # "-100" ≠ "100"
@@ -1461,6 +1472,7 @@ def cmd_merge(args):
                     other = r.get("overlap_with") or "?"
                     p = by_id.get(other)
                     reason = f"overlap like {ids.get(other, other)}" + (f": {p['question']} → {p['answer']}" if p else "")
+                    retire_overlap(q, reason)
                 elif any(r.get(k, 5) < 4 for k in HARD_CRITERIA):
                     reason = "hard fail: " + ", ".join(f"{k} {r.get(k, '-')}" for k in HARD_CRITERIA)
                 elif c and c["verdict"] == "wrong": reason = f"fact-check wrong: {c['problem']}"

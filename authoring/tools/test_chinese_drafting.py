@@ -169,6 +169,13 @@ class Overlap(Fixture):
         cands = qgen.overlap_candidates(draft, qgen.as_locale(self.data(), "en"), {}, "en")
         self.assertIn("q-0002", [p.get("of", p)["id"] for p, _, _ in cands])
 
+    def test_overlap_dropped_concept_is_not_drawn_again(self):
+        draft = {"concept": "Carrot", "subcategory": REUSED, "bundle": "base"}
+        qgen.retire_overlap(draft, "overlap like q-0009")
+        lst = concepts.load("base", REUSED)
+        self.assertEqual([c["name"] for c in concepts.unused(lst, {})], ["Potato"])
+        self.assertEqual(lst["concepts"][0]["retired"], "overlap like q-0009")
+
     def test_already_asked_sees_the_copy(self):
         concepts.save(B, REUSED, {"subcategory": REUSED, "facets": ["Roots"], "axis_fit": FIT,
                                   "concepts": [{"name": "Carrot", "facet": "Roots", "known_at": 4}]})
