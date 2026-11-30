@@ -90,7 +90,8 @@
     {
       "name": "Venera 9",
       "facet": "Sputnik and Soviet firsts",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Mars 3",
@@ -190,7 +191,8 @@
     {
       "name": "Pham Tuan",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "overlap like q-28383: Vladimír Remek of Czechoslovakia flew in 1978, Pham Tuan of Vietnam became the first Asian in space in 1980, and India's Rakesh Sharma flew in 1984. Which Soviet programme flew them? → Interkosmos"
     },
     {
       "name": "Chris Hadfield",
@@ -205,7 +207,8 @@
     {
       "name": "Mercury Seven",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Apollo program",
@@ -295,7 +298,8 @@
     {
       "name": "Pushinka",
       "facet": "Animals in early spaceflight",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Ham the chimpanzee",
@@ -305,7 +309,8 @@
     {
       "name": "Enos the chimpanzee",
       "facet": "Animals in early spaceflight",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Albert II",
@@ -330,7 +335,8 @@
     {
       "name": "Able and Baker",
       "facet": "Animals in early spaceflight",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Arabella the spider",
@@ -390,7 +396,8 @@
     {
       "name": "Energia",
       "facet": "Rockets and launch sites",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Falcon 9",
@@ -430,12 +437,14 @@
     {
       "name": "Plesetsk Cosmodrome",
       "facet": "Rockets and launch sites",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "unaskable: Plesetsk is a Soviet/Russian military launch site with no link to China. A chinese-base player cannot reach it through Chinese schooling or everyday knowledge, and non-Chinese world-spaceflight facts belong in base. A difficulty-15 version would only test memorised trivia, outside this bundle."
     },
     {
       "name": "Vostochny Cosmodrome",
       "facet": "Rockets and launch sites",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Robert Goddard",
@@ -605,7 +614,8 @@
     {
       "name": "STS-1",
       "facet": "Space Shuttle era",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Shuttle external tank",
@@ -635,7 +645,8 @@
     {
       "name": "Spacelab",
       "facet": "Space Shuttle era",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Hubble servicing missions",
@@ -720,7 +731,8 @@
     {
       "name": "Shuttle–Mir program",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Point Nemo",
@@ -835,7 +847,8 @@
     {
       "name": "Explorer 1",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Vanguard TV3",
@@ -945,7 +958,8 @@
     {
       "name": "Apollo 11 lunar plaque",
       "facet": "Famous words, photos and moments",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Moon landing TV broadcast",
@@ -970,7 +984,8 @@
     {
       "name": "“Chaika” call sign",
       "facet": "Famous words, photos and moments",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Overview effect",
@@ -980,7 +995,8 @@
     {
       "name": "Space Oddity on the ISS",
       "facet": "Famous words, photos and moments",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "First spacewalk photo",

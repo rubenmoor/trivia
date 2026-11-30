@@ -375,7 +375,8 @@
     {
       "name": "Dawn Fraser",
       "facet": "World swimming legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Eric Moussambani",
@@ -405,22 +406,26 @@
     {
       "name": "Krisztina Egerszegi",
       "facet": "World swimming legends",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "Dara Torres",
       "facet": "World swimming legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Alexander Popov",
       "facet": "World swimming legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Pieter van den Hoogenband",
       "facet": "World swimming legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Emma McKeon",
@@ -440,7 +445,8 @@
     {
       "name": "Duke Kahanamoku",
       "facet": "World swimming legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Park Tae-hwan",
@@ -450,7 +456,8 @@
     {
       "name": "Rikako Ikee",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "1896 Athens Olympics",
@@ -465,17 +472,20 @@
     {
       "name": "Melbourne 1956 Olympics",
       "facet": "Olympic and world championship history",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Munich 1972 Olympics",
       "facet": "Olympic and world championship history",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Stockholm 1912 Olympics",
       "facet": "Olympic and world championship history",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "World Aquatics Championships",
@@ -495,7 +505,8 @@
     {
       "name": "Gwangju 2019 World Aquatics Championships",
       "facet": "Olympic and world championship history",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Doha 2024 World Aquatics Championships",
@@ -505,7 +516,8 @@
     {
       "name": "Supersuit ban",
       "facet": "Olympic and world championship history",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Olympic podium",
@@ -545,17 +557,20 @@
     {
       "name": "Matthew Webb",
       "facet": "Open water and long-distance swims",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Gertrude Ederle",
       "facet": "Open water and long-distance swims",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "Diana Nyad",
       "facet": "Open water and long-distance swims",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Strait of Gibraltar",
@@ -570,7 +585,8 @@
     {
       "name": "Bosphorus Cross-Continental Swim",
       "facet": "Open water and long-distance swims",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Ice swimming",
@@ -580,27 +596,32 @@
     {
       "name": "Ocean's Seven",
       "facet": "Open water and long-distance swims",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "unaskable: Ocean's Seven isn't part of what Chinese families know from school or daily life, and I can't confirm any Chinese swimmer who has finished it. Every option also needs a photo or video of the swim as essential media, and free media sources are unlikely to have clear footage. Any question would be obscure trivia from outside the bundle's world."
     },
     {
       "name": "Lewis Pugh",
       "facet": "Open water and long-distance swims",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "unaskable: Lewis Pugh is a British–South African open-water swimmer with no link to Chinese schooling or everyday knowledge, so he falls outside chinese-base. Every option also needs a photo or video as part of the question, and a photo or clip of him swimming in cold water wouldn't help a Chinese family work out a person or a year. Any version would be a pure memory test about someone the players have never heard of."
     },
     {
       "name": "Lynne Cox",
       "facet": "Open water and long-distance swims",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "Tsugaru Strait",
       "facet": "Open water and long-distance swims",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: The Tsugaru Strait (Japan, part of the Oceans Seven swims) has no clear link to Chinese schooling or everyday knowledge, so it falls outside the chinese-base bundle. All three options also need essential photo or video media, and a strait cannot be recognised from a photo or clip. Its swimmers and swim dates are too obscure to make fair options."
     },
     {
       "name": "Cook Strait",
       "facet": "Open water and long-distance swims",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: Cook Strait swims (Barrie Devenport 1962, Lynne Cox 1975) have no link to Chinese schooling or everyday knowledge, and I know of no Chinese swimmer whose crossing is clearly linked to it. A who/sequence question with an essential photo or video would be pure trivia with no China angle, so it doesn't fit chinese-base."
     },
     {
       "name": "Lifeguard",
@@ -730,7 +751,8 @@
     {
       "name": "Swimmer's shoulder",
       "facet": "Swimming body and training",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Shaving down",
@@ -740,7 +762,8 @@
     {
       "name": "Tapering",
       "facet": "Swimming body and training",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Interval training",
@@ -830,7 +853,8 @@
     {
       "name": "Chinese Swimming Association",
       "facet": "Swimming in Chinese culture and history",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "unaskable: Every option needs a photo or video as part of the question, and no free photo or clip clearly shows the Chinese Swimming Association, a governing body. I'm also not sure of facts like its founding year or who led it, so I can't write a fair question at difficulty 15."
     },
     {
       "name": "10 m platform",
@@ -865,7 +889,8 @@
     {
       "name": "Eggbeater kick",
       "facet": "Diving and artistic swimming",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "High diving",
