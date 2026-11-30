@@ -336,7 +336,8 @@
     {
       "name": "Chu River and Han border",
       "facet": "Chu–Han contention heroes",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-28023: The words in the middle of this Chinese chess board recall the war between Xiang Yu (项羽) and which rival? → Liu Bang (刘邦)"
     },
     {
       "name": "Three visits to the thatched cottage: Liu Bei",
@@ -371,7 +372,8 @@
     {
       "name": "Speak of Cao Cao and Cao Cao arrives",
       "facet": "Three Kingdoms idioms",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "used_up: The pool already asks who the saying 说曹操，曹操到 is about (Cao Cao, in a riddle that quotes it), and the 'who' option would repeat that fact. The place options would need facts like Cao Cao's capital (Xuchang) or kingdom (Wei). Those are far too hard for difficulty 2–3, or the pool already has them (Wei, and the three kingdoms' names). No new fact at this level is left for this saying."
     },
     {
       "name": "Quenching thirst by thinking of plums: Cao Cao",
@@ -506,7 +508,8 @@
     {
       "name": "Among three walking, one is my teacher",
       "facet": "Confucius and his disciples",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "overlap like q-2268: About 2,500 years ago, this teacher said “Do not do to others what you do not want done to yourself.” Who is he? → Confucius"
     },
     {
       "name": "Not ashamed to ask: Kong Wenzi",
@@ -637,7 +640,8 @@
     {
       "name": "Grinding an iron rod into a needle: Li Bai",
       "facet": "Hard-working scholars' stories",
-      "known_at": 4
+      "known_at": 4,
+      "retired": "overlap like q-26273: You're reciting 床前明月光 (chuáng qián míng yuè guāng) at bedtime, like millions of Chinese children. In which dynasty was this poem written? → Tang dynasty"
     },
     {
       "name": "Books hung on the ox horns: Li Mi",
@@ -672,7 +676,8 @@
     {
       "name": "The character “early” carved on the desk: Lu Xun",
       "facet": "Hard-working scholars' stories",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "used_up: The pool already asks what the carved character meant (early) and names Sanwei Study. The only other fact these moves allow is the place: the school repeats the earlier question, and the city (Shaoxing) is about difficulty 5, above the 2–3 range. An odd-one-out about the desk story would be forced."
     },
     {
       "name": "Studying by the temple lamp: Wang Mian",

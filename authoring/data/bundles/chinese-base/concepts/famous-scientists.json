@@ -686,7 +686,8 @@
     {
       "name": "Seven Bridges of Königsberg",
       "facet": "Great mathematicians",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "overlap like q-0814: Una ciudad de Prusia tenía siete puentes y nadie lograba cruzarlos todos pasando una sola vez por cada uno. En 1736 yo demostré que era imposible. ¿Quién soy? → Leonhard Euler"
     },
     {
       "name": "Emmy Noether",

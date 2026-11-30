@@ -875,7 +875,8 @@
     {
       "name": "La Quebrada cliff divers",
       "facet": "Diving and artistic swimming",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: La Quebrada (Acapulco, Mexico) is an Americas topic, and the chinese-base bundle needs questions a Chinese family can answer without any link to Europe or the Americas. The two strong facts (the 35 m height and timing the jump to the wave) are already asked. None of the three options works here either: a photo would only show a generic cliff dive, an odd-one-out about divers' names would rest on obscure trivia, and that does not make a fair difficulty 15."
     },
     {
       "name": "Diving judges",
@@ -885,7 +886,8 @@
     {
       "name": "Esther Williams",
       "facet": "Diving and artistic swimming",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "unaskable: Esther Williams is an American swimmer and Hollywood 'aqua musical' star; any question needs American film history, so it falls outside the chinese-base bundle, which must be answerable without a connection to the Americas. None of the three options fixes that."
     },
     {
       "name": "Dolphin",

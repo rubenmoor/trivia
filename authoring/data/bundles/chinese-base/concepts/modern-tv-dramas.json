@@ -216,7 +216,8 @@
     {
       "name": "Eternal Love",
       "facet": "Xianxia and fantasy romance",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "overlap like q-27741: In Eternal Love (三生三世十里桃花), Crown Prince Ye Hua (夜华) falls for the mortal Su Su, who is really Bai Qian. What is his true form? → A black dragon"
     },
     {
       "name": "Ashes of Love",
@@ -786,7 +787,8 @@
     {
       "name": "Fan Xian",
       "facet": "Famous characters and roles",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "used_up: His signature fact (reborn from the modern world, passing off Du Fu's poems as his own) is already asked twice; the language-lens options would only repeat it or become poetry questions not about Fan Xian, and nothing else reaches difficulty 2–3."
     },
     {
       "name": "Wei Yingluo",
@@ -801,17 +803,20 @@
     {
       "name": "Bai Qian",
       "facet": "Famous characters and roles",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-27741: In Eternal Love (三生三世十里桃花), Crown Prince Ye Hua (夜华) falls for the mortal Su Su, who is really Bai Qian. What is his true form? → A black dragon"
     },
     {
       "name": "Wei Wuxian",
       "facet": "Famous characters and roles",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-26308: The Untamed (陈情令) comes from a web novel by Mo Xiang Tong Xiu, whose hero Wei Wuxian is raised from the dead. Which novel is it? → 魔道祖师 (Mó Dào Zǔshī, “Grandmaster of Demonic Cultivation”)"
     },
     {
       "name": "Lan Wangji",
       "facet": "Famous characters and roles",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-28231: This star was born in Luoyang in 1997, races motorbikes and played Lan Wangji in The Untamed (陈情令). Who is he? → Wang Yibo (王一博)"
     },
     {
       "name": "Hua Qiangu",

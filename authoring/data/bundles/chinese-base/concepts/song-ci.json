@@ -838,12 +838,14 @@
     {
       "name": "Zongzi",
       "facet": "Festivals, seasons and occasions in poems",
-      "known_at": 2
+      "known_at": 2,
+      "retired": "overlap like q-27520: At which festival do Chinese families eat zongzi (粽子), pyramid-shaped parcels wrapped in bamboo leaves? → Dragon Boat Festival"
     },
     {
       "name": "Plum blossom",
       "facet": "Festivals, seasons and occasions in poems",
-      "known_at": 4
+      "known_at": 4,
+      "retired": "overlap like q-25738: Plum blossom flowers in the snow. With two plants that stay green all winter, it makes the “Three Friends of Winter” (岁寒三友). Which two? → Pine and bamboo"
     },
     {
       "name": "Ai Lian Shuo (爱莲说)",

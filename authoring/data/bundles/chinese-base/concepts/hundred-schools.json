@@ -320,7 +320,8 @@
     {
       "name": "Han Feizi (韩非子)",
       "facet": "Legalism and Han Feizi",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-25863: Long ago, a rabbit ran into a tree stump like this one, and a man caught it. He then stopped working and waited by the stump for more. What was his job? → Farmer"
     },
     {
       "name": "Legalism (法家)",
@@ -445,12 +446,14 @@
     {
       "name": "State of Qin (秦国)",
       "facet": "Shang Yang and Qin reforms",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "overlap like q-26420: I conquered six states. I made everyone use the same writing, the same coins and the same weights and measures. Who am I? → Qin Shi Huang"
     },
     {
       "name": "Qin unification of China",
       "facet": "Shang Yang and Qin reforms",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "overlap like q-26420: I conquered six states. I made everyone use the same writing, the same coins and the same weights and measures. Who am I? → Qin Shi Huang"
     },
     {
       "name": "Standard weights and measures (统一度量衡)",

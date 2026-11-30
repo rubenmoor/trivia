@@ -446,12 +446,14 @@
     {
       "name": "White Dragon Horse",
       "facet": "Xuanzang and Journey to the West",
-      "known_at": 3
+      "known_at": 3,
+      "retired": "overlap like q-26041: In the 1986 TV series “Journey to the West”, Tang Seng heads west with a monkey, a pig and a river ogre. Who else is in the team? → A white dragon horse"
     },
     {
       "name": "Golden Cudgel (如意金箍棒)",
       "facet": "Xuanzang and Journey to the West",
-      "known_at": 2
+      "known_at": 2,
+      "retired": "overlap like q-25815: I'm a kind monk who rides a white horse west to bring back holy books. A monkey, a pig and a quiet giant protect me. Who am I? → Tang Sanzang (唐三藏)"
     },
     {
       "name": "Great Tang Records on the Western Regions (大唐西域记)",

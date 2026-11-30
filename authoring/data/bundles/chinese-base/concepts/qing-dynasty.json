@@ -876,7 +876,8 @@
     {
       "name": "Peking opera",
       "facet": "Literature, books and arts",
-      "known_at": 2
+      "known_at": 2,
+      "retired": "overlap like q-27347: Look at this painted opera face (脸谱). The opera it belongs to is named after which city? → Beijing"
     },
     {
       "name": "Kunqu opera",

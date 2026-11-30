@@ -530,7 +530,8 @@
     {
       "name": "Naranjito",
       "facet": "Trophies, mascots and balls",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: Naranjito (Spain 1982 mascot) needs a Europe connection to answer; outside chinese-base. The record/place options don't fit a mascot, the photo option would need a trademarked mascot as essential media, and the pool already asks who he is."
     },
     {
       "name": "Spheriks",
@@ -725,7 +726,8 @@
     {
       "name": "Naismith Trophy",
       "facet": "FIBA Basketball World Cup",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: The Naismith Trophy gives no clean record/place question: most titles is a tie (USA and Yugoslavia, 5 each), most hosting is a tie (Argentina, Spain, the Philippines), and the photo/count option has nothing meaningful to count. It also has no China-centred hook for chinese-base."
     },
     {
       "name": "FIBA",
