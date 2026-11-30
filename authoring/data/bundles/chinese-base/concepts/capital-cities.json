@@ -196,7 +196,8 @@
     {
       "name": "Sri Jayawardenepura Kotte",
       "facet": "Southeast and South Asian capitals",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Malé",
@@ -531,7 +532,8 @@
     {
       "name": "Dodoma",
       "facet": "African capitals",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Antananarivo",
@@ -676,7 +678,8 @@
     {
       "name": "Apia",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Nuku'alofa",
@@ -687,22 +690,26 @@
     {
       "name": "Honiara",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Port Vila",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "Tarawa",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Majuro",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "unaskable: Majuro (capital of the Marshall Islands) has no link to Chinese schooling or everyday knowledge, so it doesn't fit the chinese-base bundle. Its only Chinese angle is the islands' ties with Taiwan, a contested political topic. None of the three options gives a fair question that is not a filler. The detail-photo option would need a recognisable landmark, and Majuro has none."
     },
     {
       "name": "Yaren",

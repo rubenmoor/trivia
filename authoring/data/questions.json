@@ -2203810,6 +2203810,3002 @@
       "bundle": "chinese-base",
       "locale": "en",
       "background": null
+    },
+    {
+      "id": "q-28448",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Blink twice, sneeze once, and the whole race is already over.",
+      "question": "At Barcelona 1992, Zhuang Yong won the women's 100 m freestyle, China's first Olympic swimming gold. About how long did her winning swim take?",
+      "answer": "About 55 seconds",
+      "wrong_answers": [
+        "About 49 seconds",
+        "About 62 seconds",
+        "About 70 seconds"
+      ],
+      "hints": [
+        "Today's best men swim this distance in under 47 seconds.",
+        "The women's world record at the time was a little under 55 seconds.",
+        "Her Olympic record time was just over 54 and a half seconds."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "swimming pool lanes",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APublic_Swimming_Pool_in_Melbourne_VIC_Australia.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg/3840px-Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "KeepActive Australia from Melbourne, VIC, Australia · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KeepActive Australia from Melbourne, VIC, Australia",
+        "author_url": "https://keepactive.com.au/",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Zhuang Yong swam 54.64 seconds, an Olympic record, and beat American star Jenny Thompson by 0.2 seconds.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Zhuang Yong",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "Facts check out: 54.64 s Olympic record, Jenny Thompson 54.84 s, world record then 54.48 s. It's a fair estimate question that you can reason towards (100 m freestyle takes roughly 50 s), so it is easier than 14. Most adults who follow sport can get it, so about 12. It's a dry number guess with little to enjoy in getting it right. The 'pop_culture' lens doesn't fit. Hint 2 nearly gives the answer away, but that is allowed."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-114",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28449",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "China's rockets changed their diet, and the new menu is a lot less poisonous.",
+      "question": "Older Long March rockets burned toxic hydrazine-type fuel. The newer YF-100 engine, first flown in 2015, switched to what?",
+      "answer": "Kerosene and liquid oxygen",
+      "wrong_answers": [
+        "Liquid hydrogen and liquid oxygen",
+        "Methane and liquid oxygen",
+        "Solid rubber-based propellant"
+      ],
+      "hints": [
+        "The change made launches cleaner and cheaper than with the old fuel.",
+        "One half of the mix is close to what burns in jet airliners.",
+        "A refined oil product, plus a super-cold gas taken from the air."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Long March 2F rocket",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShenzhou_13_roll_out.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Shenzhou_13_roll_out.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "China News Service · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "China News Service",
+        "author_url": "https://en.wikipedia.org/wiki/en:China_News_Service",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Each Long March 5 carries eight YF-100 engines, two on each of its four side boosters.",
+      "subcategory": "crewed-spaceflight",
+      "style": null,
+      "concept": "YF-100 engine",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "popular_science"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 5,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out: YF-100 burns kerosene and LOX and first flew on Long March 6 in 2015, and Long March 5 has 8 YF-100s on its boosters. The distractors are strong, since hydrogen is used in the Long March 5 core and methane in Zhuque-2. A rocket fan might note that newer engines also use hydrogen, but the question clearly says YF-100. Hint 2 (jet airliner fuel) is already very strong. The question is a bit dry and technical. Difficulty 13–14 fits."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-115",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28450",
+      "status": "approved",
+      "difficulty": 7,
+      "description": "Everyone in the palace stays out of her way, and so does the palace cat.",
+      "question": "I'm the proudest beauty at court in the drama Empresses in the Palace (甄嬛传). My family name is Nian (年), and my big brother is a mighty general. Who am I?",
+      "answer": "Consort Hua (华妃)",
+      "wrong_answers": [
+        "Zhen Huan (甄嬛)",
+        "Empress Yixiu (宜修)",
+        "Shen Meizhuang (沈眉庄)"
+      ],
+      "hints": [
+        "At the start of the story, I am the emperor's favorite, and I make life very hard for the new girls.",
+        "My full name is Nian Shilan (年世兰), and Jiang Xin (蒋欣) plays me.",
+        "I live in Yikun Palace (翊坤宫), and my title is one character followed by “consort” (妃)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Forbidden City palace courtyard",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALong_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Long_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg/3840px-Long_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Daniel Case · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Daniel Case",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daniel_Case",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Consort Hua's brother in the drama is based on the real Qing general Nian Gengyao (年羹尧), who served the Yongzheng Emperor.",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Consort Hua (华妃)",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 7,
+        "notes": "The facts check out: Nian Shilan is played by Jiang Xin, she lives in Yikun Palace, and her brother is based on Nian Gengyao. The question itself names the Nian family, so fans get it straight away. That's fair, but it makes the question a bit easy for anyone who has watched the drama, which is a huge hit and full of memes in China. Hint 3 almost gives the answer, which is allowed. The distractors are the other main women in the drama, so they're plausible. A safe illustrative palace image would also have worked instead of the decorative one. No real overlap: q-27544 asks about the emperor's reign, not this character."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-115",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28451",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Four launches, four explosions, zero moonwalks: time for a new plan.",
+      "question": "The Soviet N1 Moon rocket failed all four of its launches and was dropped in the 1970s. Which giant Soviet rocket was built next?",
+      "answer": "Energia",
+      "wrong_answers": [
+        "Proton",
+        "Angara",
+        "Vostok"
+      ],
+      "hints": [
+        "It flew only twice, in 1987 and 1988.",
+        "Its second flight carried the Buran spaceplane into orbit.",
+        "Its name means “energy” in Russian."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "N1 Moon rocket",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AN1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "National Reconnaissance Office · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "National Reconnaissance Office",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NRO"
+        ]
+      },
+      "fun_fact": "Energia could lift about 100 tonnes into orbit, but the Soviet Union broke up before it could fly a third time.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Soviet crewed Moon program",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "Bundle misfit: this is pure Soviet space history with no Chinese angle, so it belongs in base, not chinese-base, and a Chinese family has no special access to it. The facts are right (N1's 4 failures, Energia's flights in 1987/1988, about 100 t to orbit). “Broke up before a third flight” is simplified, since the programme was formally ended in 1993. “Built next” is a little loose because Proton also existed, but an expert can tell the options apart. Dry trivia for specialists."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-115",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "Bundle misfit: this is pure Soviet space history with no Chinese angle, so it breaks the chinese-base rule, which wants China-centred knowledge a Chinese family meets at home or at school. It could only be moved to base, where it would be a very dry difficulty-15 item. Hint 3 also leans on what the Russian name means.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28452",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "It drinks the coldest drinks in the world and still gets fired up.",
+      "question": "The YF-77, China's first big hydrogen-oxygen rocket engine, powers the core stage of the Long March 5. In which year did it first fly?",
+      "answer": "2016",
+      "wrong_answers": [
+        "2008",
+        "2012",
+        "2020"
+      ],
+      "hints": [
+        "It was in the 2010s.",
+        "Tiangong-2 went into orbit that same year, and Shenzhou 11 flew up to it.",
+        "The new Wenchang (文昌) launch site on Hainan had its very first launch in June of that year, a few months earlier."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "rocket engine test firing",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALatitude_Navier_engine_firing_test_at_SaxaVord_Spaceport_1.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Latitude_Navier_engine_firing_test_at_SaxaVord_Spaceport_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Latitude · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Latitude",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "A Long March 5 core stage has two YF-77 engines, burning liquid hydrogen at about −253 °C.",
+      "subcategory": "crewed-spaceflight",
+      "style": null,
+      "concept": "YF-77 engine",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "time",
+        "lens": "science_news"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out: Long March 5 first flew on 3 November 2016, Tiangong-2 and Shenzhou 11 went up in 2016, and Wenchang's first launch was in June 2016. But the question is just the date of an engine's first flight. The house style warns against making a question hard with a minor date. Many Chinese adults know Long March 5 (胖五) and could link it to 2016 through Tiangong-2, so 15 is too high. It also reads like a dry test, and the question asks about the engine while really meaning the rocket's first launch."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-116",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28453",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "Guizhou's mountains are holding something very big in their lap.",
+      "question": "In a round valley in Guizhou's hills sits a giant bowl of metal panels, 500 m (1,640 ft) wide, the biggest of its kind in the world. What is it?",
+      "answer": "A telescope",
+      "wrong_answers": [
+        "A dam",
+        "A stadium",
+        "A solar farm"
+      ],
+      "hints": [
+        "It works best when everyone nearby turns off their phones.",
+        "Scientists use it to find far-away stars and other objects in space.",
+        "Its nickname is 中国天眼 (Zhōngguó Tiānyǎn, “China's Sky Eye”)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Guizhou karst mountains",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWater_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Water_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg/3840px-Water_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Basile Morin",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Basile_Morin",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "FAST's dish is made of about 4,450 triangular panels, and it covers about the area of 30 football fields.",
+      "subcategory": "mega-projects",
+      "style": null,
+      "concept": "FAST telescope",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 4,
+        "notes": "The facts check out: FAST in Guizhou, 500 m, about 4,450 panels, and a radio-quiet zone where phones are restricted. Chinese children widely know “Sky Eye” (天眼), so 4 fits. The question's “metal bowl… biggest of its kind” clue points fairly strongly to a dish. The solar-farm and stadium options are still plausible for kids, but a dam doesn't look like a bowl. The bundle voice asks for metric units, so “(1,640 ft)” isn't needed, though it does no harm. A decorative image is the right choice, since any picture of FAST would show the answer. None of the overlap candidates asks about FAST."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-116",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28454",
+      "status": "approved",
+      "difficulty": 13,
+      "description": "A desert famous for golden poplar trees has a very loud neighbor.",
+      "question": "China's oldest launch center sits in Ejin Banner (额济纳旗), Inner Mongolia. In which year was it founded?",
+      "answer": "1958",
+      "wrong_answers": [
+        "1949",
+        "1966",
+        "1975"
+      ],
+      "hints": [
+        "It was founded before China's first satellite went up in 1970.",
+        "It was founded within the first ten years of the People's Republic, while Soviet experts were still helping China.",
+        "It was founded in the same year the Great Leap Forward began."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Populus euphratica Ejina autumn",
+        "note": null,
+        "source_url": "https://www.flickr.com/photos/8552491@N07/6472744427",
+        "file_url": "https://live.staticflickr.com/7008/6472744427_55598e0329_b.jpg",
+        "credit": "Astro Zhang Yu · CC BY-SA 2.0 · Flickr via Openverse",
+        "provider": "openverse",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "author": "Astro Zhang Yu",
+        "author_url": "https://www.flickr.com/photos/8552491@N07",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Although it sits in Inner Mongolia, it is called the Jiuquan Satellite Launch Center, after the nearest big city in Gansu. Every crewed Shenzhou mission has launched from there.",
+      "subcategory": "crewed-spaceflight",
+      "style": null,
+      "concept": "Ejin Banner",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "time",
+        "lens": "science_news"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Jiuquan Satellite Launch Center was founded in 1958 (construction began in October 1958), so the answer is right. The fun fact is broadly fine, though Jiuquan city is quite far away (over 200 km). The question asks for an exact founding year, which is close to a minor date. A Chinese adult can only work it out from the Soviet-aid era, so it is fairly dry, closer to 14 and borderline on the 'minor date' rule. Hint 2 already rules out 1966 and 1975, leaving 1949 vs 1958."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-117",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Changed the UK spellings to US ones (“centre” to “center”, “neighbour” to “neighbor”), as the final reviewer asked; the chinese-base voice sets no spelling of its own, so US spelling applies.",
+        "previous": {
+          "description": "A desert famous for golden poplar trees has a very loud neighbour.",
+          "question": "China's oldest launch centre sits in Ejin Banner (额济纳旗), Inner Mongolia. In which year was it founded?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28455",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "A Beijing building that saw more happy shouting in 2008 than any birthday party ever.",
+      "question": "More world records were broken in this building than anywhere else at the 2008 Beijing Olympics. Its walls are made of puffy plastic cushions. What is it called?",
+      "answer": "Water Cube (水立方)",
+      "wrong_answers": [
+        "Bird's Nest (鸟巢)",
+        "Ice Ribbon (冰丝带)",
+        "Giant Egg (巨蛋)"
+      ],
+      "hints": [
+        "It stands in Beijing's Olympic Park, next to another famous stadium.",
+        "Michael Phelps won eight gold medals inside it.",
+        "Its name contains the thing you swim in."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Olympic rings sculpture",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOlympic_Rings_-_geograph.org.uk_-_3074642.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Olympic_Rings_-_geograph.org.uk_-_3074642.jpg/3840px-Olympic_Rings_-_geograph.org.uk_-_3074642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Colin Smith · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Colin Smith",
+        "author_url": "https://www.geograph.org.uk/profile/3972",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "For the 2022 Winter Olympics, the pool was covered with ice and it became the “Ice Cube” (冰立方) for curling.",
+      "subcategory": "mega-projects",
+      "style": null,
+      "concept": "National Aquatics Center",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "The facts are right: 25 swimming world records were set there, the walls are ETFE cushions, and it was used as the Ice Cube for curling in 2022. Chinese children widely know 水立方 and 鸟巢, so the difficulty could be 3. The decorative query 'Olympic rings sculpture' might return photos from Beijing Olympic Park that show the Bird's Nest or the Water Cube. A safe illustrative image, such as swimming pool lanes, would work better than a decorative one."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-117",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28456",
+      "status": "approved",
+      "difficulty": 5,
+      "description": "Why say a small word like “I” when you can name a whole building after yourself?",
+      "question": "In palace dramas, every consort must come to greet me each morning, and I call myself 本宫 (běn gōng, “this palace”). Who am I?",
+      "answer": "The empress",
+      "wrong_answers": [
+        "The emperor",
+        "The crown prince",
+        "A noble consort (贵妃)"
+      ],
+      "hints": [
+        "The emperor uses a different word for himself: 朕 (zhèn).",
+        "Servants call me 娘娘 (niángniang), and I am the head of the inner palace.",
+        "I'm the emperor's principal wife."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Forbidden City palace hall",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APalace_of_Heavenly_Purity_%2820220218132818%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Palace_of_Heavenly_Purity_%2820220218132818%29.jpg/3840px-Palace_of_Heavenly_Purity_%2820220218132818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "N509FZ",
+        "author_url": "https://commons.wikimedia.org/wiki/User:N509FZ",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "In palace dramas like Empresses in the Palace (甄嬛传), high-ranking consorts (妃 and above) may also say 本宫; lower-ranked ones call themselves 嫔妾 (pín qiè).",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Bengong (本宫)",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 6,
+        "notes": "In dramas, 本宫 is also used by the crown prince (东宫) and by high consorts. Two of the wrong options can therefore also 'call themselves 本宫'. Only the morning-greeting clue makes the empress unique, so this rests on one clue. The fun fact admits the overlap. The question is related to q-28390 (the Empress in Empresses in the Palace), but that asks a different fact. Kids may not know palace-drama terms; 6 is a better estimate."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-117",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28457",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Barcelona is famous for Gaudí, but in 1992 the artists everyone watched were in the pool.",
+      "question": "At Barcelona 1992, Qian Hong won the women's 100 m butterfly. How many swimming gold medals did China's women win at those Games?",
+      "answer": "4",
+      "wrong_answers": [
+        "2",
+        "3",
+        "5"
+      ],
+      "hints": [
+        "Qian Hong wasn't China's only female swimming champion in Barcelona.",
+        "Zhuang Yong also won gold, in the 100 m freestyle.",
+        "Yang Wenyi won the 50 m freestyle, and Lin Li won the 200 m individual medley."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Bernat Picornell swimming pool",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg/3840px-210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Enric · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Enric",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Enric",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Yang Wenyi set a new world record when she won the 50 m freestyle final in Barcelona.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Qian Hong",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 2,
+        "description": 3,
+        "difficulty_estimate": 14,
+        "notes": "The facts are correct: Zhuang Yong, Qian Hong, Yang Wenyi (world record in the 50 m freestyle) and Lin Li won 4 golds. But the question is a dry count of medals, which is close to the 'exact count nobody could reason towards' kind of question. Only swimming fans could know it, though some Chinese adults remember the 'golden flowers' era. The hints simply list the winners one by one until you can add them up. The description is a mild joke and only weakly funny."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-118",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28458",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Geographers love sorting cities into boxes, and this box has a surprisingly fancy label.",
+      "question": "Bangkok, shown here, is far bigger than any other city in Thailand. What do geographers call a city like this?",
+      "answer": "Primate city",
+      "wrong_answers": [
+        "Satellite city",
+        "Garden city",
+        "Edge city"
+      ],
+      "hints": [
+        "The term is about size and rank within one country, not about the city's age or design.",
+        "An American geographer, Mark Jefferson, named it in 1939.",
+        "Other textbook examples are Paris in France and Lima in Peru."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Bangkok skyline",
+        "note": "A clear photo of the Bangkok skyline with the Chao Phraya River; no visible signs or text naming the city type.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABangkok_skytrain_sunset.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bangkok_skytrain_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "User:Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "User:Diliff",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Diliff",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Mark Jefferson, who coined the term in 1939, argued that a country's largest city tends to be far more than twice the size of its second city.",
+      "subcategory": "capital-cities",
+      "style": null,
+      "concept": "Primate city",
+      "axes": {
+        "move": "identify",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "group",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 13,
+        "notes": "The facts are right: Bangkok is the textbook primate city, and Mark Jefferson coined the term in 1939. The fun fact simplifies his claim a little. The question doesn't fit chinese-base well. Its subject is Thailand plus a general geography term, which the bundle rule says belongs in base. Chinese high-school geography does cover 首位城市 a bit, which helps. The term-definition format is fairly dry. The description is a full sentence but not very funny. Media is marked essential, but the photo isn't needed to answer, so it should be illustrative. Hint 3's gloss, “first-place city”, comes very close to the answer, which is allowed."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-119",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Hint 3 gave the Chinese term, which is the answer word for word in the zh versions; it now names other textbook examples instead.",
+        "previous": {
+          "hints": [
+            "The term is about size and rank within one country, not about the city's age or design.",
+            "An American geographer, Mark Jefferson, named it in 1939.",
+            "In Chinese geography it is called 首位城市 (shǒuwèi chéngshì), the “first-place city”."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28459",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Before search engines, an emperor simply ordered every remedy he could find to be put into one very, very heavy book.",
+      "question": "Emperor Huizong of Song, famous for painting birds and flowers, ordered the medical encyclopedia Shengji Zonglu (圣济总录). How many volumes (卷) does it have?",
+      "answer": "200",
+      "wrong_answers": [
+        "52",
+        "120",
+        "500"
+      ],
+      "hints": [
+        "It is a round number.",
+        "It is one of the largest medical works of the Song dynasty, far longer than most herbals of its time.",
+        "Its nearly 20,000 prescriptions work out to about 100 per volume."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Huizong Auspicious Cranes painting",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAuspicious_Cranes.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Auspicious_Cranes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Emperor Huizong of Song · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Emperor Huizong of Song",
+        "author_url": "https://en.wikipedia.org/wiki/en:Emperor_Huizong_of_Song",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-auto-expired"
+        ]
+      },
+      "fun_fact": "The book was finished in Kaifeng about ten years before the Jin army took the city in 1127, so it was first printed under the Jin dynasty, not the Song.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Shengji Zonglu (圣济总录)",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "nature"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 2,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "200 volumes and about 20,000 prescriptions are correct. The fun fact's 'finished just before the Jin took the city in 1127' is loose: the book was finished around 1117, so it was a decade earlier, not 'just before'. This is the exact-count-of-an-obscure-work kind of question the house style calls a bad 15. Almost nobody knows it, and you can only work it out through the hints. Hint 2 rules out the 52 distractor, and hint 3's arithmetic basically gives the number. It's a dry recall question with little to enjoy."
+      },
+      "fact_checked": false,
+      "needs_media": false,
+      "batch": "batch-119",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "Fact check: uncertain. The answer of 200 volumes, the Huizong commission, and about 20,000 prescriptions (about 100 per volume) are supported. The fun fact says the book was first printed under the Jin dynasty. I couldn't verify that in my searches. It is probably true, but the dates are loose. The book was completed in the Zhenghe era (1111-1117), so 'about ten years before 1127' is roughly right.",
+        "problems": [
+          "fact"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Hint 2 worked out the answer with a ratio, so it is now vaguer; the fun fact now has the right date, since the book was finished around 1117, not just before 1127.",
+        "previous": {
+          "hints": [
+            "It is a round number.",
+            "It is almost four times longer than Li Shizhen's 52-volume Compendium of Materia Medica.",
+            "Its nearly 20,000 prescriptions work out to about 100 per volume."
+          ],
+          "fun_fact": "The book was finished in Kaifeng just before the Jin army took the city in 1127, so it was first printed under the Jin dynasty, not the Song."
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28460",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "The universe keeps its books balanced, and one mathematician found out who does the accounting.",
+      "question": "Emmy Noether's 1918 theorem, praised by Einstein, links every symmetry in physics to a conserved quantity. If physical laws don't change over time, what is conserved?",
+      "answer": "Energy",
+      "wrong_answers": [
+        "Electric charge",
+        "Mass",
+        "Entropy"
+      ],
+      "hints": [
+        "Think about the symmetry: “the same today as tomorrow”, a shift in time.",
+        "Shifting in space conserves momentum; this is time's partner in the same pair.",
+        "It is the quantity measured in joules that can never be created or destroyed."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Emmy Noether portrait",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEmmy-noether-2.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Emmy-noether-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Unknown authorUnknown author",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-US-expired-max-year",
+          "PD-anon-70-EU",
+          "PD-anon-expired",
+          "PD-because"
+        ]
+      },
+      "fun_fact": "Noether at first had to give lectures at Göttingen under David Hilbert's name, because women were not allowed to hold a teaching post there.",
+      "subcategory": "famous-scientists",
+      "style": null,
+      "concept": "Emmy Noether",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "The facts check out: time symmetry gives conservation of energy, and Noether did lecture under Hilbert's name. Bundle fit is weak (age_fit 3). Noether's theorem is European, university-level physics with no Chinese angle, so it belongs in `base`, not `chinese-base`. Players can reason towards 'Energy' (it is the most famous conserved quantity), so it plays nearer 12 than 14. Hint 3 ('joules… never created or destroyed') nearly gives the answer away, which is allowed. Related to q-4507 (conservation of energy), but that asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-120",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28461",
+      "status": "needs_work",
+      "difficulty": 6,
+      "description": "Some men are good, and some men make very sure everyone hears about it.",
+      "question": "I live in the sitcom iPartment (爱情公寓), Hu Yifei loves to tease me, and I always say “好男人就是我” (“The good man is me”). Who am I?",
+      "answer": "Zeng Xiaoxian (曾小贤)",
+      "wrong_answers": [
+        "Lu Zhanbo (陆展博)",
+        "Zhang Wei (张伟)",
+        "Guan Gu Shenqi (关谷神奇)"
+      ],
+      "hints": [
+        "I like to act brave and charming, but I often end up looking silly.",
+        "Chen He (陈赫) played me in all the seasons of the show.",
+        "The second half of my famous line is “我就是曾…”."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Shanghai apartment building",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEdingburgh_House2.JPG",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Edingburgh_House2.JPG/3840px-Edingburgh_House2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Livelikerw · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Livelikerw",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Livelikerw&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The full line, “好男人就是我，我就是曾小贤”, became one of the best-known sitcom catchphrases in China.",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Hao Nanren Jiu Shi Wo (好男人就是我)",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 8,
+        "notes": "Facts check out: Zeng Xiaoxian is the radio host, Hu Yifei teases him, and Chen He played him in every season. The catchphrase is very famous with Chinese adults and teens. But iPartment aired from 2009 to 2020, so today's 6–10-year-olds are unlikely to know it, which makes a 6 too low. About 8 fits better. Hint 2 (Chen He) is already a strong hint and hint 3 nearly gives the answer, which is allowed. The distractors are well chosen: they are the other male main characters. Shares the iPartment topic with q-28361 but asks a different fact. The 'Shanghai apartment building' image is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-120",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This overlaps the approved q-27745, which says “Zeng Xiaoxian, Hu Yifei's “good man” neighbour, hosts a late-night show”. That text links the name Zeng Xiaoxian to both of this question's main clues: the “good man” catchphrase and Hu Yifei. A player who has seen q-27745 already knows the answer here. Drop this question, or rebuild it around a different iPartment fact.",
+        "problems": [
+          "overlap"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28462",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "A martial arts world where everyone has a fancy nickname, and one guest has wandered in from the wrong book.",
+      "question": "Which of these characters does NOT appear in the 2017 drama The Legend of the Condor Heroes (射雕英雄传)?",
+      "answer": "Sun Wukong (孙悟空)",
+      "wrong_answers": [
+        "Guo Jing (郭靖)",
+        "Huang Rong (黄蓉)",
+        "Ouyang Feng (欧阳锋)"
+      ],
+      "hints": [
+        "The odd one out comes from a much older story than Jin Yong's novel.",
+        "Three of these names belong to fighters in the time of the Song dynasty.",
+        "Look for the hero who travels west with a monk."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Mongolian grassland horses",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHerders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Herders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg/3840px-Herders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Pierre André Leclercq · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Pierre André Leclercq",
+        "author_url": "https://www.wikidata.org/wiki/Q97949455",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "In the 2017 version, Yang Xuwen (杨旭文) played Guo Jing and Li Yitong (李一桐) played Huang Rong.",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "The Legend of the Condor Heroes (2017)",
+      "axes": {
+        "move": "odd_one_out",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 3,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "Very easy odd-one-out for a Chinese family: Sun Wukong is far more famous than the others and stands out at once, so the distractors are weak. Saying \"2017 drama\" adds nothing, since these characters appear in every version. The fun fact (Yang Xuwen, Li Yitong) is correct but trivia-dry. Sun Wukong is the answer to several candidates, but this asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-121",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Cut “the fourth is not even human” from hint 2, as the final reviewer asked: it pointed straight at Sun Wukong, the only option that isn't human.",
+        "previous": {
+          "hints": [
+            "The odd one out comes from a much older story than Jin Yong's novel.",
+            "Three of these names belong to fighters in the time of the Song dynasty; the fourth is not even human.",
+            "Look for the hero who travels west with a monk."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28463",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "An ancient Chu poem with a menu longer than most restaurants.",
+      "question": "A Chu Ci poem lists terrors in the east, south, west, north, sky and underworld, then describes feasts, music and palaces in Chu. What was it meant to do?",
+      "answer": "Call back a lost soul",
+      "wrong_answers": [
+        "Coax a hermit back to court",
+        "Pray for rain in a drought",
+        "See off a friend into exile"
+      ],
+      "hints": [
+        "Wang Yi credited it to Song Yu, though Sima Qian believed Qu Yuan wrote it.",
+        "Some say it was written for King Huai of Chu, who died a captive in Qin.",
+        "Its title means “Summoning the ___”: the part of a person that can wander off."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Warring States Chu lacquerware",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APair_of_plates_with_stylized_cloud_designs%2C_1_of_2%2C_Chu_culture%2C_Jiangling%2C_Hubei%2C_China%2C_Warring_States_period%2C_300s-200s_BC%2C_wood%2C_cinnabar%2C_lacquer_-_Portland_Art_Museum_-_Portland%2C_Oregon_-_DSC08575.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pair_of_plates_with_stylized_cloud_designs%2C_1_of_2%2C_Chu_culture%2C_Jiangling%2C_Hubei%2C_China%2C_Warring_States_period%2C_300s-200s_BC%2C_wood%2C_cinnabar%2C_lacquer_-_Portland_Art_Museum_-_Portland%2C_Oregon_-_DSC08575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Daderot · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Daderot",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-old-100"
+        ]
+      },
+      "fun_fact": "Many lines of 招魂 (Zhāo Hún) end with the particle 些 (suò), thought to be a chant word from Chu shamans' rituals.",
+      "subcategory": "song-ci",
+      "style": null,
+      "concept": "Zhao Hun (招魂)",
+      "axes": {
+        "move": "purpose",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 3,
+        "difficulty_estimate": 13,
+        "notes": "Zhao Hun (招魂) is correct, and so are the authorship claims (Wang Yi credited Song Yu; Sima Qian credited Qu Yuan). The King Huai theory is hedged with \"some say\", which is fair. The Da Zhao (大招) poem also lists the directions and feasts, but it has the same purpose, so the answer still holds. \"Coax a hermit back to court\" is a clever distractor based on Zhao Yin Shi (招隐士). The description is only mildly funny. Small note: the subcategory is Song ci, but the content is Chu Ci."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-121",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28464",
+      "status": "needs_work",
+      "difficulty": 14,
+      "description": "Grandpa rocket is older than most grandpas, and it still goes to work every week.",
+      "question": "You're watching a Soyuz crew lift off from Baikonur on a rocket descended from the Soviet R-7 Semyorka. In which year did the first R-7 launch?",
+      "answer": "1957",
+      "wrong_answers": [
+        "1953",
+        "1961",
+        "1965"
+      ],
+      "hints": [
+        "It happened before any human had flown in space.",
+        "Later that same year, an R-7 put the world's first artificial satellite into orbit.",
+        "That satellite, Sputnik 1, sent its beeps from orbit starting on 4 October of that year."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Soyuz rocket launch Baikonur",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASoyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Soyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg/3840px-Soyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Carla Cioffi · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Carla Cioffi",
+        "author_url": "https://www.wikidata.org/wiki/Q85720343",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NASA"
+        ]
+      },
+      "fun_fact": "The R-7 was built as the world's first intercontinental missile, but its family of rockets has carried every Soyuz crew to space for more than 50 years.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "R-7 Semyorka",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 12,
+        "notes": "This is not China-centred: a Soviet rocket fact belongs in base, not in chinese-base (bundle rule). The first R-7 launch was 15 May 1957 (failed), and the first success came in August 1957, so 1957 is correct. The opening \"You're watching…\" situation is padding that isn't needed as a clue, which makes the question long. If you know Sputnik was 1957, you can work the answer out, so it is more like a 12 than a 14. In the description, \"goes to work every week\" overstates how often Soyuz launches."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-121",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This is a Soviet rocket fact with no link to China. Under the bundle rule it belongs in `base`, not `chinese-base`, so it should be moved or dropped rather than revised here. If it moves to base, also cut the “You're watching a Soyuz crew lift off from Baikonur…” opening. It isn't a clue, and it makes the question long. A shorter version: “Soyuz rockets are descended from the Soviet R-7. In which year did the first R-7 launch?”",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28465",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "A winged stone cat that has done the night shift for over 1,500 years without a single coffee break.",
+      "question": "Winged stone beasts like this one guard the tomb of Xiao Daocheng, who founded the Southern Qi in 479. Near which city is his tomb?",
+      "answer": "Danyang (丹阳)",
+      "wrong_answers": [
+        "Nanjing (南京)",
+        "Yangzhou (扬州)",
+        "Shaoxing (绍兴)"
+      ],
+      "hints": [
+        "The tomb is not in the old capital Jiankang itself, but in a smaller town to the east of it, in Jiangsu.",
+        "The Xiao family came from this area, and several emperors of Southern Qi and Liang were buried there.",
+        "The city's name starts with the same character as 丹顶鹤 (red-crowned crane)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Danyang Southern Dynasties stone qilin",
+        "note": "A clear photo of one of the winged stone beasts (qilin/tianlu) of the Southern Dynasties imperial tombs at Danyang, Jiangsu. No sign or caption with a place name visible.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg/3840px-Tianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Llull juny · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Llull juny",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Llull_juny",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The Southern Dynasties tomb beasts around Danyang and Nanjing are some of the largest stone carvings left from that time, and some still stand in the middle of fields.",
+      "subcategory": "three-kingdoms-to-sui",
+      "style": null,
+      "concept": "Xiao Daocheng",
+      "axes": {
+        "move": "origin",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "The Southern Qi imperial tombs (Xiao Daocheng's Tai'an Ling) are at Danyang, so the answer is right. However, 'east of Jiankang' is loose: Danyang lies to the southeast. The fact is very specialist: few people outside archaeology could recall it or reason towards it. That makes it close to a 'nobody could know' question rather than a fair 15. Only hint 3 (the 丹 character) really helps. The media role 'essential' is not justified, because the photo of a stone beast doesn't help answer the question. Illustrative would fit better, though Commons does have good photos. The question is dry and memorisation-based. There is no fact-level overlap with q-28225 (a different Danyang, a different event)."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-122",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28466",
+      "status": "approved",
+      "difficulty": 11,
+      "description": "Before a trip to space, even astronauts have to stand in front of the wardrobe and pick the right outfit.",
+      "question": "On Shenzhou 5 on 15 October 2003, Yang Liwei wore a suit of about 10 kg inside the capsule. What kind of suit was it?",
+      "answer": "A pressure suit for launch and landing",
+      "wrong_answers": [
+        "A spacewalk suit for work outside",
+        "A Moon suit for walking on the surface",
+        "A g-suit for centrifuge training"
+      ],
+      "hints": [
+        "Every Shenzhou astronaut wears one on every flight.",
+        "It is not the suit Zhai Zhigang wore for China's first spacewalk on Shenzhou 7 in 2008.",
+        "The crew wear it strapped into their seats, plugged into the ship's air supply by a hose."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Shenzhou spacecraft model",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMaquette_d%27un_vaisseau_Shenzhou.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Maquette_d%27un_vaisseau_Shenzhou.jpg/3840px-Maquette_d%27un_vaisseau_Shenzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Hibiki Watabe · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Hibiki Watabe",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "China's first Shenzhou cabin suits were based on the Russian Sokol (“falcon”) suit, which Soyuz crews have worn since 1973.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Sokol space suit",
+      "axes": {
+        "move": "purpose",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "group",
+        "lens": "body_senses"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 12,
+        "notes": "Facts check out: the Sokol KV-2 has been used since Soyuz 12 (1973), it weighs about 10 kg, and China's first Shenzhou suits were based on it. Bundle fit is weak. The question is built on a Russian suit, and Chinese families meet it only through the Shenzhou link, which shows up in hint 2. The bundle asks for China-centred questions answerable without connections to Europe or the Americas. I rate it 12 rather than 14 because \"only 10 kg\" and \"worn by every crew\" let adults reason their way to the answer: it is too light for a spacewalk and isn't a Moon suit. The question text is long (about 150 characters) and reads as three dry facts, so fun is middling. The description is a full sentence but only mildly funny, and it repeats the question's \"Russian\" and \"half a century\" details. Hint 1 already rules out the spacewalk and Moon options. Media is safe: a Shenzhou model shouldn't show the suit type."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-123",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "difficulty_original": 14,
+      "revision": {
+        "action": "revise",
+        "reason": "Followed the final reviewer: the question now asks about Yang Liwei's suit on Shenzhou 5, the Sokol detail moved to the fun fact, hints 1 and 2 and the description replaced, and the difficulty lowered because a China-centred question is easier to work out.",
+        "previous": {
+          "difficulty": 14,
+          "description": "A Russian outfit that has been dressing space travellers for more than half a century.",
+          "question": "The Russian Sokol suit weighs only about 10 kg, Soyuz crews have worn it since 1973, and China's first Shenzhou suits copied it. What kind of suit is it?",
+          "hints": [
+            "Every cosmonaut on every Soyuz flight wears one.",
+            "Yang Liwei wore a Chinese suit like it on Shenzhou 5 in 2003.",
+            "The crew wear it strapped into their seats, plugged into the ship's air supply by a hose."
+          ],
+          "fun_fact": "“Sokol” means “falcon” in Russian, and each suit is made to fit the one cosmonaut who will wear it."
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28467",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "A walk so thrilling that your knees vote to stay at home.",
+      "question": "This bridge opened in Zhangjiajie (张家界) in 2016 and hangs about 300 m above a canyon. What is its floor made of?",
+      "answer": "Glass panels",
+      "wrong_answers": [
+        "Bamboo poles",
+        "Wooden planks",
+        "Stone slabs"
+      ],
+      "hints": [
+        "The bridge is in the mountains of Hunan Province.",
+        "Each floor panel is made of three thin layers pressed together.",
+        "You can see the bottom of the canyon right through the floor under your shoes."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Zhangjiajie sandstone pillars",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APiliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Piliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg/3840px-Piliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "ICOLEF / visualtravelguide.com · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "ICOLEF / visualtravelguide.com",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Laurent_ICOLEF",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Before the bridge opened, people hit its floor with sledgehammers and drove a car across it to show it was safe.",
+      "subcategory": "mega-projects",
+      "style": null,
+      "concept": "Zhangjiajie Glass Bridge",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "The facts check out: the Zhangjiajie Grand Canyon glass bridge opened in August 2016, it is about 300 m high, its panels are three-layer laminated glass, and it was tested with sledgehammers and a car. The fear angle in the description and the height make glass easy to guess, and Chinese children widely know this bridge, so a 3–4 is right. Bamboo and stone are weak distractors for a bridge hanging 300 m up. Several overlap candidates also have glass as the answer (marbles, endoscope fibres, a breaking-glass sound), but they ask about different objects, so there is no real overlap. The image query of the sandstone pillars is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-124",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28468",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "A factory that makes something you can't see, and sends it all away through wires.",
+      "question": "What kind of power plant is shown in this photo?",
+      "answer": "Coal power plant (燃煤电厂)",
+      "wrong_answers": [
+        "Hydropower station (水电站)",
+        "Wind farm (风电场)",
+        "Solar farm (光伏电站)"
+      ],
+      "hints": [
+        "China gets more of its electricity from this kind of plant than from any other kind.",
+        "This kind of plant can run day and night, in any weather, without needing wind, sunshine or a river.",
+        "Its fuel is a black rock dug out of mines and brought in by long trains."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "coal power plant chimneys",
+        "note": "A clear photo of a coal-fired thermal power plant with tall smokestacks (ideally with coal piles or conveyor belts visible). No wind turbines, solar panels, dams or nuclear signs in the picture, and no readable text naming the plant type.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg/3840px-Bridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Quintin Soloviev · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Quintin Soloviev",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Quintinsoloviev",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The huge round towers at many power plants mostly give off water vapor, not smoke: it is steam from cooling the water.",
+      "subcategory": "mega-projects",
+      "style": null,
+      "concept": "Thermal power plant",
+      "axes": {
+        "move": "identify",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "group",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 3,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "Facts are correct: coal makes about 60% of China's electricity, and cooling towers mostly give off water vapor. Distractors (3): wind, solar and hydro look nothing like a plant with smokestacks, so the photo rules them out at once, and the only skill tested is 'chimneys = burning fuel'. Unambiguous (4): a gas-fired or nuclear plant with cooling towers would look the same, so the photo really shows 'a thermal plant'. Coal is only the answer because it is the one burning option; it holds up, but the photo must clearly show smokestacks or coal piles. A clear photo should be easy to find on Commons. Fun (3): dry, school-style identification question. Description: fits every kind of power plant, so it gives nothing away. Overlap: q-2843/q-21627 ask what coal is (the black rock burned in power plants). This question asks a different thing, but hint 3 restates that clue."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-125",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced hint 2, which gave the answer away by mentioning burning fuel, with the vaguer clue the reviewer suggested.",
+        "previous": {
+          "hints": [
+            "China gets more of its electricity from this kind of plant than from any other kind.",
+            "It burns fuel to boil water, and the steam turns machines that make electricity.",
+            "Its fuel is a black rock dug out of mines and brought in by long trains."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28469",
+      "status": "approved",
+      "difficulty": 13,
+      "description": "The summer of 1999, when living rooms all over China cheered for eleven women in red.",
+      "question": "Under coach Ma Yuanan, China's women had their best-ever World Cup: a final lost on penalties, watched by over 90,000 fans. Which country hosted it?",
+      "answer": "United States",
+      "wrong_answers": [
+        "Sweden",
+        "China",
+        "Germany"
+      ],
+      "hints": [
+        "China's opponent in that final was also the host team.",
+        "The hosts had already won the first Women's World Cup, in 1991.",
+        "The final was played at the Rose Bowl, near Los Angeles."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "women's football goal net",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg/3840px-MRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "U.S. Marine Corps photo by Cpl. Earik Barton · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "U.S. Marine Corps photo by Cpl. Earik Barton",
+        "author_url": "https://www.dvidshub.net/portfolio/1773541",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-Military-Marines"
+        ]
+      },
+      "fun_fact": "China's Sun Wen was named best player of the 1999 Women's World Cup, and she shared the top scorer award too.",
+      "subcategory": "world-cups",
+      "style": null,
+      "concept": "Ma Yuanan",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 3,
+        "difficulty_estimate": 12,
+        "notes": "All facts check out: coach Ma Yuanan, the penalty loss to the USA, over 90,000 fans at the Rose Bowl, and Sun Wen as best player and joint top scorer. Hint 2 (the hosts won in 1991) is strong, but it is fine for a hint. The 1999 run (铿锵玫瑰) is well known to Chinese adults, and many remember that the USA were the opponent, so this is closer to 12 than 13. The description is mostly scene-setting and not very funny. The question about the 2026/1994 men's World Cup (q-2545) asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-125",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28470",
+      "status": "needs_work",
+      "difficulty": 14,
+      "description": "Legroom was not included in the ticket price on this Soviet flight.",
+      "question": "The Soviet spacecraft Voskhod 1 flew on 12 October 1964. How many cosmonauts were on board?",
+      "answer": "3",
+      "wrong_answers": [
+        "2",
+        "4",
+        "5"
+      ],
+      "hints": [
+        "It carried more people than the earlier Vostok capsules.",
+        "It was the first spaceflight with more than one person on board.",
+        "It's the same number as a usual Shenzhou crew."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Voskhod descent module",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AVostok_5_reentry_capsule_03.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vostok_5_reentry_capsule_03.jpg/3840px-Vostok_5_reentry_capsule_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Stolbovsky · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Stolbovsky",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Stolbovsky",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "To fit everyone into a capsule built for one person, the Voskhod 1 crew flew without spacesuits and had no ejection seats.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Voskhod 1",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "number",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "Age fit: Voskhod 1 is Soviet space history and has nothing to do with China. The bundle says facts about other countries belong in base, and a Chinese family has no special reason to know this. Only hint 3 links it to Shenzhou. Fun: the museum opening ('You're in a space museum…') is a made-up setting that is not itself the clue, so it just makes the question longer. The 'pop_culture' lens is also odd for this topic. Fact check: the crew of Komarov, Feoktistov and Yegorov (pilot, scientist, doctor) is correct, and so is the fun fact that they flew without spacesuits."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-127",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This is in the chinese-base bundle, but it is a purely Soviet space-history fact with no link to China. The bundle rule puts well-known facts about other countries in base, and a Chinese family has no special reason to know Voskhod 1's crew size. Only hint 3 mentions Shenzhou. Move it to base, or replace it with a question about China's own spaceflight (for example Shenzhou crews).",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Cut the invented museum setting and replaced hint 2, whose three crew roles gave away the count; the Shenzhou hint stays because it suits the chinese-base bundle.",
+        "previous": {
+          "question": "You're in a space museum, looking at the Voskhod 1 capsule from October 1964. How many cosmonauts flew inside it?",
+          "hints": [
+            "It carried more people than the earlier Vostok capsules.",
+            "The crew was a pilot, a scientist and a doctor.",
+            "It's the same number as a usual Shenzhou crew."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28471",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "A date Chinese football fans still remember, even though they'd much rather forget it.",
+      "question": "In the “5·19” match (五·一九), China lost 1–2 to Hong Kong in Beijing and missed the World Cup. In which year was it?",
+      "answer": "1985",
+      "wrong_answers": [
+        "1965",
+        "1997",
+        "2005"
+      ],
+      "hints": [
+        "It happened years before China first played at a World Cup, in 2002.",
+        "It happened after China's reform and opening-up (改革开放) began in 1978.",
+        "The match was a qualifier for the 1986 World Cup in Mexico."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Beijing Workers' Stadium",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABeijing_Workers_Stadium%2C_Sep_2023.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Beijing_Workers_Stadium%2C_Sep_2023.jpg/3840px-Beijing_Workers_Stadium%2C_Sep_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "HMGiovanniV · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "HMGiovanniV",
+        "author_url": "https://commons.wikimedia.org/wiki/User:HMGiovanniV",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "China needed only a draw at Beijing's Workers' Stadium (工人体育场) that day, but Hong Kong won 2–1 and went through to the next round instead.",
+      "subcategory": "world-cups",
+      "style": null,
+      "concept": "5·19 incident",
+      "axes": {
+        "move": "estimate",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "All facts check out: 19 May 1985, Workers' Stadium, 1–2 loss, 1986 qualifier, China only needed a draw. The 1997 option is a nice distractor because of the handover year. 1965 is easy for an expert to rule out. As a plain year-recall question it is a bit dry. Football fans and older adults know it well, so 13–14 is fair. The description is mildly funny and doesn't narrow the options."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-128",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced hint 2, which gave the 1980s away; the new hint rules out only 1965 (the suggested “British rule” hint would not cleanly rule out 1997, since Hong Kong was British until July of that year).",
+        "previous": {
+          "hints": [
+            "It happened years before China first played at a World Cup, in 2002.",
+            "It was in the same decade the China women's volleyball team won its first world titles.",
+            "The match was a qualifier for the 1986 World Cup in Mexico."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28472",
+      "status": "approved",
+      "difficulty": 10,
+      "description": "China's first astronaut had no time for a nap: there was a whole planet to lap.",
+      "question": "On 15 October 2003, Yang Liwei flew Shenzhou 5 (神舟五号) for about 21 hours. How many times did he circle Earth?",
+      "answer": "14",
+      "wrong_answers": [
+        "7",
+        "24",
+        "40"
+      ],
+      "hints": [
+        "He went around Earth many times, but not once every hour.",
+        "One trip around Earth in low orbit takes about an hour and a half.",
+        "Divide about 21 hours by about 90 minutes."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Shenzhou spacecraft museum",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShenzhou-5_mockup_and_parachute_at_NMC.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shenzhou-5_mockup_and_parachute_at_NMC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Shujianyang · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Shujianyang",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shujianyang",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Yang Liwei's flight made China the third country to send a person into space on its own rocket, after the Soviet Union and the United States.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Gherman Titov",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "number",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 9,
+        "notes": "The facts check out: Shenzhou 5 flew on 15 October 2003 for about 21 h 23 min and made 14 orbits, and China was the third country to put a person into space on its own rocket. Players can work the answer out, which is good. Chinese schoolchildren often meet the \"14 圈\" figure, so 9–10 is fair. Hint 2 together with hint 3 hands over the calculation, which is allowed for hint 3. Hint 1 rules out 24, which weakens that wrong answer a little. The media query is safe: a museum capsule photo shows no orbit count. None of the overlap candidates are related."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-129",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28473",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Two thinkers shared one school, then waited more than 2,000 years for their homework to be dug up.",
+      "question": "In 1993, bamboo slips with texts linked to the school of Zisi and Mencius were found in a tomb at Guodian (郭店). In which province?",
+      "answer": "Hubei",
+      "wrong_answers": [
+        "Hunan",
+        "Shandong",
+        "Henan"
+      ],
+      "hints": [
+        "Guodian is not in the homeland of Confucius and Mencius: the texts were buried far to the south.",
+        "The slips are written in the script of the southern kingdom of Chu.",
+        "Guodian lies near Jingmen, just north of Jingzhou, once the Chu capital Ying."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese bamboo slips",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Among the Guodian slips is a short text called 鲁穆公问子思, in which Duke Mu of Lu asks Zisi, Confucius's grandson, what makes a loyal minister.",
+      "subcategory": "confucianism",
+      "style": null,
+      "concept": "Si-Meng school (思孟学派)",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 3,
+        "difficulty_estimate": 14,
+        "notes": "The facts check out: the Guodian Chu slips were found near Jingmen, Hubei, in 1993, and they include the Wuxing text and 鲁穆公问子思. The question is about 200 characters long and opens with two facts on the Si-Meng school and Xunzi that don't help find the answer. Only Guodian matters, so the opening is padding that makes the question hard to follow when read aloud. Asking which province a dig site is in is dry recall. Hubei is also already the answer to several province questions in the pool, though each asks a different fact. The description is clever but obscure, and its \"more than 2,000 years\" isn't funny. Hint 2 (Chu) narrows the options to Hubei or Hunan, which is fine."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-130",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Shortened the question text as the final reviewer asked, cutting the opening about the Si-Meng school, 五行 and Xunzi; all other fields are unchanged.",
+        "previous": {
+          "question": "The Si-Meng school (思孟学派) of Zisi and Mencius taught 五行 (wǔxíng, “five conducts”), which Xunzi attacked. Texts linked to it were found at Guodian (郭店) in 1993. In which province?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28474",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Some people step out for fresh air; she stepped out where there is no air at all.",
+      "question": "You're watching a documentary about Soviet cosmonaut Svetlana Savitskaya, the first woman to walk in space. In which year did she do it?",
+      "answer": "1984",
+      "wrong_answers": [
+        "1969",
+        "1977",
+        "1992"
+      ],
+      "hints": [
+        "It happened in the same decade as the first Space Shuttle flights.",
+        "She beat the first American woman spacewalker by only a few months.",
+        "It was two years after her first flight into space in 1982."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Soyuz spacecraft in orbit",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Soyuz_MS-28_crew_spacecraft_approaches_the_International_Space_Station_%28iss073e1196761%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/The_Soyuz_MS-28_crew_spacecraft_approaches_the_International_Space_Station_%28iss073e1196761%29.jpg/3840px-The_Soyuz_MS-28_crew_spacecraft_approaches_the_International_Space_Station_%28iss073e1196761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "NASA Johnson Space Center · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "NASA Johnson Space Center",
+        "author_url": "https://www.nasa.gov/johnson/",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NASA"
+        ]
+      },
+      "fun_fact": "On her spacewalk of about three and a half hours, Savitskaya tested a hand tool that cut and welded metal outside the space station.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Svetlana Savitskaya",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts are right: Savitskaya's spacewalk was on 25 July 1984, Sullivan's in October 1984, and Savitskaya's first flight in 1982. The question doesn't fit the chinese-base bundle. A Soviet cosmonaut has nothing to do with China, so it belongs in base. The \"You're watching a documentary\" opening is an invented situation that adds no clue (house style, \"Keep it short\"). A bare year of a fairly minor event is dry recall. A 15 overrates it: someone who knows space history can narrow it down to the 1980s."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-130",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This question is in the chinese-base bundle, but it is about a Soviet cosmonaut. It has no link to China and needs no Chinese knowledge, so it belongs in base, not here. Also, the “You're watching a documentary” opening is an invented situation that adds no clue.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28475",
+      "status": "approved",
+      "difficulty": 11,
+      "description": "Basketball's biggest tournament is packing sunscreen for its first trip to a brand-new neighborhood.",
+      "question": "In 2027, the Basketball World Cup goes to the Arab world for the first time. Which country hosts it?",
+      "answer": "Qatar",
+      "wrong_answers": [
+        "Bahrain",
+        "Kuwait",
+        "United Arab Emirates"
+      ],
+      "hints": [
+        "The host is a small country on the Persian Gulf.",
+        "It sits on a peninsula, and its only land border is with Saudi Arabia.",
+        "Its capital is Doha, and it hosted the 2022 soccer World Cup."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "basketball arena crowd",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg/3840px-2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Howard the Duck · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Howard the Duck",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Howard_the_Duck",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Qatar covers only about 11,600 km², less than Beijing Municipality, yet it hosted the 2022 soccer World Cup and was chosen to host the 2027 Basketball World Cup too.",
+      "subcategory": "world-cups",
+      "style": null,
+      "concept": "Qatar 2027 Basketball World Cup",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 10,
+        "notes": "Facts check out: FIBA gave Qatar the 2027 World Cup, the first in the Arab world, and Qatar (about 11,600 km²) is smaller than Beijing Municipality (about 16,400 km²). The problem is the bundle. The question has no Chinese angle. It is a world sports fact that belongs in base, not chinese-base, so age_fit is low. Fun is middling: the question is a plain recall of a future event, and the 2022 soccer World Cup makes Qatar the natural guess for adults. That is also why I rate it 10 rather than 11. Hint 2 (peninsula, only land border with Saudi Arabia) already pins Qatar down, which is a bit strong for a middle hint. The description spells 'neighbourhood' the UK way, while the house style uses US spelling. The other Gulf states are good distractors. The overlap candidate q-28441 also has Qatar as its answer but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-131",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Changed \"neighbourhood\" to the US spelling \"neighborhood\" in the description, as the final reviewer asked; nothing else changed.",
+        "previous": {
+          "description": "Basketball's biggest tournament is packing sunscreen for its first trip to a brand-new neighbourhood."
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28476",
+      "status": "needs_work",
+      "difficulty": 14,
+      "description": "Some rockets reach the Moon; this one only reached the history books.",
+      "question": "This giant Soviet Moon rocket was the last big project of a famous chief designer who died in 1966, before it ever flew. Who was he?",
+      "answer": "Sergei Korolev",
+      "wrong_answers": [
+        "Valentin Glushko",
+        "Vladimir Chelomei",
+        "Mikhail Yangel"
+      ],
+      "hints": [
+        "In the Soviet Union his name was a secret: people called him only the “Chief Designer”.",
+        "Before he built rockets, he spent years in a prison labour camp in the 1930s and 1940s.",
+        "His team launched Sputnik 1 in 1957 and sent Yuri Gagarin into space in 1961."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "N1 rocket launch pad",
+        "note": "A clear photo of the Soviet N1 Moon rocket standing on its launch pad at Baikonur; no captions or text naming the designer.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AN1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "National Reconnaissance Office · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "National Reconnaissance Office",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NRO"
+        ]
+      },
+      "fun_fact": "The N1's first stage had 30 engines in a ring, all firing together, because no single engine of the time was powerful enough.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "N1 rocket",
+      "axes": {
+        "move": "who",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "person",
+        "lens": "popular_science"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "Facts check out: Korolev died in January 1966, the N1 first flew in 1969, he was the anonymous “Chief Designer”, and he was in the Gulag and a sharashka from 1938 to 1944. Hint 2 alone does not single him out, because Glushko was also arrested in 1938, but hint 3 settles it. age_fit: this is a Soviet space-history fact with no Chinese angle, so by the bundle rule it belongs in base, not chinese-base. fun: it is a dry name-the-engineer question, and only space fans will enjoy it. Media: Commons has clear N1 photos, so essential media is workable, though the question barely needs the picture. The distractors are strong: all three are real Soviet chief designers."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-131",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This question is about Soviet space history and has no Chinese angle. The chinese-base bundle needs China-centred knowledge, so this belongs in base, not chinese-base (the rater noted the same). Also, the fun fact says the 30 engines sat \"in a ring\", but there were two rings (24 outer, 6 inner).",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28477",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "In 2002, Asia threw its first-ever World Cup party, and this place got the last dance.",
+      "question": "Japan's biggest stadium by seats hosted the 2002 World Cup final and the 2019 Rugby World Cup final. Which stadium is it?",
+      "answer": "International Stadium Yokohama",
+      "wrong_answers": [
+        "Saitama Stadium 2002",
+        "Japan National Stadium",
+        "Sapporo Dome"
+      ],
+      "hints": [
+        "It is not in Tokyo itself, but in a big port city close by.",
+        "Brazil beat Germany 2–0 there, with two goals from Ronaldo.",
+        "Its city has Japan's largest Chinatown (中华街)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Japanese football fans",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AJapanese_fan_at_FIFA_World_Cup_2006.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Japanese_fan_at_FIFA_World_Cup_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Brendio · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Brendio",
+        "author_url": "https://www.flickr.com/people/brendio/",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The stadium holds about 72,000 people, and its naming-rights name is Nissan Stadium, after the car maker.",
+      "subcategory": "world-cups",
+      "style": null,
+      "concept": "International Stadium Yokohama",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out. Nissan Stadium in Yokohama holds about 72,000 people, which is more than the rebuilt National Stadium. It hosted the 2002 final (Brazil 2–0 Germany, two goals from Ronaldo) and the 2019 Rugby World Cup final. Yokohama Chinatown is the largest in Japan. Bundle fit is the main problem. This is a Japanese stadium and a world football fact. It has no tie to what a Chinese family knows from school or daily life, so it belongs in `base`, not `chinese-base`. The difficulty of 15 is too high. Football fans and many adults know the 2002 final was in Yokohama, so it is more like a 13. It is also a fairly dry stadium-name recall question. Hint 1 (a port city near Tokyo) already rules out all three wrong options for anyone who knows Japan, but hints are allowed to get strong. The decorative image is acceptable, though a photo of fans might show a stadium."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-132",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "Wrong bundle: this is a world-football fact about a Japanese stadium with no link to China, so it isn't China-centred and belongs in `base`, not `chinese-base`. The facts are fine. Consider moving it to `base`: drop the bundle voice's characters in hint 3, and re-rate it nearer 13.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28478",
+      "status": "needs_work",
+      "difficulty": 13,
+      "description": "Long before any rover went sightseeing on the red planet, someone knocked on its door and then forgot what to say.",
+      "question": "China's Zhurong (祝融) rover landed on Mars in 2021. In which year did the Soviet Mars 3 make the first soft landing on Mars?",
+      "answer": "1971",
+      "wrong_answers": [
+        "1962",
+        "1976",
+        "1988"
+      ],
+      "hints": [
+        "It happened during the Cold War space race, before any US craft landed on Mars.",
+        "It was a few years before NASA's Viking landers reached Mars.",
+        "It was only about two years after Apollo 11 landed on the Moon."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Zhurong Mars rover",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AZhurong_rover_mockup_at_CSTM_01.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zhurong_rover_mockup_at_CSTM_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Shujianyang · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Shujianyang",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shujianyang",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Mars 3 landed during a huge dust storm and sent signals for only about 20 seconds, and it carried a tiny rover on skis that never got to move.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Mars 3",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Mars 3 did land on 2 December 1971. The fun fact's \"about 20 seconds\" is not settled: sources give 14.5 or 20 seconds. Bundle fit is weak. The fact being asked is about a Soviet mission. Zhurong only appears as a hook, so this is not something a Chinese family learns at school, and it would fit `base` better. It is mostly memorizing a year, which makes it a dry date question, though the hints do let players reason toward it. The distractors are decent, and 1976 (the Viking landing year) is a good trap. The Zhurong illustrative image is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-134",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This doesn't fit the chinese-base bundle. The fact being asked is the year of the Soviet Mars 3 landing, and all three hints rely on US missions (Viking, Apollo 11). Zhurong is only a hook, so the question isn't China-centred and needs Europe/Americas context, which the bundle rules out. Move it to `base` (dropping the Zhurong hook if needed), or replace it with a question about a Chinese mission fact such as Tianwen-1 or Zhurong itself.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28479",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Some swimmers dream of open water; these ones had to wait until the water was clean enough to stop dreaming.",
+      "question": "Watch this harbour. A swimming race across it began in 1906, then stopped after 1978 because the water was too dirty. In which year did it come back?",
+      "answer": "2011",
+      "wrong_answers": [
+        "1997",
+        "2003",
+        "2008"
+      ],
+      "hints": [
+        "It came back in the 21st century, not the 20th.",
+        "It returned after a big sewage clean-up project, the Harbour Area Treatment Scheme, cleaned up the water.",
+        "It came back in the year of the 100th anniversary of the 1911 Revolution (辛亥革命)."
+      ],
+      "media": {
+        "type": "video",
+        "role": "essential",
+        "query": "Victoria Harbour Hong Kong",
+        "note": "A short clip of Victoria Harbour in Hong Kong with the skyline and water, ideally with ferries crossing; no text or dates on screen.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHong_Kong_harbor_front.webm",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Hong_Kong_harbor_front.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Dschwen · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Dschwen",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Dschwen",
+        "restrictions": [],
+        "pd_reasons": [],
+        "duration": 29.062
+      },
+      "fun_fact": "In its early years the Cross Harbour Race went all the way from Tsim Sha Tsui to Central.",
+      "subcategory": "swimming",
+      "style": null,
+      "concept": "Victoria Harbour Cross Harbour Race",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "video",
+        "clue": "direct",
+        "answer_kind": "time",
+        "lens": "body_senses"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 3,
+        "difficulty_estimate": 14,
+        "notes": "Asks for a minor local date: the year Hong Kong's Cross Harbour Race came back. Almost nobody outside Hong Kong could know it or reason towards it. The house style calls this kind of question bad, not a 15. The distractors are years close together that nobody can tell apart without knowing the date; hint 1 only rules out 1997. The question is quite long and reads like a dry list of dates. The description mostly repeats the question (stopped because the water was dirty) and isn't very funny. The video of Victoria Harbour is likely available, but calling it essential is a stretch, since it only shows the setting. The fun fact's claims about the early course and over 1,000 swimmers are not fully certain. “Harbour” uses UK spelling, while the bundle voice doesn't set UK spelling."
+      },
+      "fact_checked": false,
+      "needs_media": true,
+      "batch": "batch-134",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "The fact check is uncertain. Sources don't confirm the fun fact's claim that early races went from Tsim Sha Tsui to Central, and I can't confirm it either; replace it with a verified fact, such as that the Victoria Recreation Club organised the first race in 1906. The question also hangs on a minor local date that families can't reason towards: the three nearby years can't be told apart from 2011 without already knowing it. The house style calls that a bad question, not a 15. Fact check: uncertain. The answer 2011 is correct. The race started in 1906 and stopped in 1978 for pollution, and the New World Harbour Race revived it in 2011. The 2011 revival matches the 1911 Revolution centenary hint. I could not confirm the fun fact that early races ran from Tsim Sha Tsui to Central. Sources only mention an 1881 swim from Kowloon Point to the Victoria Recreation Club bath house. The HATS (Harbour Area Treatment Scheme) hint is plausible but I did not check it directly.",
+        "problems": [
+          "fact",
+          "difficulty"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Reworded hint 3 to say the year of the 1911 Revolution centenary rather than the date itself, and cut the unconfirmed claim about the number of swimmers from the fun fact.",
+        "previous": {
+          "hints": [
+            "It came back in the 21st century, not the 20th.",
+            "It returned after a big sewage clean-up project, the Harbour Area Treatment Scheme, cleaned up the water.",
+            "It returned on the 100th anniversary of the 1911 Revolution (辛亥革命)."
+          ],
+          "fun_fact": "In its early years the Cross Harbour Race went all the way from Tsim Sha Tsui to Central, and some years over 1,000 swimmers took part."
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28480",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Some engineers build a rocket; this one built a rivalry with a rocket attached.",
+      "question": "This Soviet heavy rocket first flew in 1965 and later launched modules for the Mir and International space stations. Who designed it?",
+      "answer": "Vladimir Chelomei",
+      "wrong_answers": [
+        "Sergei Korolev",
+        "Mikhail Yangel",
+        "Dmitry Kozlov"
+      ],
+      "hints": [
+        "He was the great rival of the designer who launched Sputnik.",
+        "His design bureau also built the Almaz military space stations.",
+        "His first name is Vladimir."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Proton-M rocket Baikonur",
+        "note": "A clear photo of a Soviet/Russian Proton rocket (e.g. Proton-M on the launch pad at Baikonur), with no visible name or text.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_rollout_of_Proton-M_rocket_with_MLM-U_Nauka.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_rollout_of_Proton-M_rocket_with_MLM-U_Nauka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Katlinegrey · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Katlinegrey",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Katlinegrey&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The rocket was named Proton after the heavy Proton science satellites it carried on its first flights.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Proton rocket",
+      "axes": {
+        "move": "who",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "person",
+        "lens": "popular_science"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 2,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "Facts check out: OKB-52 under Chelomei designed Proton, which first flew in July 1965 and launched Mir modules and the ISS modules Zarya, Zvezda and Nauka. The fun fact about the name is true. Age fit: the topic is purely Soviet with no Chinese angle, so it breaks the chinese-base bundle rule (China-centred knowledge a Chinese family meets). It belongs in base, if anywhere. Fun: a dry fact for specialists that few players can reason towards. The essential image adds little, since the text already describes the rocket. Proton-M photos may also show Roscosmos or Proton lettering, which is a minor risk. Hint 3 (\"Vladimir\") points straight at the answer, which is acceptable for a third hint. The distractors (Korolev, Yangel, Kozlov) are strong for experts."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-135",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This is a purely Soviet space-history question with no Chinese angle. It breaks the chinese-base bundle rule, which asks for knowledge a Chinese family meets. It belongs in base, if anywhere, and should be moved there or dropped from this bundle.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28481",
+      "status": "approved",
+      "difficulty": 9,
+      "description": "China's first orbiting space traveller couldn't talk, but it could definitely sing.",
+      "question": "In which year did China launch its first satellite, Dong Fang Hong 1 (东方红一号)?",
+      "answer": "1970",
+      "wrong_answers": [
+        "1964",
+        "1975",
+        "1984"
+      ],
+      "hints": [
+        "It happened during the space race between the USA and the Soviet Union.",
+        "It came a few years after China's first atomic bomb test in 1964.",
+        "Apollo 11 had landed on the Moon the year before."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Jiuquan launch center",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AJiuquan_Launch_Center_Vertical_Assembly_Building.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Jiuquan_Launch_Center_Vertical_Assembly_Building.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "中国新闻网 · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "中国新闻网",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Dong Fang Hong 1 played the song “The East Is Red” from orbit, and its launch day, 24 April, is now China's Space Day (中国航天日).",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Venera 7",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 9,
+        "notes": "Facts check out: Dong Fang Hong 1 launched on 24 April 1970 and played “The East Is Red” from orbit. China's first atomic bomb test was in 1964, Apollo 11 landed in 1969, and Space Day was set up in 2016. Fun is 3 because asking for a year is a dry school-test format, though the fun fact helps. The distractors are good: 1964 is the bomb test year and 1975 is the year of China's first recoverable satellite. Hint 2 rules out 1964, and with hint 3 you only need to add 1 to 1969, which is acceptable for a last hint. The description's “space traveller” is a fun joke, but calling a satellite that is a bit of a stretch. The Jiuquan launch center image is fairly safe; it could show a later Shenzhou launch, but a visible date is unlikely. The standard pinyin is Dongfanghong, though the spaced form is common."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-136",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28482",
+      "status": "approved",
+      "difficulty": 11,
+      "description": "Some swimmers break records; this one breaks them so often he should get a discount on stopwatches.",
+      "question": "At which World Championships did Pan Zhanle swim his first 100 m freestyle world record, 46.80 s?",
+      "answer": "Doha 2024",
+      "wrong_answers": [
+        "Fukuoka 2023",
+        "Budapest 2022",
+        "Gwangju 2019"
+      ],
+      "hints": [
+        "He did not set it in the individual 100 m race, but on the first leg of a relay.",
+        "These Championships were held in winter, because a summer meet in the host city would have been far too hot.",
+        "The host city is a Gulf capital, and the meet came about half a year before Paris 2024."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "swimming race pool lanes",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg/3840px-Lillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Tanis Coralee Leonhardi · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tanis Coralee Leonhardi",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Tanis_Coralee_Leonhardi",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Doha 2024 was the first World Aquatics Championships held in the Middle East, and Pan Zhanle beat his own record again at Paris 2024 with 46.40 s.",
+      "subcategory": "swimming",
+      "style": null,
+      "concept": "Doha 2024 World Aquatics Championships",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "thing",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out: Pan set 46.80 s swimming the first leg of the 4×100 m freestyle relay at Doha in February 2024, and he went 46.40 s in Paris. One thing in hint 2 is a bit loose: it says the February dates were only about the heat, but they were also partly about the calendar being reshuffled after COVID. Age fit: the hard part is remembering which Championships, not the swimmer, so it's harder than 11. Most adults remember the Paris gold, not the Doha relay leg, so I'd put it at 12–13. Fun: it's a dry recall of a venue and a year, with little to reason with until hint 3. Overlap: q-27650 is about the same swimmer and his Paris 2024 world record. This question asks about his earlier record at a different meet, so it's a related topic, not the same fact. Media: the decorative pool image is fine, and a safe illustrative image would also be possible."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-137",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28483",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Before the first kick in Korea and Japan, some colorful aliens had already taken the field.",
+      "question": "The Spheriks were the mascots of the 2002 World Cup, China's first World Cup finals. How many Spheriks were there?",
+      "answer": "3",
+      "wrong_answers": [
+        "2",
+        "5",
+        "11"
+      ],
+      "hints": [
+        "They came from a made-up world called Atmozone, where they played a made-up sport.",
+        "The group had one coach and a few players.",
+        "It is one more than the number of countries that hosted that World Cup."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Seoul World Cup Stadium",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASeoul_World_Cup_Stadium_%282018%29_07.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Seoul_World_Cup_Stadium_%282018%29_07.jpg/3840px-Seoul_World_Cup_Stadium_%282018%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "JukoFF · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "JukoFF",
+        "author_url": "https://commons.wikimedia.org/wiki/User:JukoFF",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The three Spheriks were named Ato, Kaz and Nik: Ato was the coach, and Kaz and Nik were the players.",
+      "subcategory": "world-cups",
+      "style": null,
+      "concept": "Spheriks",
+      "axes": {
+        "move": "estimate",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "Correct: there were three Spheriks (Ato, Kaz and Nik) from Atmozone. But this is a pure-memory count of mascots, close to the 'fact nobody could know' trap. It's hard because the fact is obscure, not because few people could reason it out, which makes the stated 15 a poor fit. Hint 3 (one more than the two host countries) nearly gives it away, which is allowed. The fun is low, though the fun fact is nice. The image is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-137",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28484",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Some people get homesick in space; others get planet-sick in the nicest possible way.",
+      "question": "You look down at the whole Earth from orbit and suddenly see no borders, only one fragile planet. Who named this feeling the “overview effect” in 1987?",
+      "answer": "Frank White",
+      "wrong_answers": [
+        "Carl Sagan",
+        "Edgar Mitchell",
+        "Arthur C. Clarke"
+      ],
+      "hints": [
+        "The person who gave this feeling its name never flew into space himself.",
+        "He was an American writer who interviewed many astronauts for a 1987 book.",
+        "His book has the feeling's name as its title, and his surname is a colour."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Earth from ISS window",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AISS-43_Earth_view_from_the_cupola_onboard_the_ISS.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/ISS-43_Earth_view_from_the_cupola_onboard_the_ISS.jpg/3840px-ISS-43_Earth_view_from_the_cupola_onboard_the_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "NASA/Scott Kelly · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "NASA/Scott Kelly",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NASA-AP"
+        ]
+      },
+      "fun_fact": "Apollo 14 astronaut Edgar Mitchell said that seeing Earth from space gave him an “instant global consciousness”.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Overview effect",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "person",
+        "lens": "body_senses"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 2,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "The facts hold up: Frank White coined the term in his 1987 book “The Overview Effect”. The distractors are well chosen (Mitchell and Sagan are strong traps). Bundle fit is poor: the question is about a US author and has no Chinese angle, so it belongs in `base`, not `chinese-base`. It is also very obscure for a Chinese family. Hint 3 (“surname is a colour”) comes very close to the answer, but that is allowed for hint 3. The overlap candidates only share the word “White”."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-138",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "The question doesn't fit the chinese-base bundle. It asks about an American writer who coined an English term, so nothing about it is China-centred, and Chinese families wouldn't know it from school or daily life. It belongs in `base`, or it should be replaced with a question with a Chinese angle, for example a phrase from Yang Liwei or another Chinese astronaut.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28485",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Swimming fast underwater is allowed, just not all the way to the other end.",
+      "question": "In backstroke, butterfly and freestyle races, how far from the wall must a swimmer's head break the surface?",
+      "answer": "15 m",
+      "wrong_answers": [
+        "10 m",
+        "20 m",
+        "25 m"
+      ],
+      "hints": [
+        "Breaststroke has a different rule, so this limit doesn't apply to it.",
+        "Marks on the lane ropes and the pool edge show the limit, and it's less than half of a 50 m pool.",
+        "It's exactly 30% of the length of an Olympic pool."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "underwater dolphin kick swimmer",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMichael-Phelps-dolphin-kick.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Michael-Phelps-dolphin-kick.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Youtube:MP Michael Phelps · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Youtube:MP Michael Phelps",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "At Seoul 1988, Japan's Suzuki Daichi stayed underwater for about 30 m with his dolphin kick and won the 100 m backstroke gold.",
+      "subcategory": "swimming",
+      "style": null,
+      "concept": "15 m underwater rule",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "thing",
+        "lens": "popular_science"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 13,
+        "notes": "Facts mostly hold: FINA limits underwater travel to 15 m in backstroke, butterfly and freestyle. Suzuki Daichi did win the 1988 100 m backstroke with a long underwater kick. But the backstroke limit came in two steps: 10 m right after 1988, then 15 m in 1991. Butterfly and freestyle got the rule later. So 'the rules changed' simplifies a bit. Age fit: this is a general swimming-rules question with a Japanese athlete, not China-centred. It would fit `base` better than `chinese-base`. The question is about 190 characters, too long to read aloud in one breath, so fun is capped at 3. The Seoul backstory could be cut. Hint 3 lets players work out the answer by maths (30% of 50 m), which is allowed for hint 3. The description is two sentences, not one, and only mildly funny. The image query is safe unless a photo happens to show the 15 m marker. Dolphin-kick overlap with q-4731 is only the same topic, not the same fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-139",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Following the final reviewer, I cut the Seoul 1988 backstory from the question (the fun fact keeps it) and merged the description into one humorous sentence.",
+        "previous": {
+          "description": "Swimming fast underwater is allowed. Swimming fast underwater forever is not.",
+          "question": "After a famous long underwater backstroke win at Seoul 1988, the rules changed. Today, in backstroke, butterfly and freestyle, how far from the wall must a swimmer's head break the surface?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28486",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Space has rules too, even though nobody up there writes parking tickets.",
+      "question": "China joined the 1967 Outer Space Treaty in 1983. Which of these does the treaty NOT forbid?",
+      "answer": "Putting military satellites in orbit",
+      "wrong_answers": [
+        "Putting nuclear weapons in orbit",
+        "Claiming the Moon as a country's land",
+        "Building military bases on the Moon"
+      ],
+      "hints": [
+        "The treaty keeps space peaceful and shared, but it does not ban every military use.",
+        "Weapons of mass destruction and claims to own the Moon or planets are clearly out.",
+        "Many armies today use spacecraft to watch, guide and talk from orbit."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Earth from orbit",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEarth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg/3840px-Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "NASA / Apollo 11 · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "NASA / Apollo 11",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-NASA"
+        ]
+      },
+      "fun_fact": "The treaty calls astronauts “envoys of mankind”, and every member country must help them if they land in trouble on its territory.",
+      "subcategory": "space-race-and-astronauts",
+      "style": null,
+      "concept": "Outer Space Treaty",
+      "axes": {
+        "move": "odd_one_out",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "word",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "The facts check out. China joined in December 1983. Article IV bans nuclear weapons and other WMD in orbit and military bases on celestial bodies, Article II bans national claims, and military satellites are not banned. The 'envoys of mankind' line is from Article V. The bundle fit is weak: this is an international treaty from the US, USSR and UK, and the China angle is only the year it joined. It belongs in base rather than chinese-base. Most players can work out that armies use satellites, and hint 2 makes that easier, so it is closer to 12 than 14. Fun is only middling: it reads like a dry civics question. The 'NOT' question form works and the options are cleanly separate. The media is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-141",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
     }
   ]
 }

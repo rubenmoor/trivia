@@ -70,12 +70,14 @@
     {
       "name": "Jiang Jin",
       "facet": "China at the FIFA World Cup",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Qi Hong",
       "facet": "China at the FIFA World Cup",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: Qi Hong is an obscure 2002 World Cup squad member; I'm not confident of facts about him himself (matches played, records), and none of the options (record/place, photo count, number estimate) gives a fair question about him rather than about China's 2002 campaign."
     },
     {
       "name": "Shenyang Wulihe Stadium",
@@ -115,12 +117,14 @@
     {
       "name": "Pu Wei",
       "facet": "Chinese women's football team",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: Pu Wei is too obscure even for specialists in a Chinese family setting, and I'm not confident about any record of hers. No option fits: she holds no place-type record, and a photo-count question about a little-known player would be forced."
     },
     {
       "name": "Bai Jie",
       "facet": "Chinese women's football team",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "unaskable: Bai Jie is too obscure for a fair question. I'm not confident of the details of her career, such as which matches she played at the 1999 Women's World Cup. None of the options works either: no real-world record with a place as the answer centres on her, and a photo of her where players count a number isn't possible."
     },
     {
       "name": "Zhang Rui",
@@ -200,7 +204,8 @@
     {
       "name": "Estadio Centenario",
       "facet": "Host countries and stadiums",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Uruguay 1930",
@@ -300,12 +305,14 @@
     {
       "name": "Maracanazo",
       "facet": "Champions and famous finals",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Miracle of Bern",
       "facet": "Champions and famous finals",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "2022 World Cup final",
@@ -405,7 +412,8 @@
     {
       "name": "Just Fontaine",
       "facet": "Football World Cup legends",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "Roberto Baggio",
@@ -415,7 +423,8 @@
     {
       "name": "Lothar Matthäus",
       "facet": "Football World Cup legends",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Gianluigi Buffon",
@@ -430,22 +439,26 @@
     {
       "name": "Roger Milla",
       "facet": "Football World Cup legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Lev Yashin",
       "facet": "Football World Cup legends",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Garrincha",
       "facet": "Football World Cup legends",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Gerd Müller",
       "facet": "Football World Cup legends",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "Park Ji-sung",
@@ -480,7 +493,8 @@
     {
       "name": "Pickles the dog",
       "facet": "Trophies, mascots and balls",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "FIFA Women's World Cup Trophy",
@@ -520,12 +534,14 @@
     {
       "name": "Footix",
       "facet": "Trophies, mascots and balls",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "World Cup Willie",
       "facet": "Trophies, mascots and balls",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Naranjito",
@@ -566,7 +582,8 @@
     {
       "name": "Adidas Tango",
       "facet": "Trophies, mascots and balls",
-      "known_at": 13
+      "known_at": 13,
+      "skips": 1
     },
     {
       "name": "FIFA",
@@ -777,7 +794,8 @@
     {
       "name": "Yugoslavia national basketball team",
       "facet": "FIBA Basketball World Cup",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "ITTF Table Tennis World Cup",
@@ -792,7 +810,8 @@
     {
       "name": "FIVB? no",
       "facet": "Table tennis and other World Cups",
-      "known_at": 15
+      "known_at": 15,
+      "skips": 1
     },
     {
       "name": "FINA Diving World Cup",

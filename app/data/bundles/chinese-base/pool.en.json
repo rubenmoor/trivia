@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "dfe405bc",
+  "hash": "c134cdd6",
   "questions": [
     {
       "id": "q-21210",
@@ -236625,6 +236625,951 @@
         "license_url": null,
         "author": "Yan Liben",
         "author_url": "https://en.wikipedia.org/wiki/en:Yan_Liben",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28448",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "chinese-sports-stars",
+      "bundle": "chinese-base",
+      "description": "Blink twice, sneeze once, and the whole race is already over.",
+      "question": "At Barcelona 1992, Zhuang Yong won the women's 100 m freestyle, China's first Olympic swimming gold. About how long did her winning swim take?",
+      "answer": "About 55 seconds",
+      "wrong_answers": [
+        "About 49 seconds",
+        "About 62 seconds",
+        "About 70 seconds"
+      ],
+      "hints": [
+        "Today's best men swim this distance in under 47 seconds.",
+        "The women's world record at the time was a little under 55 seconds.",
+        "Her Olympic record time was just over 54 and a half seconds."
+      ],
+      "fun_fact": "Zhuang Yong swam 54.64 seconds, an Olympic record, and beat American star Jenny Thompson by 0.2 seconds.",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg/3840px-Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APublic_Swimming_Pool_in_Melbourne_VIC_Australia.jpg",
+        "credit": "KeepActive Australia from Melbourne, VIC, Australia · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KeepActive Australia from Melbourne, VIC, Australia",
+        "author_url": "https://keepactive.com.au/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28449",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "crewed-spaceflight",
+      "bundle": "chinese-base",
+      "description": "China's rockets changed their diet, and the new menu is a lot less poisonous.",
+      "question": "Older Long March rockets burned toxic hydrazine-type fuel. The newer YF-100 engine, first flown in 2015, switched to what?",
+      "answer": "Kerosene and liquid oxygen",
+      "wrong_answers": [
+        "Liquid hydrogen and liquid oxygen",
+        "Methane and liquid oxygen",
+        "Solid rubber-based propellant"
+      ],
+      "hints": [
+        "The change made launches cleaner and cheaper than with the old fuel.",
+        "One half of the mix is close to what burns in jet airliners.",
+        "A refined oil product, plus a super-cold gas taken from the air."
+      ],
+      "fun_fact": "Each Long March 5 carries eight YF-100 engines, two on each of its four side boosters.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Shenzhou_13_roll_out.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShenzhou_13_roll_out.jpg",
+        "credit": "China News Service · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "China News Service",
+        "author_url": "https://en.wikipedia.org/wiki/en:China_News_Service",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28450",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "modern-tv-dramas",
+      "bundle": "chinese-base",
+      "description": "Everyone in the palace stays out of her way, and so does the palace cat.",
+      "question": "I'm the proudest beauty at court in the drama Empresses in the Palace (甄嬛传). My family name is Nian (年), and my big brother is a mighty general. Who am I?",
+      "answer": "Consort Hua (华妃)",
+      "wrong_answers": [
+        "Zhen Huan (甄嬛)",
+        "Empress Yixiu (宜修)",
+        "Shen Meizhuang (沈眉庄)"
+      ],
+      "hints": [
+        "At the start of the story, I am the emperor's favorite, and I make life very hard for the new girls.",
+        "My full name is Nian Shilan (年世兰), and Jiang Xin (蒋欣) plays me.",
+        "I live in Yikun Palace (翊坤宫), and my title is one character followed by “consort” (妃)."
+      ],
+      "fun_fact": "Consort Hua's brother in the drama is based on the real Qing general Nian Gengyao (年羹尧), who served the Yongzheng Emperor.",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Long_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg/3840px-Long_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALong_corridor_in_Six_Western_Palaces%2C_Forbidden_City.jpg",
+        "credit": "Daniel Case · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Daniel Case",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daniel_Case",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28452",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "crewed-spaceflight",
+      "bundle": "chinese-base",
+      "description": "It drinks the coldest drinks in the world and still gets fired up.",
+      "question": "The YF-77, China's first big hydrogen-oxygen rocket engine, powers the core stage of the Long March 5. In which year did it first fly?",
+      "answer": "2016",
+      "wrong_answers": [
+        "2008",
+        "2012",
+        "2020"
+      ],
+      "hints": [
+        "It was in the 2010s.",
+        "Tiangong-2 went into orbit that same year, and Shenzhou 11 flew up to it.",
+        "The new Wenchang (文昌) launch site on Hainan had its very first launch in June of that year, a few months earlier."
+      ],
+      "fun_fact": "A Long March 5 core stage has two YF-77 engines, burning liquid hydrogen at about −253 °C.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Latitude_Navier_engine_firing_test_at_SaxaVord_Spaceport_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALatitude_Navier_engine_firing_test_at_SaxaVord_Spaceport_1.jpg",
+        "credit": "Latitude · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Latitude",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28453",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "mega-projects",
+      "bundle": "chinese-base",
+      "description": "Guizhou's mountains are holding something very big in their lap.",
+      "question": "In a round valley in Guizhou's hills sits a giant bowl of metal panels, 500 m (1,640 ft) wide, the biggest of its kind in the world. What is it?",
+      "answer": "A telescope",
+      "wrong_answers": [
+        "A dam",
+        "A stadium",
+        "A solar farm"
+      ],
+      "hints": [
+        "It works best when everyone nearby turns off their phones.",
+        "Scientists use it to find far-away stars and other objects in space.",
+        "Its nickname is 中国天眼 (Zhōngguó Tiānyǎn, “China's Sky Eye”)."
+      ],
+      "fun_fact": "FAST's dish is made of about 4,450 triangular panels, and it covers about the area of 30 football fields.",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Water_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg/3840px-Water_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWater_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_%28panoramic%29.jpg",
+        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Basile Morin",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Basile_Morin",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28454",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "crewed-spaceflight",
+      "bundle": "chinese-base",
+      "description": "A desert famous for golden poplar trees has a very loud neighbor.",
+      "question": "China's oldest launch center sits in Ejin Banner (额济纳旗), Inner Mongolia. In which year was it founded?",
+      "answer": "1958",
+      "wrong_answers": [
+        "1949",
+        "1966",
+        "1975"
+      ],
+      "hints": [
+        "It was founded before China's first satellite went up in 1970.",
+        "It was founded within the first ten years of the People's Republic, while Soviet experts were still helping China.",
+        "It was founded in the same year the Great Leap Forward began."
+      ],
+      "fun_fact": "Although it sits in Inner Mongolia, it is called the Jiuquan Satellite Launch Center, after the nearest big city in Gansu. Every crewed Shenzhou mission has launched from there.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://live.staticflickr.com/7008/6472744427_55598e0329_b.jpg",
+        "source_url": "https://www.flickr.com/photos/8552491@N07/6472744427",
+        "credit": "Astro Zhang Yu · CC BY-SA 2.0 · Flickr via Openverse",
+        "provider": "openverse",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "author": "Astro Zhang Yu",
+        "author_url": "https://www.flickr.com/photos/8552491@N07",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28455",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "mega-projects",
+      "bundle": "chinese-base",
+      "description": "A Beijing building that saw more happy shouting in 2008 than any birthday party ever.",
+      "question": "More world records were broken in this building than anywhere else at the 2008 Beijing Olympics. Its walls are made of puffy plastic cushions. What is it called?",
+      "answer": "Water Cube (水立方)",
+      "wrong_answers": [
+        "Bird's Nest (鸟巢)",
+        "Ice Ribbon (冰丝带)",
+        "Giant Egg (巨蛋)"
+      ],
+      "hints": [
+        "It stands in Beijing's Olympic Park, next to another famous stadium.",
+        "Michael Phelps won eight gold medals inside it.",
+        "Its name contains the thing you swim in."
+      ],
+      "fun_fact": "For the 2022 Winter Olympics, the pool was covered with ice and it became the “Ice Cube” (冰立方) for curling.",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Olympic_Rings_-_geograph.org.uk_-_3074642.jpg/3840px-Olympic_Rings_-_geograph.org.uk_-_3074642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOlympic_Rings_-_geograph.org.uk_-_3074642.jpg",
+        "credit": "Colin Smith · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Colin Smith",
+        "author_url": "https://www.geograph.org.uk/profile/3972",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28456",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "modern-tv-dramas",
+      "bundle": "chinese-base",
+      "description": "Why say a small word like “I” when you can name a whole building after yourself?",
+      "question": "In palace dramas, every consort must come to greet me each morning, and I call myself 本宫 (běn gōng, “this palace”). Who am I?",
+      "answer": "The empress",
+      "wrong_answers": [
+        "The emperor",
+        "The crown prince",
+        "A noble consort (贵妃)"
+      ],
+      "hints": [
+        "The emperor uses a different word for himself: 朕 (zhèn).",
+        "Servants call me 娘娘 (niángniang), and I am the head of the inner palace.",
+        "I'm the emperor's principal wife."
+      ],
+      "fun_fact": "In palace dramas like Empresses in the Palace (甄嬛传), high-ranking consorts (妃 and above) may also say 本宫; lower-ranked ones call themselves 嫔妾 (pín qiè).",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Palace_of_Heavenly_Purity_%2820220218132818%29.jpg/3840px-Palace_of_Heavenly_Purity_%2820220218132818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APalace_of_Heavenly_Purity_%2820220218132818%29.jpg",
+        "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "N509FZ",
+        "author_url": "https://commons.wikimedia.org/wiki/User:N509FZ",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28457",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "chinese-sports-stars",
+      "bundle": "chinese-base",
+      "description": "Barcelona is famous for Gaudí, but in 1992 the artists everyone watched were in the pool.",
+      "question": "At Barcelona 1992, Qian Hong won the women's 100 m butterfly. How many swimming gold medals did China's women win at those Games?",
+      "answer": "4",
+      "wrong_answers": [
+        "2",
+        "3",
+        "5"
+      ],
+      "hints": [
+        "Qian Hong wasn't China's only female swimming champion in Barcelona.",
+        "Zhuang Yong also won gold, in the 100 m freestyle.",
+        "Yang Wenyi won the 50 m freestyle, and Lin Li won the 200 m individual medley."
+      ],
+      "fun_fact": "Yang Wenyi set a new world record when she won the 50 m freestyle final in Barcelona.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg/3840px-210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A210_Piscines_Bernat_Picornell%2C_piscina_interior%2C_des_del_pg._Minici_Natal_%28Barcelona%29.jpg",
+        "credit": "Enric · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Enric",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Enric",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28458",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "capital-cities",
+      "bundle": "chinese-base",
+      "description": "Geographers love sorting cities into boxes, and this box has a surprisingly fancy label.",
+      "question": "Bangkok, shown here, is far bigger than any other city in Thailand. What do geographers call a city like this?",
+      "answer": "Primate city",
+      "wrong_answers": [
+        "Satellite city",
+        "Garden city",
+        "Edge city"
+      ],
+      "hints": [
+        "The term is about size and rank within one country, not about the city's age or design.",
+        "An American geographer, Mark Jefferson, named it in 1939.",
+        "Other textbook examples are Paris in France and Lima in Peru."
+      ],
+      "fun_fact": "Mark Jefferson, who coined the term in 1939, argued that a country's largest city tends to be far more than twice the size of its second city.",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bangkok_skytrain_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABangkok_skytrain_sunset.jpg",
+        "credit": "User:Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "User:Diliff",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Diliff",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28460",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "famous-scientists",
+      "bundle": "chinese-base",
+      "description": "The universe keeps its books balanced, and one mathematician found out who does the accounting.",
+      "question": "Emmy Noether's 1918 theorem, praised by Einstein, links every symmetry in physics to a conserved quantity. If physical laws don't change over time, what is conserved?",
+      "answer": "Energy",
+      "wrong_answers": [
+        "Electric charge",
+        "Mass",
+        "Entropy"
+      ],
+      "hints": [
+        "Think about the symmetry: “the same today as tomorrow”, a shift in time.",
+        "Shifting in space conserves momentum; this is time's partner in the same pair.",
+        "It is the quantity measured in joules that can never be created or destroyed."
+      ],
+      "fun_fact": "Noether at first had to give lectures at Göttingen under David Hilbert's name, because women were not allowed to hold a teaching post there.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Emmy-noether-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEmmy-noether-2.jpg",
+        "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Unknown authorUnknown author",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28462",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "modern-tv-dramas",
+      "bundle": "chinese-base",
+      "description": "A martial arts world where everyone has a fancy nickname, and one guest has wandered in from the wrong book.",
+      "question": "Which of these characters does NOT appear in the 2017 drama The Legend of the Condor Heroes (射雕英雄传)?",
+      "answer": "Sun Wukong (孙悟空)",
+      "wrong_answers": [
+        "Guo Jing (郭靖)",
+        "Huang Rong (黄蓉)",
+        "Ouyang Feng (欧阳锋)"
+      ],
+      "hints": [
+        "The odd one out comes from a much older story than Jin Yong's novel.",
+        "Three of these names belong to fighters in the time of the Song dynasty.",
+        "Look for the hero who travels west with a monk."
+      ],
+      "fun_fact": "In the 2017 version, Yang Xuwen (杨旭文) played Guo Jing and Li Yitong (李一桐) played Huang Rong.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Herders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg/3840px-Herders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHerders._in_Khustain_Nuruu_National_Park_%28Mongolia%29_%282%29.jpg",
+        "credit": "Pierre André Leclercq · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Pierre André Leclercq",
+        "author_url": "https://www.wikidata.org/wiki/Q97949455",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28463",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "song-ci",
+      "bundle": "chinese-base",
+      "description": "An ancient Chu poem with a menu longer than most restaurants.",
+      "question": "A Chu Ci poem lists terrors in the east, south, west, north, sky and underworld, then describes feasts, music and palaces in Chu. What was it meant to do?",
+      "answer": "Call back a lost soul",
+      "wrong_answers": [
+        "Coax a hermit back to court",
+        "Pray for rain in a drought",
+        "See off a friend into exile"
+      ],
+      "hints": [
+        "Wang Yi credited it to Song Yu, though Sima Qian believed Qu Yuan wrote it.",
+        "Some say it was written for King Huai of Chu, who died a captive in Qin.",
+        "Its title means “Summoning the ___”: the part of a person that can wander off."
+      ],
+      "fun_fact": "Many lines of 招魂 (Zhāo Hún) end with the particle 些 (suò), thought to be a chant word from Chu shamans' rituals.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pair_of_plates_with_stylized_cloud_designs%2C_1_of_2%2C_Chu_culture%2C_Jiangling%2C_Hubei%2C_China%2C_Warring_States_period%2C_300s-200s_BC%2C_wood%2C_cinnabar%2C_lacquer_-_Portland_Art_Museum_-_Portland%2C_Oregon_-_DSC08575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APair_of_plates_with_stylized_cloud_designs%2C_1_of_2%2C_Chu_culture%2C_Jiangling%2C_Hubei%2C_China%2C_Warring_States_period%2C_300s-200s_BC%2C_wood%2C_cinnabar%2C_lacquer_-_Portland_Art_Museum_-_Portland%2C_Oregon_-_DSC08575.jpg",
+        "credit": "Daderot · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Daderot",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daderot",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28465",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "three-kingdoms-to-sui",
+      "bundle": "chinese-base",
+      "description": "A winged stone cat that has done the night shift for over 1,500 years without a single coffee break.",
+      "question": "Winged stone beasts like this one guard the tomb of Xiao Daocheng, who founded the Southern Qi in 479. Near which city is his tomb?",
+      "answer": "Danyang (丹阳)",
+      "wrong_answers": [
+        "Nanjing (南京)",
+        "Yangzhou (扬州)",
+        "Shaoxing (绍兴)"
+      ],
+      "hints": [
+        "The tomb is not in the old capital Jiankang itself, but in a smaller town to the east of it, in Jiangsu.",
+        "The Xiao family came from this area, and several emperors of Southern Qi and Liang were buried there.",
+        "The city's name starts with the same character as 丹顶鹤 (red-crowned crane)."
+      ],
+      "fun_fact": "The Southern Dynasties tomb beasts around Danyang and Nanjing are some of the largest stone carvings left from that time, and some still stand in the middle of fields.",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg/3840px-Tianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATianlu_at_Tomb_of_Xiao_Luan_%28Emperor_Ming_of_Qi%29%2C_Jinglin%2C_Danyang%2C_Jiangsu%2C_China.jpg",
+        "credit": "Llull juny · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Llull juny",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Llull_juny",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28466",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "space-race-and-astronauts",
+      "bundle": "chinese-base",
+      "description": "Before a trip to space, even astronauts have to stand in front of the wardrobe and pick the right outfit.",
+      "question": "On Shenzhou 5 on 15 October 2003, Yang Liwei wore a suit of about 10 kg inside the capsule. What kind of suit was it?",
+      "answer": "A pressure suit for launch and landing",
+      "wrong_answers": [
+        "A spacewalk suit for work outside",
+        "A Moon suit for walking on the surface",
+        "A g-suit for centrifuge training"
+      ],
+      "hints": [
+        "Every Shenzhou astronaut wears one on every flight.",
+        "It is not the suit Zhai Zhigang wore for China's first spacewalk on Shenzhou 7 in 2008.",
+        "The crew wear it strapped into their seats, plugged into the ship's air supply by a hose."
+      ],
+      "fun_fact": "China's first Shenzhou cabin suits were based on the Russian Sokol (“falcon”) suit, which Soyuz crews have worn since 1973.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Maquette_d%27un_vaisseau_Shenzhou.jpg/3840px-Maquette_d%27un_vaisseau_Shenzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMaquette_d%27un_vaisseau_Shenzhou.jpg",
+        "credit": "Hibiki Watabe · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Hibiki Watabe",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28467",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "mega-projects",
+      "bundle": "chinese-base",
+      "description": "A walk so thrilling that your knees vote to stay at home.",
+      "question": "This bridge opened in Zhangjiajie (张家界) in 2016 and hangs about 300 m above a canyon. What is its floor made of?",
+      "answer": "Glass panels",
+      "wrong_answers": [
+        "Bamboo poles",
+        "Wooden planks",
+        "Stone slabs"
+      ],
+      "hints": [
+        "The bridge is in the mountains of Hunan Province.",
+        "Each floor panel is made of three thin layers pressed together.",
+        "You can see the bottom of the canyon right through the floor under your shoes."
+      ],
+      "fun_fact": "Before the bridge opened, people hit its floor with sledgehammers and drove a car across it to show it was safe.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Piliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg/3840px-Piliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APiliers_de_gr%C3%A8s_des_monts_Tianzi%2C_Zhangjiajie_%282026%29.jpg",
+        "credit": "ICOLEF / visualtravelguide.com · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "ICOLEF / visualtravelguide.com",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Laurent_ICOLEF",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28468",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "mega-projects",
+      "bundle": "chinese-base",
+      "description": "A factory that makes something you can't see, and sends it all away through wires.",
+      "question": "What kind of power plant is shown in this photo?",
+      "answer": "Coal power plant (燃煤电厂)",
+      "wrong_answers": [
+        "Hydropower station (水电站)",
+        "Wind farm (风电场)",
+        "Solar farm (光伏电站)"
+      ],
+      "hints": [
+        "China gets more of its electricity from this kind of plant than from any other kind.",
+        "This kind of plant can run day and night, in any weather, without needing wind, sunshine or a river.",
+        "Its fuel is a black rock dug out of mines and brought in by long trains."
+      ],
+      "fun_fact": "The huge round towers at many power plants mostly give off water vapor, not smoke: it is steam from cooling the water.",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg/3840px-Bridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABridgeport_Chimney%2C_former_coal_plant_in_Connecticut.jpg",
+        "credit": "Quintin Soloviev · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Quintin Soloviev",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Quintinsoloviev",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28469",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "world-cups",
+      "bundle": "chinese-base",
+      "description": "The summer of 1999, when living rooms all over China cheered for eleven women in red.",
+      "question": "Under coach Ma Yuanan, China's women had their best-ever World Cup: a final lost on penalties, watched by over 90,000 fans. Which country hosted it?",
+      "answer": "United States",
+      "wrong_answers": [
+        "Sweden",
+        "China",
+        "Germany"
+      ],
+      "hints": [
+        "China's opponent in that final was also the host team.",
+        "The hosts had already won the first Women's World Cup, in 1991.",
+        "The final was played at the Rose Bowl, near Los Angeles."
+      ],
+      "fun_fact": "China's Sun Wen was named best player of the 1999 Women's World Cup, and she shared the top scorer award too.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/MRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg/3840px-MRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMRF-D_24_3_Marines_play_soccer_against_the_Navy_Football_Federation_Australia_%288516023%29.jpg",
+        "credit": "U.S. Marine Corps photo by Cpl. Earik Barton · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "U.S. Marine Corps photo by Cpl. Earik Barton",
+        "author_url": "https://www.dvidshub.net/portfolio/1773541",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28471",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "world-cups",
+      "bundle": "chinese-base",
+      "description": "A date Chinese football fans still remember, even though they'd much rather forget it.",
+      "question": "In the “5·19” match (五·一九), China lost 1–2 to Hong Kong in Beijing and missed the World Cup. In which year was it?",
+      "answer": "1985",
+      "wrong_answers": [
+        "1965",
+        "1997",
+        "2005"
+      ],
+      "hints": [
+        "It happened years before China first played at a World Cup, in 2002.",
+        "It happened after China's reform and opening-up (改革开放) began in 1978.",
+        "The match was a qualifier for the 1986 World Cup in Mexico."
+      ],
+      "fun_fact": "China needed only a draw at Beijing's Workers' Stadium (工人体育场) that day, but Hong Kong won 2–1 and went through to the next round instead.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Beijing_Workers_Stadium%2C_Sep_2023.jpg/3840px-Beijing_Workers_Stadium%2C_Sep_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABeijing_Workers_Stadium%2C_Sep_2023.jpg",
+        "credit": "HMGiovanniV · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "HMGiovanniV",
+        "author_url": "https://commons.wikimedia.org/wiki/User:HMGiovanniV",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28472",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "space-race-and-astronauts",
+      "bundle": "chinese-base",
+      "description": "China's first astronaut had no time for a nap: there was a whole planet to lap.",
+      "question": "On 15 October 2003, Yang Liwei flew Shenzhou 5 (神舟五号) for about 21 hours. How many times did he circle Earth?",
+      "answer": "14",
+      "wrong_answers": [
+        "7",
+        "24",
+        "40"
+      ],
+      "hints": [
+        "He went around Earth many times, but not once every hour.",
+        "One trip around Earth in low orbit takes about an hour and a half.",
+        "Divide about 21 hours by about 90 minutes."
+      ],
+      "fun_fact": "Yang Liwei's flight made China the third country to send a person into space on its own rocket, after the Soviet Union and the United States.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shenzhou-5_mockup_and_parachute_at_NMC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShenzhou-5_mockup_and_parachute_at_NMC.jpg",
+        "credit": "Shujianyang · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Shujianyang",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shujianyang",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28473",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "confucianism",
+      "bundle": "chinese-base",
+      "description": "Two thinkers shared one school, then waited more than 2,000 years for their homework to be dug up.",
+      "question": "In 1993, bamboo slips with texts linked to the school of Zisi and Mencius were found in a tomb at Guodian (郭店). In which province?",
+      "answer": "Hubei",
+      "wrong_answers": [
+        "Hunan",
+        "Shandong",
+        "Henan"
+      ],
+      "hints": [
+        "Guodian is not in the homeland of Confucius and Mencius: the texts were buried far to the south.",
+        "The slips are written in the script of the southern kingdom of Chu.",
+        "Guodian lies near Jingmen, just north of Jingzhou, once the Chu capital Ying."
+      ],
+      "fun_fact": "Among the Guodian slips is a short text called 鲁穆公问子思, in which Duke Mu of Lu asks Zisi, Confucius's grandson, what makes a loyal minister.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28475",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "world-cups",
+      "bundle": "chinese-base",
+      "description": "Basketball's biggest tournament is packing sunscreen for its first trip to a brand-new neighborhood.",
+      "question": "In 2027, the Basketball World Cup goes to the Arab world for the first time. Which country hosts it?",
+      "answer": "Qatar",
+      "wrong_answers": [
+        "Bahrain",
+        "Kuwait",
+        "United Arab Emirates"
+      ],
+      "hints": [
+        "The host is a small country on the Persian Gulf.",
+        "It sits on a peninsula, and its only land border is with Saudi Arabia.",
+        "Its capital is Doha, and it hosted the 2022 soccer World Cup."
+      ],
+      "fun_fact": "Qatar covers only about 11,600 km², less than Beijing Municipality, yet it hosted the 2022 soccer World Cup and was chosen to host the 2027 Basketball World Cup too.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg/3840px-2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2019_NCAA_Men%27s_Basketball_Finals_Game_3_crowd.jpg",
+        "credit": "Howard the Duck · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Howard the Duck",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Howard_the_Duck",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28481",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "space-race-and-astronauts",
+      "bundle": "chinese-base",
+      "description": "China's first orbiting space traveller couldn't talk, but it could definitely sing.",
+      "question": "In which year did China launch its first satellite, Dong Fang Hong 1 (东方红一号)?",
+      "answer": "1970",
+      "wrong_answers": [
+        "1964",
+        "1975",
+        "1984"
+      ],
+      "hints": [
+        "It happened during the space race between the USA and the Soviet Union.",
+        "It came a few years after China's first atomic bomb test in 1964.",
+        "Apollo 11 had landed on the Moon the year before."
+      ],
+      "fun_fact": "Dong Fang Hong 1 played the song “The East Is Red” from orbit, and its launch day, 24 April, is now China's Space Day (中国航天日).",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Jiuquan_Launch_Center_Vertical_Assembly_Building.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AJiuquan_Launch_Center_Vertical_Assembly_Building.png",
+        "credit": "中国新闻网 · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "中国新闻网",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28482",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "swimming",
+      "bundle": "chinese-base",
+      "description": "Some swimmers break records; this one breaks them so often he should get a discount on stopwatches.",
+      "question": "At which World Championships did Pan Zhanle swim his first 100 m freestyle world record, 46.80 s?",
+      "answer": "Doha 2024",
+      "wrong_answers": [
+        "Fukuoka 2023",
+        "Budapest 2022",
+        "Gwangju 2019"
+      ],
+      "hints": [
+        "He did not set it in the individual 100 m race, but on the first leg of a relay.",
+        "These Championships were held in winter, because a summer meet in the host city would have been far too hot.",
+        "The host city is a Gulf capital, and the meet came about half a year before Paris 2024."
+      ],
+      "fun_fact": "Doha 2024 was the first World Aquatics Championships held in the Middle East, and Pan Zhanle beat his own record again at Paris 2024 with 46.40 s.",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg/3840px-Lillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALillie_Nordmann%2C_2023_Pac-12_Championships%2C_200_yard_freestyle_preliminaries_post-race_-_24_February_2023.jpg",
+        "credit": "Tanis Coralee Leonhardi · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tanis Coralee Leonhardi",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Tanis_Coralee_Leonhardi",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28483",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "world-cups",
+      "bundle": "chinese-base",
+      "description": "Before the first kick in Korea and Japan, some colorful aliens had already taken the field.",
+      "question": "The Spheriks were the mascots of the 2002 World Cup, China's first World Cup finals. How many Spheriks were there?",
+      "answer": "3",
+      "wrong_answers": [
+        "2",
+        "5",
+        "11"
+      ],
+      "hints": [
+        "They came from a made-up world called Atmozone, where they played a made-up sport.",
+        "The group had one coach and a few players.",
+        "It is one more than the number of countries that hosted that World Cup."
+      ],
+      "fun_fact": "The three Spheriks were named Ato, Kaz and Nik: Ato was the coach, and Kaz and Nik were the players.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Seoul_World_Cup_Stadium_%282018%29_07.jpg/3840px-Seoul_World_Cup_Stadium_%282018%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASeoul_World_Cup_Stadium_%282018%29_07.jpg",
+        "credit": "JukoFF · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "JukoFF",
+        "author_url": "https://commons.wikimedia.org/wiki/User:JukoFF",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28485",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "swimming",
+      "bundle": "chinese-base",
+      "description": "Swimming fast underwater is allowed, just not all the way to the other end.",
+      "question": "In backstroke, butterfly and freestyle races, how far from the wall must a swimmer's head break the surface?",
+      "answer": "15 m",
+      "wrong_answers": [
+        "10 m",
+        "20 m",
+        "25 m"
+      ],
+      "hints": [
+        "Breaststroke has a different rule, so this limit doesn't apply to it.",
+        "Marks on the lane ropes and the pool edge show the limit, and it's less than half of a 50 m pool.",
+        "It's exactly 30% of the length of an Olympic pool."
+      ],
+      "fun_fact": "At Seoul 1988, Japan's Suzuki Daichi stayed underwater for about 30 m with his dolphin kick and won the 100 m backstroke gold.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Michael-Phelps-dolphin-kick.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMichael-Phelps-dolphin-kick.png",
+        "credit": "Youtube:MP Michael Phelps · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Youtube:MP Michael Phelps",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28486",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "space-race-and-astronauts",
+      "bundle": "chinese-base",
+      "description": "Space has rules too, even though nobody up there writes parking tickets.",
+      "question": "China joined the 1967 Outer Space Treaty in 1983. Which of these does the treaty NOT forbid?",
+      "answer": "Putting military satellites in orbit",
+      "wrong_answers": [
+        "Putting nuclear weapons in orbit",
+        "Claiming the Moon as a country's land",
+        "Building military bases on the Moon"
+      ],
+      "hints": [
+        "The treaty keeps space peaceful and shared, but it does not ban every military use.",
+        "Weapons of mass destruction and claims to own the Moon or planets are clearly out.",
+        "Many armies today use spacecraft to watch, guide and talk from orbit."
+      ],
+      "fun_fact": "The treaty calls astronauts “envoys of mankind”, and every member country must help them if they land in trouble on its territory.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg/3840px-Earth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEarth%2C_Moon_and_Lunar_Module%2C_AS11-44-6643.jpg",
+        "credit": "NASA / Apollo 11 · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "NASA / Apollo 11",
+        "author_url": null,
         "excerpt": null
       },
       "background": null

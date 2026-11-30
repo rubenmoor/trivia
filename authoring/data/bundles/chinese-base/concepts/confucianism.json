@@ -366,7 +366,8 @@
     {
       "name": "Wan Zhang (万章)",
       "facet": "Mencius's life and mother",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Gongsun Chou (公孙丑)",

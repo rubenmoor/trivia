@@ -572,7 +572,8 @@
     {
       "name": "Great Rites Controversy",
       "facet": "Officials, eunuchs and court politics",
-      "known_at": 14
+      "known_at": 14,
+      "skips": 1
     },
     {
       "name": "Court beating",
@@ -737,7 +738,8 @@
     {
       "name": "Wei Liangfu",
       "facet": "Ming novels and theater",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "overlap like q-25905: People call me the “ancestor of a hundred operas” (百戏之祖). In 2001 UNESCO honoured me, and my name comes from a town near Suzhou. What am I? → Kunqu (昆曲)"
     },
     {
       "name": "Feng Menglong",
@@ -822,7 +824,8 @@
     {
       "name": "Yuan Ye",
       "facet": "Porcelain, painting and crafts",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "used_up: The pool already asks for the book's title from its author, Ji Cheng (计成), and its print date, so asking for the author would just repeat that question. The book's other well-known facts are ideas rather than objects, such as 借景 (borrowed scenery), or obscure details, such as its Japanese title 夺天工. None of these fits a close-up photo of a thing, a record-holding person from pop culture, or a counted number from a photo."
     },
     {
       "name": "Thirteen Ming Tombs",
