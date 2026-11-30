@@ -1,7 +1,7 @@
 """Drafting readiness for chinese-base (plan 232): pick, gaps, concept seeding, overlap, the pilot size, scope and rule
 in the prompts. Fixture pool with base, chinese-base copies (a reused subcategory) and new subcategories; the real
 chinese-base taxonomy, scopes and related.json; stubbed claude, no network."""
-import argparse, contextlib, io, json, math, sys, tempfile, unittest
+import argparse, contextlib, io, json, math, random, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
@@ -175,6 +175,21 @@ class Overlap(Fixture):
         lst = concepts.load("base", REUSED)
         self.assertEqual([c["name"] for c in concepts.unused(lst, {})], ["Potato"])
         self.assertEqual(lst["concepts"][0]["retired"], "overlap like q-0009")
+
+    def test_declined_concept_is_drawn_last_and_retired_on_second_skip(self):
+        concepts.save(B, REUSED, {"subcategory": REUSED, "facets": ["Roots"], "axis_fit": FIT,
+                                  "concepts": [{"name": "Carrot", "facet": "Roots", "known_at": 4},
+                                               {"name": "Potato", "facet": "Roots", "known_at": 4}]})
+        slots = [{"concept": "Carrot"}]
+        skip = [{"slot": 0, "retire": "no", "reason": "belongs in base"}]
+        qgen.retire(B, REUSED, slots, skip)
+        lst = concepts.load(B, REUSED)
+        self.assertEqual(lst["concepts"][0]["skips"], 1)
+        self.assertEqual({c["name"] for c in concepts.draw_concepts(lst, {}, [4], random.Random(1))}, {"Potato"})
+        qgen.retire(B, REUSED, slots, skip)
+        lst = concepts.load(B, REUSED)
+        self.assertIn("belongs in base", lst["concepts"][0]["retired"])
+        self.assertEqual([c["name"] for c in concepts.unused(lst, {})], ["Potato"])
 
     def test_already_asked_sees_the_copy(self):
         concepts.save(B, REUSED, {"subcategory": REUSED, "facets": ["Roots"], "axis_fit": FIT,
