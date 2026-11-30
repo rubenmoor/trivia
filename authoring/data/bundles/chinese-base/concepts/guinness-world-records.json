@@ -321,7 +321,8 @@
     {
       "name": "Brain",
       "facet": "Human body records",
-      "known_at": 2
+      "known_at": 2,
+      "retired": "overlap like q-2266: Ancient Egyptians threw it away when making mummies. It uses about a fifth of your body's energy. Your awareness comes from it. What is it? → The brain"
     },
     {
       "name": "Blood vessels",
@@ -426,7 +427,8 @@
     {
       "name": "Tangyuan",
       "facet": "Giant food and festival records",
-      "known_at": 2
+      "known_at": 2,
+      "retired": "unaskable: I can't name a giant-tangyuan world record (size, weight or count, with place and year) that I'm sure is true, so there is no reliable 'record' question. Option 1 needs a person in a photo, which doesn't fit a food. Option 3 needs places as the four options, which doesn't fit tangyuan either. Asking simply which food is eaten at the Lantern Festival would no longer be a world-records question."
     },
     {
       "name": "Longevity noodles",

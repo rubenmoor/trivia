@@ -427,7 +427,8 @@
     {
       "name": "Three Gorges Dam",
       "facet": "Rain, floods and droughts",
-      "known_at": 5
+      "known_at": 5,
+      "retired": "overlap like q-26632: Near the city of Yichang in Hubei stands the world's largest power station. What is it? → Three Gorges Dam"
     },
     {
       "name": "Ya'an, the Rain City",
@@ -502,7 +503,8 @@
     {
       "name": "Wind turbine",
       "facet": "Wind, sand and dust storms",
-      "known_at": 3
+      "known_at": 3,
+      "retired": "overlap like q-27440: Long rows of these line the windy Hexi Corridor (河西走廊) around Jiuquan, one of the world's biggest wind power bases. In which province are they? → Gansu"
     },
     {
       "name": "Singing Sand Mountain (鸣沙山)",
@@ -647,7 +649,8 @@
     {
       "name": "Yurt (蒙古包)",
       "facet": "Northeast and the north",
-      "known_at": 4
+      "known_at": 4,
+      "retired": "overlap like q-21619: Look at the photo: Mongolian nomads in the Gobi Desert live in this round home they can take apart and carry along. What is it called? → Yurt"
     },
     {
       "name": "Snow Town (雪乡)",

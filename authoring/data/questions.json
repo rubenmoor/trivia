@@ -2199639,6 +2199639,4177 @@
         },
         "revised_on": "2026-11-27"
       }
+    },
+    {
+      "id": "q-28393",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "A wedding plan so unusual that a bear flew in from Germany to take a look.",
+      "question": "This director's Tuya's Marriage (图雅的婚事), about a herder woman in Inner Mongolia, won the Golden Bear in Berlin in 2007. Who is he?",
+      "answer": "Wang Quan'an (王全安)",
+      "wrong_answers": [
+        "Jia Zhangke (贾樟柯)",
+        "Wang Xiaoshuai (王小帅)",
+        "Lu Chuan (陆川)"
+      ],
+      "hints": [
+        "He belongs to the 'Sixth Generation' of mainland Chinese directors.",
+        "His later film Apart Together (团圆) opened the Berlin film festival in 2010.",
+        "He shares his family name with the director of Beijing Bicycle, but he is not that man."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Inner Mongolia grassland yurt",
+        "note": "A clear portrait photo of director Wang Quan'an (王全安), e.g. from the Berlin International Film Festival; no caption or name visible.",
+        "source_url": null,
+        "file_url": null,
+        "credit": null
+      },
+      "fun_fact": "Apart from lead actress Yu Nan (余男), most of the cast were real herders from the grasslands.",
+      "subcategory": "chinese-cinema",
+      "style": null,
+      "concept": "Tuya's Marriage",
+      "axes": {
+        "move": "who",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "person",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "Facts are correct (Tuya's Marriage, Golden Bear 2007). The essential portrait photo is a poor choice: almost no one knows Wang Quan'an's face, so the photo adds nothing, and Berlinale photos often carry name captions. An illustrative grassland or yurt image would be better. This is a pure recall fact at the very top of the scale with little to reason from. Zhang Yimou's Golden Bear (q-26737) is a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-104",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "The media slot is still 'essential' and its note asks for a captionless portrait of Wang Quan'an, but every candidate is a yurt or grassland scene, so none fits the slot as specified. A portrait would add nothing anyway, since almost nobody knows his face. Change the role to 'illustrative' and drop the note; then candidate 4 (a row of yurts on the Inner Mongolian grassland) works and gives nothing away. The text itself is fine. No suitable picture found for this question.",
+        "problems": [
+          "media"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28394",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "After making insulin, Shanghai's lab chefs moved on to a molecule even yeast would recognize.",
+      "question": "In 1981, Shanghai scientists made the first fully active man-made RNA, copied from yeast. Its natural form was the first RNA ever sequenced. What kind was it?",
+      "answer": "Transfer RNA (tRNA)",
+      "wrong_answers": [
+        "Messenger RNA (mRNA)",
+        "Ribosomal RNA (rRNA)",
+        "Small interfering RNA (siRNA)"
+      ],
+      "hints": [
+        "It is one of the shortest kinds of RNA in a cell, under 100 building blocks long.",
+        "Textbooks often draw it in a cloverleaf shape.",
+        "Its job is to bring amino acids to the ribosome while a protein is being built."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "yeast cells microscope",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AYeast_cells_in_wet_mount_of_culture.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Yeast_cells_in_wet_mount_of_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Ajay Kumar Chaurasiya · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ajay Kumar Chaurasiya",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Ajay_Kumar_Chaurasiya",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The project started in 1968 and took about 13 years. It was China's next big step in biology after making insulin in 1965.",
+      "subcategory": "chinese-scientists",
+      "style": null,
+      "concept": "Synthetic yeast alanine tRNA",
+      "axes": {
+        "move": "identify",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "group",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "Facts are correct (yeast alanine tRNA, 1981; Holley's 1965 sequencing). The question is long (about 170 characters) and the content is dry. Biology students know 'first RNA sequenced = tRNA', so 13–14 fits better than 15."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-104",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Shortened the question and changed “nucleic acid” to “RNA”, because Khorana's earlier synthetic gene makes the broader claim disputable.",
+        "previous": {
+          "question": "In 1981, Shanghai scientists made the first fully active man-made nucleic acid. They copied it from yeast, and its natural form was the first RNA ever sequenced. What kind of molecule was it?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28395",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Some directors shoot action. This one shoots feelings, and occasionally the odd ghost.",
+      "question": "I started as an assistant director on Hong Kong TV. Anita Mui played a ghost in my film Rouge (胭脂扣), and Maggie Cheung won in Berlin playing Ruan Lingyu in another. Who am I?",
+      "answer": "Stanley Kwan (关锦鹏)",
+      "wrong_answers": [
+        "Ann Hui (许鞍华)",
+        "Wong Kar-wai (王家卫)",
+        "Tsui Hark (徐克)"
+      ],
+      "hints": [
+        "I belong to the Hong Kong 'second wave' of directors who came after the late-1970s New Wave.",
+        "Many of my films are about women, love and memory, and one is about old Shanghai, based on Wang Anyi's novel The Song of Everlasting Sorrow (长恨歌).",
+        "My film about the silent-film star is called Center Stage (阮玲玉, 1991), and my family name is Guan (关) in Mandarin."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "vintage film camera",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASculpture_of_a_figure_operating_a_vintage_film_camera.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sculpture_of_a_figure_operating_a_vintage_film_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Bembety · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Bembety",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Bembety",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Maggie Cheung's role as Ruan Lingyu in Center Stage won her the Silver Bear for Best Actress at the 1992 Berlin Film Festival.",
+      "subcategory": "hong-kong-cinema",
+      "style": null,
+      "concept": "Stanley Kwan",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "body_senses"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Facts check out (TVB start, Rouge, Center Stage, Silver Bear 1992, Everlasting Regret). The question is a long three-fact riddle, near the length limit, and it's a fairly dry film-buff fact. Ann Hui is a strong distractor. Specialist level, about 14–15."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-104",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28396",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "Some crushes are so secret that even the diary has to promise not to tell.",
+      "question": "In Hidden Love (偷偷藏不住), my best friend's little sister Sang Zhi has a secret crush on me, and I call her 小孩 (xiǎohái, “kid”). Who am I?",
+      "answer": "Duan Jiaxu (段嘉许)",
+      "wrong_answers": [
+        "Xiao Nai (肖奈)",
+        "Han Shangyan (韩商言)",
+        "Jiang Chen (江辰)"
+      ],
+      "hints": [
+        "I'm the friend and university roommate of Sang Zhi's older brother, Sang Yan.",
+        "Chen Zheyuan played me opposite Zhao Lusi in 2023.",
+        "My family name is the same character as in 段落 (paragraph)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Chinese university campus",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAfter_snow_-_International_Campus%2C_Zhejiang_University.png",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/After_snow_-_International_Campus%2C_Zhejiang_University.png/3840px-After_snow_-_International_Campus%2C_Zhejiang_University.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Y Chen · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Y Chen",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Unravel17&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Sang Zhi's brother Sang Yan got his own love story in The First Frost (难哄), another novel by the same author, Zhu Yi (竹已).",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Hidden Love",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 6,
+        "notes": "A 2023 romance drama is mainly known to teens and young adults; 9–10-year-olds are unlikely to know it, so 4 is too low. I'm fairly but not fully sure about the 小孩 nickname. Hint 3 is weak. An illustrative image would be safe here; decorative isn't needed."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-104",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28397",
+      "status": "approved",
+      "difficulty": 12,
+      "description": "A world record that never made it into the record books: a story only real athletics fans know.",
+      "question": "In 1970 in Changsha, Ni Zhiqin beat a world record, but it was never ratified because China wasn't in the world federation. In which event?",
+      "answer": "High jump",
+      "wrong_answers": [
+        "Long jump",
+        "Triple jump",
+        "Pole vault"
+      ],
+      "hints": [
+        "His record was measured in height, not in distance.",
+        "He used the straddle (俯卧式) style, going over the bar face down.",
+        "His mark was 2.29 m, 1 cm better than the Soviet star Valeriy Brumel."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "athletics stadium 1970s",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ANattenberg_Stadion.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nattenberg_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Benjaminkhas07 · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Benjaminkhas07",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Benjaminkhas07&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Ni Zhiqin's 2.29 m in November 1970 was 1 cm higher than Brumel's official record, but only Pat Matzdorf's 2.29 m in July 1971 was ratified.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Ni Zhiqin",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "thing",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 3,
+        "difficulty_estimate": 11,
+        "notes": "Facts check out: Ni Zhiqin cleared 2.29 m in Changsha in November 1970 with the straddle style, Brumel's record was 2.28 m, and Matzdorf's 2.29 m was ratified in 1971. Ni Zhiqin is a fairly well-known name in Chinese sport, so the question may play a little easier than 12. The description only says it is a niche story; it isn't really funny. The question is slightly long at about 140 characters."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-104",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Removed “and no pole” from hint 2 so it no longer rules out the pole vault option, as the final reviewer asked.",
+        "previous": {
+          "hints": [
+            "His record was measured in height, not in distance.",
+            "He used the straddle (俯卧式) style, rolling over the bar face down, and no pole.",
+            "His mark was 2.29 m, 1 cm better than the Soviet star Valeriy Brumel."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28398",
+      "status": "needs_work",
+      "difficulty": 13,
+      "description": "Some people pull an all-nighter before an exam; this one pulled one before a duel and rewrote algebra.",
+      "question": "Évariste Galois (伽罗瓦), who died at 20 after a duel, explained why some equations have no general root formula. What is the lowest degree where this happens?",
+      "answer": "Degree 5",
+      "wrong_answers": [
+        "Degree 3",
+        "Degree 4",
+        "Degree 6"
+      ],
+      "hints": [
+        "Formulas with square and cube roots do exist for some degrees above 2.",
+        "Italian mathematicians found formulas for cubic and quartic equations in the 1500s.",
+        "A few years before Galois, Norwegian Niels Abel proved there is no general formula for the quintic."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "old handwritten letter candle",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALetter_signed_Sara%2C_Boston%2C_to_Wanda_and_Irma_%28Filsinger%29%2C_December_26%2C_1914_-_DPLA_-_0ae779537c8e8c6e4c17ca957e7f05dd_%28page_2%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Letter_signed_Sara%2C_Boston%2C_to_Wanda_and_Irma_%28Filsinger%29%2C_December_26%2C_1914_-_DPLA_-_0ae779537c8e8c6e4c17ca957e7f05dd_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Teasdale, Sara, 1884-1933 · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Teasdale, Sara, 1884-1933",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-US"
+        ]
+      },
+      "fun_fact": "The night before his duel in 1832, Galois scribbled in the margin of his letter, “I have no time,” and mathematicians took decades to fully understand what he had written.",
+      "subcategory": "famous-scientists",
+      "style": null,
+      "concept": "Évariste Galois",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts are correct: Abel–Ruffini, Galois theory, and his \"Je n'ai pas le temps\" margin note. But this is a European mathematician with no Chinese angle, so it goes against the chinese-base rule (China-centred, answerable without any connection to Europe). It belongs in base. The question also mentions his death in a duel. That's mild but avoidable."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-104",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "The question is about a French mathematician and European algebra (Galois, Abel, the 16th-century Italian formulas), with nothing linking it to China. The chinese-base bundle needs questions a Chinese family can answer without any connection to Europe, so this one belongs in base. It can't be rewritten for this bundle without becoming a different question. The picked picture has an unsuitable licence (pd-us-only: PD-US).",
+        "problems": [
+          "media",
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28399",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "An imperial doctor so sharp that even an emperor's tricks behind a curtain couldn't fool him.",
+      "question": "Guo Yu (郭玉), the Eastern Han court physician famed for acupuncture and pulse reading, came from which present-day province?",
+      "answer": "Sichuan",
+      "wrong_answers": [
+        "Anhui",
+        "Henan",
+        "Shandong"
+      ],
+      "hints": [
+        "He did not come from the home province of Hua Tuo or of Zhang Zhongjing.",
+        "His teacher's teacher was an old hermit who fished on a river in the southwest.",
+        "His hometown, Guanghan, is where the bronze masks of Sanxingdui (三星堆) were found."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "acupuncture needles",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AKorean_acupuncture_needle_set.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Korean_acupuncture_needle_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "국립국어원 · CC BY-SA 2.0 kr · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0 kr",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+        "author": "국립국어원",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "To test him, Emperor He of Han hid a woman and a man with delicate hands behind a curtain, and Guo Yu took their pulses and said they could not belong to one person.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Guo Yu (郭玉)",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "Guo Yu of Guanghan (Hou Han Shu) checks out. But knowing a minor physician's home province is close to a fact nobody can reason towards: a weak 15. Hint 1 rules out Anhui and Henan, which leaves a coin-flip. Reads like a dry school fact; the curtain anecdote in the fun fact is the best part."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-105",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28400",
+      "status": "needs_work",
+      "difficulty": 14,
+      "description": "Two birds shouting at a rabbit in the wind: the oldest argument in Chinese art.",
+      "question": "Cui Bai's (崔白) “Magpies and Hare” (双喜图), a Northern Song court painting in color, is nearly 2 m tall. What is it painted on?",
+      "answer": "Silk (绢)",
+      "wrong_answers": [
+        "Xuan paper (宣纸)",
+        "Hemp cloth (麻布)",
+        "Bamboo paper (竹纸)"
+      ],
+      "hints": [
+        "Literati painters started to prefer paper in later dynasties, not in this artist's time.",
+        "Most Song court painters worked on this fine woven material rather than on paper.",
+        "It comes from the cocoons of a caterpillar that eats mulberry leaves."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Cui Bai Magpies and Hare",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACui_Bai_-_Magpies_and_Hare.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cui_Bai_-_Magpies_and_Hare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Cui Bai · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Cui Bai",
+        "author_url": "https://en.wikipedia.org/wiki/en:Cui_Bai",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-auto-expired"
+        ]
+      },
+      "fun_fact": "Cui Bai hid his signature and the date, 1061, in small characters on the tree trunk, so many viewers miss it.",
+      "subcategory": "chinese-painting",
+      "style": null,
+      "concept": "Magpies and Hare (双喜图)",
+      "axes": {
+        "move": "made_of",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "Correct: ink and colour on silk, signature dated 1061 on the trunk. The question piles up detail (size, museum, signature) that doesn't help answer it. Most Song court paintings are on silk, so a cultured adult can reason towards it: closer to 12 than 14. Same painting as q-28389 but a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-105",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "Hint 2 gives the answer away: “fine woven material rather than on paper” rules out both paper options and leaves hemp cloth, which nobody calls fine, so silk is the only fit. Hint 1 already rules out both paper options, so hint 2 should stay vague, for example about Song court workshops or the material's cost, and not describe silk's weave. Optionally, cut “nearly 2 m tall” from the question, since it doesn't help answer it.",
+        "problems": [
+          "giveaway"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Cut the museum and signature details from the question as the reviewer asked, and replaced hint 2, which pointed to the Silk Road, with a vaguer hint.",
+        "previous": {
+          "question": "Cui Bai's (崔白) “Magpies and Hare” (双喜图) is in color and nearly 2 m tall. It is in Taipei's National Palace Museum, and Cui Bai signed it on a tree trunk. What is it painted on?",
+          "hints": [
+            "Literati painters started to prefer paper in later dynasties, not in this artist's time.",
+            "Court robes were made of the same material, and it was traded along a famous road to the west.",
+            "It comes from the cocoons of a caterpillar that eats mulberry leaves."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28401",
+      "status": "approved",
+      "difficulty": 2,
+      "description": "Swapping the loom for the battlefield takes more than a new haircut.",
+      "question": "Sun Wukong is to his flying cloud as Mulan, setting off to war in her father's place, is to her…",
+      "answer": "Horse",
+      "wrong_answers": [
+        "Ox",
+        "Elephant",
+        "Donkey"
+      ],
+      "hints": [
+        "It can't fly, but it's very fast.",
+        "Long ago, soldiers rode this animal into battle.",
+        "In the ballad, she buys one at the east market, with a saddle from the west market."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "traditional Chinese loom weaving",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALijiang_Yunnan_China-Woman-with-weaving-loom-01.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Lijiang_Yunnan_China-Woman-with-weaving-loom-01.jpg/3840px-Lijiang_Yunnan_China-Woman-with-weaving-loom-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "CEphoto, Uwe Aranas",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Cccefalon",
+        "restrictions": [
+          "personality"
+        ],
+        "pd_reasons": []
+      },
+      "fun_fact": "In the Ballad of Mulan (木兰辞), she buys her horse at the east market, the saddle at the west market, the bridle at the south market and the whip at the north market.",
+      "subcategory": "idiom-stories",
+      "style": null,
+      "concept": "Mulan joins the army",
+      "axes": {
+        "move": "analogy",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 2,
+        "notes": "The distractors are weak. An elephant or an ox is easy to rule out for a warrior heading to battle. The other candidates only share the answer 'horse', not the fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-105",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28402",
+      "status": "approved",
+      "difficulty": 13,
+      "description": "Homework set in 1859 that nobody in the class has managed to hand in yet.",
+      "question": "Bernhard Riemann's 1859 guess about the zeros of his zeta function (ζ函数) is still unproven and carries a US$1 million prize. What would a proof pin down?",
+      "answer": "How prime numbers are spread out",
+      "wrong_answers": [
+        "Whether the digits of π are random",
+        "Whether perfect numbers never end",
+        "How fast the universe is expanding"
+      ],
+      "hints": [
+        "It belongs to number theory, the field where Chen Jingrun (陈景润) became famous for his work on the Goldbach conjecture.",
+        "More than 2,000 years ago, Euclid proved that the numbers it is about never run out.",
+        "Think of 2, 3, 5, 7, 11, 13…"
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Bernhard Riemann portrait",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Smithsonian Institution from United States · No restrictions · Wikimedia Commons",
+        "provider": "commons",
+        "license": "No restrictions",
+        "license_url": "https://www.flickr.com/commons/usage/",
+        "author": "Smithsonian Institution from United States",
+        "author_url": "https://www.flickr.com/people/25053835@N03",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The Riemann hypothesis was on David Hilbert's famous 1900 list of 23 problems and on the Clay Institute's 2000 list of seven Millennium Prize Problems, and it is the only problem on both.",
+      "subcategory": "famous-scientists",
+      "style": null,
+      "concept": "Bernhard Riemann",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out: Riemann 1859, the Clay prize, and the fact that it is on both Hilbert's list and the Millennium list. Fit with the bundle is weak. This is a world maths fact with no Chinese angle, so per the bundle rule it belongs in base. Only hint 1 links it to China, through Chen Jingrun. Hints 1 and 2 (Goldbach, then Euclid's infinitely many primes) point strongly at primes early on. The question is near the length limit, and it is a fairly dry school-style item. The distractors are reasonable, and the π one is especially tempting."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-105",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28403",
+      "status": "approved",
+      "difficulty": 6,
+      "description": "A fruity question for anyone who has ever stayed up too late with a fairy romance.",
+      "question": "I've acted since I was a little girl. In Ashes of Love (香蜜沉沉烬如霜) I played Jinmi, a grape spirit. Who am I?",
+      "answer": "Yang Zi (杨紫)",
+      "wrong_answers": [
+        "Zhao Liying (赵丽颖)",
+        "Yang Mi (杨幂)",
+        "Dilraba Dilmurat (迪丽热巴)"
+      ],
+      "hints": [
+        "I was born in Beijing and grew up in front of TV cameras.",
+        "I also played Li Jianjian in Go Ahead (以家人之名) and Xiaoyao in Lost You Forever (长相思).",
+        "My given name is just one character, and it's the color of ripe grapes."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "bunch of purple grapes",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABUNCH_WINE_GRAPES_green_and_purple_close_up_%2848986786716%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/BUNCH_WINE_GRAPES_green_and_purple_close_up_%2848986786716%29.jpg/3840px-BUNCH_WINE_GRAPES_green_and_purple_close_up_%2848986786716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Alabama Extension · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Alabama Extension",
+        "author_url": "https://www.flickr.com/people/184594136@N08",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Before her fairy roles, Yang Zi played the sweet office worker Qiu Yingying in the city drama Ode to Joy (欢乐颂).",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Yang Zi",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 8,
+        "notes": "The facts are correct: Jinmi in Ashes of Love, Li Jianjian, Xiaoyao, Qiu Yingying, born in Beijing. Rated 6, but telling Yang Zi apart from Zhao Liying, Yang Mi and Dilraba needs knowledge of the dramas. Ashes of Love is a romance that teens and adults watch more than 6–10-year-olds, so about 8 fits better. The purple-grape image is fair because it matches the grape-spirit clue, though it slightly echoes the name hint (紫 means purple). Overlap: q-26484 also has Yang Zi as its subject (Xia Xue in Home with Kids), but it asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-105",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28404",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "An illness with a travel plan, checking in at one stop after another on its way deeper into the body.",
+      "question": "Zhang Zhongjing's Treatise on Cold Damage (伤寒论) follows an illness inward through stages, from Taiyang (太阳) to Jueyin (厥阴). How many stages?",
+      "answer": "6",
+      "wrong_answers": [
+        "3",
+        "12",
+        "24"
+      ],
+      "hints": [
+        "The stages are split into a yang group and a yin group.",
+        "The yang group and the yin group have the same number of stages.",
+        "It is half the number of main meridians."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Zhang Zhongjing statue",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHua_Tuo_%28left%29%2C_Sun_Simiao_%28middle%29_and_Zhang_Zhongjing_%28right%29%2C_Lingsheng_Temple.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Hua_Tuo_%28left%29%2C_Sun_Simiao_%28middle%29_and_Zhang_Zhongjing_%28right%29%2C_Lingsheng_Temple.jpg/3840px-Hua_Tuo_%28left%29%2C_Sun_Simiao_%28middle%29_and_Zhang_Zhongjing_%28right%29%2C_Lingsheng_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Huangdan2060 · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Huangdan2060",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Huangdan2060",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Doctors traditionally sum up the Treatise on Cold Damage as “397 rules and 113 formulas” (397法，113方).",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Six channels pattern differentiation (六经辨证)",
+      "axes": {
+        "move": "estimate",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 5,
+        "difficulty_estimate": 13,
+        "notes": "Correct: six channels (六经), Taiyang to Jueyin. Many Chinese adults have heard of 六经辨证, so 13 fits better than 14. A plain number-recall question is a bit dry."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28405",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "A flying dinner plate that nobody is allowed to catch.",
+      "question": "In Eugene in 2022, Feng Bin won the world title in the women's discus. About how far was her winning throw?",
+      "answer": "About 69 m",
+      "wrong_answers": [
+        "About 49 m",
+        "About 59 m",
+        "About 79 m"
+      ],
+      "hints": [
+        "The women's world record, set in 1988, is just under 77 m.",
+        "Her throw was longer than an Olympic swimming pool.",
+        "Think of a number a little under 70."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "women discus throw",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_1952_Summer_Olympics_in_Helsinki_Discus_throw_%28JOKAVIU4K-10%29.tif",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_1952_Summer_Olympics_in_Helsinki_Discus_throw_%28JOKAVIU4K-10%29.tif/lossy-page1-3840px-The_1952_Summer_Olympics_in_Helsinki_Discus_throw_%28JOKAVIU4K-10%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Olympia-kuva Oy · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Olympia-kuva Oy",
+        "author_url": "https://www.wikidata.org/wiki/Q104630221",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Feng Bin's winning throw measured 69.12 m, and two years later she added an Olympic silver medal at Paris 2024.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Feng Bin",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 4,
+        "fun": 2,
+        "description": 5,
+        "difficulty_estimate": 13,
+        "notes": "Facts check out: 69.12 m, the 1988 record of 76.80 m, Paris 2024 silver. Guessing a distance to the nearest 10 m is a dry stats question. Options are evenly spaced, and once you know the record is under 77 m, 79 m is out, so guessing gets easier. After hint 2 only one option is left."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Removed the false 'China's first woman' claim (Li Yanfeng won in 2011) and replaced hint 2 with a vaguer comparison that leaves two options open.",
+        "previous": {
+          "question": "In Eugene in 2022, Feng Bin became China's first woman to win the world title in the discus. About how far was her winning throw?",
+          "hints": [
+            "The women's world record, set in 1988, is just under 77 m.",
+            "Her throw was well past 60 m but still short of the world record.",
+            "Think of a number a little under 70."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28406",
+      "status": "approved",
+      "difficulty": 2,
+      "description": "Long before shops sold kitchen knives, Grandpa Peking had to make his own.",
+      "question": "Peking Man (北京人) lived in a cave at Zhoukoudian, kept fires burning and hunted deer. What did he chip into sharp tools?",
+      "answer": "Stones",
+      "wrong_answers": [
+        "Bronze",
+        "Iron",
+        "Porcelain"
+      ],
+      "hints": [
+        "This was long before anyone learned to melt metal.",
+        "A whole age of early human history is named after this material.",
+        "You can pick it up from a riverbed and knock pieces off to make a sharp edge."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Zhoukoudian Peking Man site",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A66138-Peking-Man-Site_%2828097385664%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/66138-Peking-Man-Site_%2828097385664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "xiquinhosilva",
+        "author_url": "https://www.flickr.com/people/7138083@N04",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The original Peking Man skulls went missing in 1941 during the Second World War, and nobody has found them since.",
+      "subcategory": "early-china",
+      "style": null,
+      "concept": "Stone tools",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "thing",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "Stone tools is correct. Peking Man's control of fire is taught in Chinese schools, but scientists still argue about it. 'Bronze' and 'porcelain' may mean little to a 6-year-old, so 3 fits better than 2. A simple school-fact question."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28407",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Offered a medal and a million dollars, he simply stayed home and said “no, thank you”.",
+      "question": "Grigori Perelman used Ricci flow, posted his proof online in 2002–2003 and turned down the 2006 Fields Medal for it. Which problem did he solve?",
+      "answer": "The Poincaré conjecture",
+      "wrong_answers": [
+        "The Riemann hypothesis",
+        "The Hodge conjecture",
+        "The Kepler conjecture"
+      ],
+      "hints": [
+        "It is one of the seven Millennium Prize Problems, and the only one solved so far.",
+        "Chinese mathematicians Cao Huaidong and Zhu Xiping published a long paper in 2006 working through every detail of this proof.",
+        "It says that a closed 3D space where every loop can shrink to a point must be a sphere, and it is named after a French mathematician."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Saint Petersburg skyline",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASt._Petersburg%27s_skyline_%2821152403441%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/St._Petersburg%27s_skyline_%2821152403441%29.jpg/3840px-St._Petersburg%27s_skyline_%2821152403441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Jorge Láscar from Melbourne, Australia",
+        "author_url": "https://www.flickr.com/people/8721758@N06",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "In 2010 Perelman also turned down the 1 million dollar Millennium Prize, saying the American mathematician Richard Hamilton, who invented Ricci flow, deserved as much credit as he did.",
+      "subcategory": "famous-scientists",
+      "style": null,
+      "concept": "Grigori Perelman",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 2,
+        "fun": 4,
+        "description": 5,
+        "difficulty_estimate": 13,
+        "notes": "Facts check out: Fields Medal 2006, Millennium Prize turned down in 2010 with credit to Hamilton, Cao–Zhu paper 2006. Bundle fit is weak: Perelman and the Poincaré conjecture are world facts with no Chinese core. That makes it a base question, and the Cao–Zhu hint is just added on. Strong distractors."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28408",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Some people leave the office with a cardboard box; this one left with the start of a whole new film studio.",
+      "question": "In 1970, which film producer left Shaw Brothers' Movietown (邵氏影城) to found Golden Harvest (嘉禾), the studio that went on to make Bruce Lee's films?",
+      "answer": "Raymond Chow (邹文怀)",
+      "wrong_answers": [
+        "Run Run Shaw (邵逸夫)",
+        "Chang Cheh (张彻)",
+        "Tsui Hark (徐克)"
+      ],
+      "hints": [
+        "He wasn't a director or an actor. He ran production and publicity at Shaw Brothers.",
+        "His new company later made many of Jackie Chan's hit films in the 1980s.",
+        "He worked as a radio journalist before film, and he founded Golden Harvest with his Shaw colleague Leonard Ho."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Clear Water Bay Hong Kong",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AClear_Water_Bay_%28bay%29_10.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Clear_Water_Bay_%28bay%29_10.jpg/3840px-Clear_Water_Bay_%28bay%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Underwaterbuffalo · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Underwaterbuffalo",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Underwaterbuffalo",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Golden Harvest signed Bruce Lee after Shaw Brothers turned down the deal he asked for, and The Big Boss (1971) broke box-office records in Hong Kong.",
+      "subcategory": "hong-kong-cinema",
+      "style": null,
+      "concept": "Movie Town",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "person",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "Correct: Raymond Chow left Shaw in 1970 and founded Golden Harvest, which made Bruce Lee's films. Hint 3 gives the family name, which can be read straight off the options with characters, so it gives the answer away completely. It's an industry-history fact, a little dry. It touches on q-27371 (Run Run Shaw's studio) but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Hint 3 contained the family name from the answer; replaced it with a strong clue about his career and co-founder.",
+        "previous": {
+          "hints": [
+            "He wasn't a director or an actor. He ran production and publicity at Shaw Brothers.",
+            "His new company later made many of Jackie Chan's hit films in the 1980s.",
+            "His family name is Zou (邹)."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28409",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "A crime drama so gripping that whole families forgot the dumplings were boiling.",
+      "question": "You're watching Gao Qiqiang in The Knockout (狂飙) over the Spring Festival holiday, the year it took over China. Which year is it?",
+      "answer": "2023",
+      "wrong_answers": [
+        "2019",
+        "2021",
+        "2025"
+      ],
+      "hints": [
+        "It was in the 2020s, not the 2010s.",
+        "It came out just after China's COVID-19 rules ended.",
+        "It was the Year of the Rabbit."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese New Year lanterns",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg/3840px-Chinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Dileep Kaluaratchie · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dileep Kaluaratchie",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Dileepdck&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "During the show's run, sales of The Art of War (孙子兵法) jumped because Gao Qiqiang reads it in the drama.",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "The Knockout",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 6,
+        "notes": "Facts check out: The Knockout aired in January 2023 over Spring Festival, which was the start of the Year of the Rabbit. Difficulty 4 is too low: young kids don't follow a gritty gangster drama, and putting a year to it is harder than recognising the show. The gangster theme also sits awkwardly with the kids' window. Asking for the year of a show is a fairly dry question. Hint 3 (Year of the Rabbit) nearly gives the answer, which is allowed."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28410",
+      "status": "approved",
+      "difficulty": 7,
+      "description": "A school so old that its first students turned up in silk robes and long braids.",
+      "question": "In 1898, China opened its first national modern university in Beijing. Which university grew out of it?",
+      "answer": "Peking University",
+      "wrong_answers": [
+        "Tsinghua University",
+        "Fudan University",
+        "Nankai University"
+      ],
+      "hints": [
+        "It was one of the few reforms of the Hundred Days' Reform (戊戌变法) that survived.",
+        "At first it was not only a school: it also ran education for the whole country.",
+        "Its campus has the famous Weiming Lake (未名湖)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "old Beijing hutong",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOld_districts_%27hutong%27_in_Beijing.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Old_districts_%27hutong%27_in_Beijing.jpg/3840px-Old_districts_%27hutong%27_in_Beijing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Ekaterina Kvelidze · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ekaterina Kvelidze",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Ekaterina_Kvelidze&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "It took its new name in 1912, and from 1917 its president Cai Yuanpei welcomed teachers with many different ideas.",
+      "subcategory": "late-qing-and-republic",
+      "style": null,
+      "concept": "Peking University",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "word",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 7,
+        "notes": "Shares its answer with q-26247 (Peking University via Li Dazhao), but it asks a different fact. Hint 2 (京师 = the capital) is quite strong."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Hint 2 pointed straight to Peking via 京师; replaced it with a mid-strength clue that doesn't hint at the capital.",
+        "previous": {
+          "hints": [
+            "It was one of the few reforms of the Hundred Days' Reform (戊戌变法) that survived.",
+            "Its first Chinese name was 京师大学堂, and 京师 was an old name for the capital.",
+            "Its campus has the famous Weiming Lake (未名湖)."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28411",
+      "status": "approved",
+      "difficulty": 7,
+      "description": "Somebody built this monster from the spare-parts box at the zoo, and it still came out looking fancy.",
+      "question": "This sea monster in the photo is the makara (摩羯), which came to China with Buddhism. Which two animals is it mainly made from?",
+      "answer": "A crocodile and an elephant",
+      "wrong_answers": [
+        "A tiger and an eagle",
+        "A turtle and a snake",
+        "A lion and a horse"
+      ],
+      "hints": [
+        "The makara comes from Indian myth, where it carries the river goddess Ganga.",
+        "One of its animals lives in rivers and has strong jaws full of teeth.",
+        "Look at the long, curled-up snout: it is really a trunk."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "makara stone carving",
+        "note": "A clear carving of an Indian makara showing its crocodile-like jaws and curled elephant-trunk snout; no captions or labels naming the animals.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABhanakha_Hiti_Bhanakha_Water_Spout_Bhandarkhal_Tank_Sundari_Chowk_Patan_Durbar_Square_Lalitpur_Nepal_Rajesh_Dhungana_%2828%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bhanakha_Hiti_Bhanakha_Water_Spout_Bhandarkhal_Tank_Sundari_Chowk_Patan_Durbar_Square_Lalitpur_Nepal_Rajesh_Dhungana_%2828%29.jpg/3840px-Bhanakha_Hiti_Bhanakha_Water_Spout_Bhandarkhal_Tank_Sundari_Chowk_Patan_Durbar_Square_Lalitpur_Nepal_Rajesh_Dhungana_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Rajesh Dhungana · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Rajesh Dhungana",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Sangita21957",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The Chinese name for the star sign Capricorn, 摩羯座 (mójié zuò), comes from the makara.",
+      "subcategory": "mythical-creatures",
+      "style": null,
+      "concept": "Makara",
+      "axes": {
+        "move": "made_of",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 7,
+        "notes": "Makara carvings are well covered on Commons. The trunk in the photo gives away half the answer, which is fine for a visual reasoning question. Some makara also have fish tails, but 'mainly' covers that."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28412",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "A haircut that needed half a shave and a whole lot of braiding.",
+      "question": "The Manchus brought this hairstyle to China when they founded the Qing dynasty. Which region did they come from?",
+      "answer": "Northeast China (东北)",
+      "wrong_answers": [
+        "Tibet (西藏)",
+        "Xinjiang (新疆)",
+        "Inner Mongolia (内蒙古)"
+      ],
+      "hints": [
+        "Their homeland has very long, snowy winters.",
+        "They saw the Changbai Mountains (长白山) as the sacred home of their ancestors.",
+        "In 1644 the Qing armies came south through Shanhai Pass (山海关) to take Beijing."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Qing dynasty man queue photograph",
+        "note": "An old photo of a Qing-era man showing the queue: shaved front of the head and one long braid down the back. No captions or text.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABarber_on_the_Street_Shaving_Male_Customer._Hankou%2C_Hubei_Province%2C_China%2C_1874_WDL1944.png",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Barber_on_the_Street_Shaving_Male_Customer._Hankou%2C_Hubei_Province%2C_China%2C_1874_WDL1944.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Adolf Nikolay Boyarsky · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Adolf Nikolay Boyarsky",
+        "author_url": "https://www.wikidata.org/wiki/Q29049028",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-100"
+        ]
+      },
+      "fun_fact": "Before they moved to Beijing, the Qing rulers had their capital at Shenyang (盛京), where the Mukden Palace still stands today.",
+      "subcategory": "qing-dynasty",
+      "style": null,
+      "concept": "Queue hairstyle",
+      "axes": {
+        "move": "origin",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 5,
+        "notes": "Shares its answer with q-27935 (the Northeast accent), but the fact is different. Hint 1 (snowy winters) also fits Tibet and Inner Mongolia, so it is weak. A difficulty of 4 is slightly low; 5 is more likely."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28413",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Some snacks are hot, but this one burns at about 5,500 °C.",
+      "question": "“In old Chinese tales, I take a bite out of the Sun in the middle of the day, and people bang drums and gongs to scare me off.” Who am I?",
+      "answer": "The Heavenly Dog (天狗)",
+      "wrong_answers": [
+        "Hou Yi (后羿)",
+        "Kua Fu (夸父)",
+        "The Jade Rabbit (玉兔)"
+      ],
+      "hints": [
+        "I'm not a human hero but an animal from the sky.",
+        "People believed that if they made enough noise, I would get scared and spit the Sun back out.",
+        "Down on Earth, my relatives guard houses, wag their tails and bark."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "partial solar eclipse",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APartial_solar_eclipse_with_some_clouds_in_Tuntorp_43.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Partial_solar_eclipse_with_some_clouds_in_Tuntorp_43.jpg/3840px-Partial_solar_eclipse_with_some_clouds_in_Tuntorp_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "W.carter · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "W.carter",
+        "author_url": "https://commons.wikimedia.org/wiki/User:W.carter",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "China has written records of solar eclipses going back about 3,000 years, among the oldest in the world.",
+      "subcategory": "solar-system",
+      "style": null,
+      "concept": "Solar eclipse",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 5,
+        "fun": 5,
+        "description": 4,
+        "difficulty_estimate": 4,
+        "notes": "天狗食日 is well known, though Chinese kids know 天狗吃月亮 (the dog eating the Moon) a little better. Hou Yi and Kua Fu are good sun-related distractors. Hint 3 nearly gives the answer, which is allowed."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28414",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "The sky's most famous long-distance couple gets help from some feathered friends.",
+      "question": "In the Qixi (七夕) legend, birds like these help the Weaver Girl (织女). What do they do for her?",
+      "answer": "Make a bridge across the Milky Way",
+      "wrong_answers": [
+        "Carry her letters to the Cowherd",
+        "Light her way through the dark",
+        "Weave her cloth while she rests"
+      ],
+      "hints": [
+        "It happens only once a year, on the seventh day of the seventh lunar month.",
+        "The Weaver Girl and the Cowherd (牛郎) live on two sides of a wide river of stars.",
+        "The place where the couple meet is called 鹊桥 (què qiáo)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Oriental magpie Pica serica",
+        "note": "A clear photo of a black-and-white magpie (Oriental magpie), one or a few birds, no text.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOriental_Magpie_on_Longevity_Hill%2C_Beijing.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Oriental_Magpie_on_Longevity_Hill%2C_Beijing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Daniel Case · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Daniel Case",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daniel_Case",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "An old Chinese folk saying claims magpies look bald after Qixi, because the Cowherd and the Weaver Girl walked across their heads.",
+      "subcategory": "stars-and-galaxies",
+      "style": null,
+      "concept": "Weaver Girl (织女)",
+      "axes": {
+        "move": "purpose",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "word",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "In Chinese, hint 3's 鹊桥 literally contains 桥 (bridge), which is close to stating the answer. A magpie photo is easy to find. The image isn't really essential, since the bridge story doesn't depend on knowing the bird, but it is harmless."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-106",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28415",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Long before paper, homework was tied together with string and could give you splinters.",
+      "question": "The bamboo slips of the 算数书 (Suanshu shu) are one of China's oldest known maths books. Roughly when were they buried?",
+      "answer": "2nd century BC",
+      "wrong_answers": [
+        "5th century BC",
+        "2nd century AD",
+        "5th century AD"
+      ],
+      "hints": [
+        "The book is older than the Nine Chapters on the Mathematical Art in the form we have today.",
+        "Archaeologists found it in 1983–1984 in a tomb at Zhangjiashan (张家山), Hubei.",
+        "The same tomb held early Han laws, from the time of Empress Lü (吕后)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese bamboo slips",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The Suanshu shu fills about 190 bamboo slips, and it already explains fractions and the “excess and deficit” method that the Nine Chapters later made famous.",
+      "subcategory": "ancient-chinese-maths",
+      "style": null,
+      "concept": "Suanshu shu (算数书)",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Facts check out: Zhangjiashan M247, buried around 186 BC, with the Ernian lüling laws in the same tomb. This is a dry date-range question about a fairly obscure find. Experts can tell the centuries apart, but there is little to reason with. The 'in a museum' framing adds nothing."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Dropped the invented museum scene and corrected the wrong 'oldest' claim to 'one of the oldest', since older Qin and Tsinghua maths texts exist.",
+        "previous": {
+          "question": "In a museum you look at the bamboo slips of the 算数书 (Suanshu shu), China's oldest known maths book. Roughly when were they buried?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28416",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Li Shizhen spent nearly 30 years writing it, and then he still had to find a printer.",
+      "question": "In which city was Li Shizhen's Compendium of Materia Medica (本草纲目) first printed, around the year he died, 1593?",
+      "answer": "Nanjing",
+      "wrong_answers": [
+        "Beijing",
+        "Suzhou",
+        "Hangzhou"
+      ],
+      "hints": [
+        "Collectors name this first edition after an old name of the city.",
+        "The city was one of the great centres of book printing and publishing in the late Ming dynasty.",
+        "It was the first capital of the Ming dynasty, before the court moved north."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese woodblock printing",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHongfo_Pagoda_woodblock_B.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hongfo_Pagoda_woodblock_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "BabelStone · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "BabelStone",
+        "author_url": "https://commons.wikimedia.org/wiki/User:BabelStone",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Collectors call this first edition the Jinling edition (金陵本), after Jinling, the old name of Nanjing, and the few copies left are rare treasures.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Jinling edition (金陵本)",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Jinling edition, 1593: correct. Suzhou and Hangzhou are good printing-centre distractors. The fact is a bit dry. q-27468 covers the same book but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced hint 2, which only Nanjing fit among the options, with a vaguer hint about late Ming printing centres.",
+        "previous": {
+          "hints": [
+            "Collectors name this first edition after an old name of the city.",
+            "The city lies on the Yangtze River, downstream from Li Shizhen's home in Hubei.",
+            "It was the first capital of the Ming dynasty, before the court moved north."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28417",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Painters who chop at mountains with a brush should be thankful that rocks can't complain.",
+      "question": "In a museum, you see a scroll whose rocks are built from broad, sharp, slanting strokes like axe chops (斧劈皴). In which era did these strokes become a signature style?",
+      "answer": "Southern Song dynasty",
+      "wrong_answers": [
+        "Tang dynasty",
+        "Yuan dynasty",
+        "Qing dynasty"
+      ],
+      "hints": [
+        "It was the favorite of court academy painters, not of scholar-amateurs.",
+        "Ma Yuan (马远) and Xia Gui (夏圭) used it in their “one-corner” and “half-edge” landscapes.",
+        "The court had just moved south to Lin'an (Hangzhou)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese ink landscape rocks",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALandscapes_%28IA_mma_landscapes_36436%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Landscapes_%28IA_mma_landscapes_36436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Zhang Feng · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Zhang Feng",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-old-100-expired"
+        ]
+      },
+      "fun_fact": "Ma Yuan often pushed his mountains into one corner of the picture, so people nicknamed him “Ma One-Corner” (马一角).",
+      "subcategory": "chinese-painting",
+      "style": null,
+      "concept": "Axe-cut texture strokes (斧劈皴)",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Axe-cut strokes, Li Tang and Ma/Xia: Southern Song is correct. Hint 3 says the court had 'just' moved south, but Ma Yuan and Xia Gui worked about 60 years later. The style starts with Li Tang around the Northern/Southern Song change, so a specialist could argue a little. The question is a dry art-history date."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28418",
+      "status": "needs_work",
+      "difficulty": 15,
+      "description": "Fashion week was cancelled, so she went on a much fluffier shopping trip.",
+      "question": "I designed dresses in New York. In 1936 I went to Sichuan in place of my late husband and carried out the first live giant panda to leave China. Who am I?",
+      "answer": "Ruth Harkness",
+      "wrong_answers": [
+        "Pearl S. Buck",
+        "Jane Goodall",
+        "Dian Fossey"
+      ],
+      "hints": [
+        "She had never studied animals and had never been to Asia before the trip.",
+        "Her husband died in Shanghai before he could catch a panda, so she finished his mission.",
+        "The cub she brought out was named Su Lin and went to Brookfield Zoo in Chicago."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Sichuan bamboo forest mountains",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGolden_Bull_Mountain_Ridge_Park_-_bamboo_forest_-_01.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Golden_Bull_Mountain_Ridge_Park_-_bamboo_forest_-_01.jpg/3840px-Golden_Bull_Mountain_Ridge_Park_-_bamboo_forest_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anna Frodesiak · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Anna Frodesiak",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Anna_Frodesiak",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "On the customs papers, the baby panda Su Lin was listed as a “dog” worth 20 US dollars.",
+      "subcategory": "giant-panda",
+      "style": null,
+      "concept": "Ruth Harkness",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "word",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "The answer is an American socialite, and the question is US-centred, which strays from the chinese-base focus. Few Chinese families would know her. Goodall and Fossey are clearly primatologists, not a 1930s New York dress designer, so they are weak options."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "This doesn't fit the chinese-base bundle. The answer is an American dress designer whose story ends at a Chicago zoo, so it isn't \"answerable without any connection to Europe or the Americas\", and Chinese families wouldn't know her. It belongs in `base`, or should be dropped.",
+        "problems": [
+          "style"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28419",
+      "status": "approved",
+      "difficulty": 4,
+      "description": "Flying swords, a very serious fairy master, and a heroine who only wants to learn a little magic.",
+      "question": "You're watching Zhao Liying (赵丽颖) fly on a sword as Hua Qiangu (花千骨) in The Journey of Flower. In which decade did this drama first air?",
+      "answer": "The 2010s",
+      "wrong_answers": [
+        "The 1980s",
+        "The 1990s",
+        "The 2000s"
+      ],
+      "hints": [
+        "Look at the bright computer-made magic: this is not an old show.",
+        "Many fans watched it on phones and video apps, not only on TV.",
+        "It aired a few years after the 2008 Beijing Olympics."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "misty mountain peaks China",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AZhangjiajie_%28223137313%29.jpeg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zhangjiajie_%28223137313%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Hanlu Cao · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Hanlu Cao",
+        "author_url": "https://500px.com/hanluus",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The drama is based on a web novel by the writer Fresh Guoguo (Fresh果果).",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "The Journey of Flower",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 5,
+        "notes": "Aired in 2015: correct. Asking for a decade is a dry move, though players can reason to it. The description mostly retells the show's plot instead of making a joke. q-27485 is about the same drama but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28420",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Pocket money that you could also wear as a very heavy necklace.",
+      "question": "Coins like these, round with a square hole, were used every day in Qing times. What metal were they mainly made of?",
+      "answer": "Copper",
+      "wrong_answers": [
+        "Gold",
+        "Silver",
+        "Iron"
+      ],
+      "hints": [
+        "The metal is a reddish-brown color when it is new.",
+        "Today the same metal is used for electric wires.",
+        "Their Chinese name is 铜钱 (tóngqián)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Qing dynasty cash coins",
+        "note": "A clear photo of several round Qing dynasty cash coins with square holes. Choose one where the coins are not shiny gold or silver in color. No caption or label naming the metal.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AS597_ShiZong_YongZheng_TP_H22159_1ar85_%289125482270%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S597_ShiZong_YongZheng_TP_H22159_1ar85_%289125482270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Jean-Michel Moullec from Vern sur Seiche (35, Bretagne), France · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Jean-Michel Moullec from Vern sur Seiche (35, Bretagne), France",
+        "author_url": "https://www.flickr.com/people/77612262@N07",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Many Qing coins had Manchu writing on the back that showed which mint made them.",
+      "subcategory": "qing-dynasty",
+      "style": null,
+      "concept": "Copper cash",
+      "axes": {
+        "move": "made_of",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "word",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 4,
+        "notes": "Qing cash coins were mostly brass or bronze (copper alloys), so 'mainly copper' holds but is a little loose. Short-lived Xianfeng iron coins also existed, but that does not break 'mainly'. The essential photo shows the reddish-brown colour, and the everyday term 铜钱 makes it easy. Fun is a bit dry, like a school question."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28421",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "She threw a heavy metal ball so far that the rest of the world had to look up her name.",
+      "question": "Shot putter Huang Zhihong (黄志红) won Olympic silver at Barcelona 1992. How many World Athletics Championships gold medals did she win?",
+      "answer": "2",
+      "wrong_answers": [
+        "1",
+        "3",
+        "4"
+      ],
+      "hints": [
+        "She was at her best in the early 1990s.",
+        "Her first world title came in Tokyo in 1991.",
+        "Two years after Tokyo, she won the title again in Stuttgart, and that was her last one."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "women's shot put throw",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AArmy_Spc._Stephanie_Morris_throws_shot_put%2C_5_July_2017.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Army_Spc._Stephanie_Morris_throws_shot_put%2C_5_July_2017.jpg/3840px-Army_Spc._Stephanie_Morris_throws_shot_put%2C_5_July_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "DoD News · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "DoD News",
+        "author_url": "https://www.flickr.com/people/127934495@N07",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "At the 1995 World Championships in Gothenburg, Huang Zhihong just missed a third world title and took silver.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Huang Zhihong",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "The facts check out: she won world titles in Tokyo 1991 and Stuttgart 1993, Olympic silver in 1992 and world silver in 1995. But the question is a bare count of medals, the kind of memorised detail the house style warns against. Few players can reason towards it, so it is a dry fact even for a Chinese family (age_fit 3, fun 2). Hint 2 says 'her first world title', which already rules out the option 1."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28422",
+      "status": "approved",
+      "difficulty": 13,
+      "description": "Spoils of war don't always fit in a treasure chest; some of them need a whole workshop.",
+      "question": "After the Ming conquered Vietnam's Hồ dynasty in 1407, the captured prince Li Cheng (黎澄) ran Ming workshops making this weapon. What is it?",
+      "answer": "Hand cannon (火铳)",
+      "wrong_answers": [
+        "Repeating crossbow (连弩)",
+        "Rocket arrow (火箭)",
+        "Thunder-crash bomb (震天雷)"
+      ],
+      "hints": [
+        "It needed gunpowder to work.",
+        "The Yongle Emperor set up a whole army unit, the Shenjiying (神机营), built around it.",
+        "A soldier held this bronze tube, lit the small hole at the back, and it shot out a ball."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Ming dynasty fortress wall",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGreat_Wall_of_China%2C_Mutianyu_Section.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Great_Wall_of_China%2C_Mutianyu_Section.jpg/3840px-Great_Wall_of_China%2C_Mutianyu_Section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Francisco Diez · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Francisco Diez",
+        "author_url": "https://www.flickr.com/people/22240293@N05",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Ming gunners later honoured Li Cheng as a “god of firearms” and made offerings to him before testing their guns.",
+      "subcategory": "ming-dynasty",
+      "style": null,
+      "concept": "Ming invasion of Dai Viet",
+      "axes": {
+        "move": "identify",
+        "stimulus": "detail",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "The facts are correct: Hồ Nguyên Trừng (Li Cheng) made firearms for the Ming and was later worshipped as a god of firearms. Firearms in general also included larger cannons, but 'hand cannon' is the only fitting option. The prince is little known, so I would rate it a bit harder than 13."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Reworded the conquest so it names Vietnam's Hồ dynasty instead of calling the 1407 state Đại Việt.",
+        "previous": {
+          "question": "After the Ming conquered Đại Việt in 1407, the captured prince Li Cheng (黎澄) ran Ming workshops making this weapon. What is it?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28423",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "An old poem with lots of sky, lots of grass and no neighbors for miles.",
+      "question": "I'm an old poem from the northern grasslands. I sing of a sky like a huge felt tent over the plains below the Yin Mountains (阴山). Which poem am I?",
+      "answer": "敕勒歌 (Chìlè Gē, “Song of the Chile”)",
+      "wrong_answers": [
+        "江南 (Jiāngnán, “South of the River”)",
+        "咏鹅 (Yǒng É, “Ode to the Goose”)",
+        "草 (Cǎo, “Grass”)"
+      ],
+      "hints": [
+        "Children learn me in the first years of primary school.",
+        "When the wind bends my grass low, you can see the herds of cattle and sheep.",
+        "My title names a nomadic people of the north and ends with the character for “song”."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Inner Mongolia grassland sky",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHulun_Buir.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hulun_Buir.jpg/3840px-Hulun_Buir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Emmazzye · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Emmazzye",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Emmazzye&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The Song of the Chile was first sung by northern nomads in the Northern Dynasties, and it may have been translated into Chinese from another language.",
+      "subcategory": "song-ci",
+      "style": null,
+      "concept": "Chile Ge (敕勒歌)",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "thing",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 4,
+        "notes": "Naming the Yin Mountains (阴山) and the felt-tent sky (穹庐) quotes the poem's best-known lines, so it is easy for anyone who learned it. 江南 is also a folk song (a Han yuefu), but the grasslands clue rules it out. 草 is about grass, which makes it a decent distractor. The poem is not a Song ci, so it doesn't really fit its subcategory."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-107",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced “song” with “poem” in the question and description so they don't point to the title 敕勒歌.",
+        "previous": {
+          "description": "An old song with lots of sky, lots of grass and no neighbors for miles.",
+          "question": "I'm an old folk song from the northern grasslands. I sing of a sky like a huge felt tent over the plains below the Yin Mountains (阴山). Which poem am I?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28424",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "A cookbook so serious that the emperor's lunch came with footnotes.",
+      "question": "Court dietitian Hu Sihui (忽思慧) wrote the food-therapy classic Yinshan Zhengyao (饮膳正要) at his dynasty's main capital. Which modern city is that?",
+      "answer": "Beijing",
+      "wrong_answers": [
+        "Xi'an",
+        "Kaifeng",
+        "Hangzhou"
+      ],
+      "hints": [
+        "The emperor he cooked for came from a family that once lived on the Mongolian steppe.",
+        "That capital was called Dadu (大都), the “Great Capital”.",
+        "Today the city is home to the Forbidden City."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese herbal soup bowl",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASpinach_Tofu_Soup_-_%E8%8F%A0%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF_%28Emerald_%26_White_Jade_Soup_-_%E7%BF%A1%E7%BF%A0%E7%99%BD%E7%8E%89%E6%B9%AF%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Spinach_Tofu_Soup_-_%E8%8F%A0%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF_%28Emerald_%26_White_Jade_Soup_-_%E7%BF%A1%E7%BF%A0%E7%99%BD%E7%8E%89%E6%B9%AF%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "NeoBatfreak · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "NeoBatfreak",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:NeoBatfreak&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The book was presented to the Yuan emperor in 1330, and many of its recipes are Mongol-style dishes built around mutton.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Yinshan Zhengyao (饮膳正要)",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "Facts check out: Hu Sihui served the Yuan court, the capital was Dadu, and the book was presented in 1330. Anyone who knows Hu Sihui was a Yuan official can work out Beijing, so 12–13 fits better than 14. The question is mostly a dynasty-to-capital lookup, which makes it a bit dry. The other Beijing candidates ask about different facts."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28425",
+      "status": "approved",
+      "difficulty": 2,
+      "description": "A local of the Northeast who never had to buy a winter coat.",
+      "question": "You're walking through the snowy forests of Northeast China (东北). Which animal that lives there is the biggest cat in the world?",
+      "answer": "Amur tiger (东北虎)",
+      "wrong_answers": [
+        "Snow leopard (雪豹)",
+        "Eurasian lynx (猞猁)",
+        "Amur leopard (远东豹)"
+      ],
+      "hints": [
+        "It has orange fur with black stripes.",
+        "In Chinese stories, it is called the king of the mountain (山大王).",
+        "The Chinese name of the cat you want has the word 东北 in it."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "snowy birch forest",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASnowy_forest_of_BLM_Campbell_Tract_%2829664700046%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Snowy_forest_of_BLM_Campbell_Tract_%2829664700046%29.jpg/3840px-Snowy_forest_of_BLM_Campbell_Tract_%2829664700046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "BLM Alaska · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "BLM Alaska",
+        "author_url": "https://www.flickr.com/people/blmalaska/",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-USGov-BLM"
+        ]
+      },
+      "fun_fact": "No two Amur tigers have the same stripes, just as no two people have the same fingerprints.",
+      "subcategory": "climate-and-regions",
+      "style": null,
+      "concept": "Amur tiger",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "thing",
+        "lens": "nature"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 2,
+        "notes": "The Amur tiger is the usual answer for biggest cat, but some sources rate the Bengal tiger about as big. Neither lions nor Bengal tigers are options, so the answer is still clear. Hint 3 nearly gives it away, which is allowed. q-25899 is tagged with the same concept but asks about a saying, so it is a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28426",
+      "status": "approved",
+      "difficulty": 2,
+      "description": "In Chongqing, winter or summer, nobody ever says no to this dinner.",
+      "question": "Chongqing is famous for a spicy version that diners cook at the table, and has set records with giant ones. Which dish is it?",
+      "answer": "火锅 (huǒguō, hot pot)",
+      "wrong_answers": [
+        "饺子 (jiǎozi, dumplings)",
+        "北京烤鸭 (Běijīng kǎoyā, Peking duck)",
+        "粽子 (zòngzi, rice dumplings in leaves)"
+      ],
+      "hints": [
+        "The spicy version comes with red chili oil and numbing Sichuan pepper (花椒).",
+        "Everyone sits around a bubbling broth in the middle of the table.",
+        "Its name in Chinese has the character for “fire” (火) in it."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chongqing skyline night",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_Skyline_At_Night.png",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/3840px-Chongqing_Skyline_At_Night.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Maple Doctor · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Maple Doctor",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Maple_Doctor",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Many Chongqing restaurants use a “nine-square grid” (九宫格) pot, which splits one broth into squares so different foods can cook at different heat.",
+      "subcategory": "guinness-world-records",
+      "style": null,
+      "concept": "Hot pot",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "popular_science"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 2,
+        "notes": "The question is long (about 170 characters) and mostly lists facts. The record angle is vague (\"record-sized giant ones\"). I'm fairly sure Chongqing has set Guinness records for giant hot pots, but I can't confirm the details. It is related to the other hot pot questions (q-25980, q-25983) but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Shortened the question text to about 120 characters, keeping the Chongqing, cook-at-the-table and record clues.",
+        "previous": {
+          "question": "Chongqing is famous for its spicy version, diners cook thin slices of meat right at the table, and the city has made record-sized giant ones for crowds. Which dish is it?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28427",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Old Shanghai traffic, long before anyone honked a horn.",
+      "question": "I have two wheels and two long handles. A man runs between my handles, pulling one passenger through old city streets. What am I?",
+      "answer": "Rickshaw (黄包车)",
+      "wrong_answers": [
+        "Sedan chair (轿子)",
+        "Wheelbarrow (独轮车)",
+        "Pedicab (三轮车)"
+      ],
+      "hints": [
+        "I filled the streets of Beijing and Shanghai about 100 years ago.",
+        "No pedals and no engine: only a pair of running feet.",
+        "In Lao She's novel 骆驼祥子, Xiangzi earns his living pulling me."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Shanghai Bund historic buildings",
+        "note": "Mood only; must not show any rickshaw or other vehicle from the options.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%A4%96%E7%81%98_The_Bund_%286057926946%29.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E5%A4%96%E7%81%98_The_Bund_%286057926946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Can Pac Swire from Toronto, Canada · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Can Pac Swire from Toronto, Canada",
+        "author_url": "https://www.flickr.com/people/18378305@N00",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Rickshaws came to Shanghai from Japan in the 1870s, so people first called them 东洋车 (“carts from Japan”).",
+      "subcategory": "late-qing-and-republic",
+      "style": null,
+      "concept": "Rickshaw",
+      "axes": {
+        "move": "name_concept",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "thing",
+        "lens": "university"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "The riddle's clues (two wheels, a man running and pulling) rule out the other three options cleanly. The fun fact about 东洋车 is correct. A decorative image is reasonable, because photos of old streets could show rickshaws."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28428",
+      "status": "needs_work",
+      "difficulty": 6,
+      "description": "The ancient Chinese way to hit your 10,000 steps a day, one foot at a time.",
+      "question": "You lift one foot and put it down: that's one 跬 (kuǐ), as in 不积跬步，无以至千里. How many 跬 made one 步 (bù)?",
+      "answer": "2",
+      "wrong_answers": [
+        "1",
+        "3",
+        "4"
+      ],
+      "hints": [
+        "The saying comes from Xunzi's essay 劝学 (“Encouraging Learning”).",
+        "An ancient 步 counted the movement of both feet, not just one.",
+        "Left foot, then right foot: that's one full 步."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Great Wall of China steps",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9E%81%E9%99%A1%E7%9A%84%E9%98%B6%E6%A2%AF_-_Very_Steep_Steps_-_2015.08_-_panoramio.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%E6%9E%81%E9%99%A1%E7%9A%84%E9%98%B6%E6%A2%AF_-_Very_Steep_Steps_-_2015.08_-_panoramio.jpg/3840px-%E6%9E%81%E9%99%A1%E7%9A%84%E9%98%B6%E6%A2%AF_-_Very_Steep_Steps_-_2015.08_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "rheins · CC BY 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "author": "rheins",
+        "author_url": "https://web.archive.org/web/20161031110929/http://www.panoramio.com/user/5226993?with_photo_id=123147523",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Ancient China counted 300 步 to one li, so the “thousand li” in Xunzi's saying meant about 600,000 single foot-moves.",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "不积跬步，无以至千里 (bù jī kuǐ bù, wú yǐ zhì qiān lǐ)",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "number",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 3,
+        "age_fit": 3,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 8,
+        "notes": "The facts are correct. The textbook note for 劝学 says one foot forward is 跬 and both feet are 步, so two 跬 make one 步. The fun fact uses 300 步 per li, which held in early periods but varied later (360 in some eras), so it is slightly loose. The distractors are uneven. “1” is the real trap, since a modern 步 is one stride, but “3” and “4” are weak and the 'one foot' setup makes 3 or 4 easy to rule out. A difficulty of 6 seems low. The ancient meaning of 步 is a gloss from senior-secondary (高中) classical Chinese study, and younger kids would answer 1. I'd put it around 8. Hint 2 nearly gives the answer away, but that's acceptable. The image query (Great Wall hiking path) is safe and fits the walking theme. The question is a bit dense with the inline Chinese quote, but it's still readable."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "needs_work",
+        "feedback": "Hint 2 gives the answer away. The question already says one foot is one 跬, so “an ancient 步 counted the movement of both feet” directly means 2, the same as hint 3. Hint 2 needs to stay vaguer, for example by saying the ancient 步 was longer than today's “step” without saying how many feet it counted.",
+        "problems": [
+          "giveaway"
+        ],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28429",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Being the tastiest monk in all of China is not as nice as it sounds.",
+      "question": "You're watching Journey to the West (西游记), and once again someone wants to eat Tang Sanzang. Which of these never tried to?",
+      "answer": "Erlang Shen (二郎神)",
+      "wrong_answers": [
+        "White Bone Demon (白骨精)",
+        "Red Boy (红孩儿)",
+        "Golden Horned King (金角大王)"
+      ],
+      "hints": [
+        "Think about who the pilgrims actually meet along the road to the west.",
+        "The answer's most famous fight took place long before Tang Sanzang set out, when Sun Wukong caused havoc in Heaven.",
+        "He has a third eye on his forehead and a loyal hunting dog."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Xuanzang statue Xi'an",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%8E%84%E8%A3%85%E9%93%9C%E5%83%8F_-_panoramio.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%E7%8E%84%E8%A3%85%E9%93%9C%E5%83%8F_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "dayu490301 · CC BY 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "author": "dayu490301",
+        "author_url": "https://web.archive.org/web/20161016181325/http://www.panoramio.com/user/3386612?with_photo_id=46002014",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "In the novel, demons believe that eating Tang Sanzang's flesh will make them live forever, because he is the reborn Golden Cicada (金蝉子), who practised for ten lifetimes.",
+      "subcategory": "silk-road-and-voyages",
+      "style": null,
+      "concept": "Tang Sanzang (唐僧)",
+      "axes": {
+        "move": "odd_one_out",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "person",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 5,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "Hints 1 and 2 both basically give the answer away (\"not a demon at all\"). That is allowed for hint 2 but makes the hints too steep. It shares Erlang Shen with q-26225, but asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Rewrote hints 1 and 2 so they no longer split the options into demons and one god, which gave the answer away.",
+        "previous": {
+          "hints": [
+            "Three of these are demons the pilgrims meet on the road west.",
+            "The answer is not a demon at all, but a god from Heaven.",
+            "He has a third eye on his forehead and a loyal hunting dog."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28430",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "His family passes down one skill from father to son, and it makes him very bad at finding a job.",
+      "question": "Wrestler Jiao Ting (焦挺) throws Li Kui to the ground, then tells him that no one will take him in. Which stronghold was he heading to, to join Bao Xu?",
+      "answer": "枯树山 (Kūshù Shān, “Withered Tree Mountain”)",
+      "wrong_answers": [
+        "二龙山 (Èrlóng Shān, “Two Dragon Mountain”)",
+        "桃花山 (Táohuā Shān, “Peach Blossom Mountain”)",
+        "少华山 (Shàohuà Shān, “Lesser Hua Mountain”)"
+      ],
+      "hints": [
+        "It isn't the mountain where Lu Zhishen and Yang Zhi hold power, or where Shi Jin joins the bandits.",
+        "Its leader, Bao Xu, is called 丧门神 (Sàngmén Shén) and joins Liangshan in the Lingzhou campaign.",
+        "The name sounds dead and dry, like an old tree with no leaves."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese wrestling shuaijiao",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShuaijiao_gravure_wang_IMG_3077_r1.JPG",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Shuaijiao_gravure_wang_IMG_3077_r1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Wuyouyuan part of an early XX century chinese drawing · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Wuyouyuan part of an early XX century chinese drawing",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Wuyouyuan",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Jiao Ting's nickname is 没面目 (Méi Miànmù, “Faceless”), and he threw Li Kui, the Black Whirlwind, to the ground twice.",
+      "subcategory": "water-margin",
+      "style": null,
+      "concept": "Jiao Ting",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 2,
+        "fun": 2,
+        "description": 3,
+        "difficulty_estimate": 15,
+        "notes": "This asks which stronghold a minor character was heading to, a side detail from chapter 67 that only deep Water Margin fans would know. The house style calls this kind of fact a bad question rather than a fair 15. I'm fairly but not fully sure of the details (Jiao Ting knocking Li Kui down twice, and the exact wording). Hint 1 rules out two options. The description's job joke is a bit forced. The fun is low."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-108",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28431",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Long before anyone shouted “Fight the Landlord!”, someone had to invent the cards.",
+      "question": "You're shuffling a deck of playing cards. In which dynasty was their early Chinese ancestor, the leaf game (叶子戏), first recorded?",
+      "answer": "Tang dynasty",
+      "wrong_answers": [
+        "Han dynasty",
+        "Song dynasty",
+        "Ming dynasty"
+      ],
+      "hints": [
+        "It came before the dynasty that first printed paper money.",
+        "The Song writer Ouyang Xiu described the game as something from an earlier dynasty.",
+        "In this golden age, Li Bai and Du Fu were writing poems."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "antique Chinese playing cards",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChinese_School_-_Ladies_Playing_Cards_-_FA000250_-_Brighton_Museum_%5E_Art_Gallery.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chinese_School_-_Ladies_Playing_Cards_-_FA000250_-_Brighton_Museum_%5E_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "anonymous · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "anonymous",
+        "author_url": "https://www.wikidata.org/wiki/Q4233718",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-100-expired"
+        ]
+      },
+      "fun_fact": "The name probably comes from 叶 meaning a “page” or “leaf” of paper, and the game later grew into 马吊 (mǎdiào), a card game that helped shape mahjong.",
+      "subcategory": "board-and-tile-games",
+      "style": null,
+      "concept": "Leaf game (叶子戏)",
+      "axes": {
+        "move": "sequence",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 5,
+        "difficulty_estimate": 14,
+        "notes": "The Tang record of 叶子戏 (Su E's account, and Ouyang Xiu's 归田录 placing it in the Tang) is the standard view. The fun fact's origin of the name is hedged with “probably”, which is fine. The “You're shuffling a deck” opening adds nothing; it is filler rather than a clue. This is a dry, record-based fact. Hint 1 already rules out Song and Ming, which is acceptable for a first hint. The other candidates also have the Tang as the answer, but they ask about different facts."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-109",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28432",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "A man who left his job at court and still got phone calls from the emperor, minus the phone.",
+      "question": "Around 500 AD, Tao Hongjing (陶弘景) wrote Bencao Jing Jizhu (本草经集注) while living as a Daoist hermit on which mountain?",
+      "answer": "Mount Mao (茅山)",
+      "wrong_answers": [
+        "Mount Wudang (武当山)",
+        "Mount Emei (峨眉山)",
+        "Mount Lu (庐山)"
+      ],
+      "hints": [
+        "The mountain became the centre of the Shangqing (上清) school of Daoism.",
+        "It is in today's Jiangsu, not far from Jiankang, the capital of the Southern dynasties.",
+        "Legend says three brothers became Daoist immortals there in Han times."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese herbal medicine shop",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChinese_traditional_medicine.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chinese_traditional_medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Okkisafire · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Okkisafire",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Okkisafire",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Tao Hongjing doubled the old herbal's 365 entries to 730 and sorted them by kind (stones, plants, animals, fruits, vegetables, grains) instead of the old three grades.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Bencao Jing Jizhu (本草经集注)",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "This is a solid specialist question, though fairly dry. Hint 1 (Shangqing) points strongly to Mount Mao for anyone who saw q-28195, whose text ties Shangqing to Mount Mao. However, q-28195 asks for a dynasty, not Tao Hongjing's mountain, so the overlap is only partial. The description makes a nice nod to his nickname 山中宰相 (“prime minister in the mountains”). A difficulty of 15 is slightly high, since many cultured Chinese adults know of Tao Hongjing at Maoshan."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-109",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28433",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Sometimes the bravest move is to sit very still and look totally bored.",
+      "question": "With my city gates wide open, I sat calmly on the wall playing the zither. Sima Yi's army feared a trap and turned back. Who am I?",
+      "answer": "Zhuge Liang (诸葛亮)",
+      "wrong_answers": [
+        "Cao Cao (曹操)",
+        "Guan Yu (关羽)",
+        "Zhou Yu (周瑜)"
+      ],
+      "hints": [
+        "My story is told in Romance of the Three Kingdoms (三国演义).",
+        "I was Liu Bei's chief strategist in the state of Shu.",
+        "People called me the “Sleeping Dragon” (卧龙), and I always carried a feather fan."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese city gate wall",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADatong_Ancient_City_Wall_01.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Datong_Ancient_City_Wall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "xiquinhosilva · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "xiquinhosilva",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Historians doubt the Empty Fort Strategy (空城计) really happened: an early commentary already pointed out that Sima Yi was far away at the time.",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "Thirty-Six Stratagems (三十六计)",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 5,
+        "difficulty_estimate": 5,
+        "notes": "The question is about 200 characters in three sentences, too long to read aloud in one breath. Cut the stratagem sentence. Difficulty 3 is too low: Zhuge Liang himself is known very early, but tying the Empty Fort story to him needs about age 10–11. Naming Sima Yi narrows the choice, but that is fair reasoning."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-109",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Cut the Thirty-Six Stratagems sentence from the question text as the final reviewer asked; everything else stays the same.",
+        "previous": {
+          "question": "With my city gates wide open, I sat calmly on the wall playing the zither. Sima Yi's army feared a trap and turned back. My trick became one of the Thirty-Six Stratagems (三十六计). Who am I?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28434",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "Some artists save the best bit for last, then wish they hadn't.",
+      "question": "Zhang Sengyou painted four dragons without eyes. He dotted eyes on two, and they flew into the sky. Where had he painted them?",
+      "answer": "On a temple wall",
+      "wrong_answers": [
+        "On a palace gate",
+        "On a city gate",
+        "On a ship's sail"
+      ],
+      "hints": [
+        "The story takes place in Jinling, today's Nanjing.",
+        "The dragons were painted on something that could not move.",
+        "People went there to burn incense and pray to the Buddha."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Chinese dragon ink painting",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%85%83_%E9%BE%8D%E8%99%8E%E5%9C%96_%E8%BB%B8-Dragon_MET_DP-1490-001.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%E5%85%83_%E9%BE%8D%E8%99%8E%E5%9C%96_%E8%BB%B8-Dragon_MET_DP-1490-001.jpg/3840px-%E5%85%83_%E9%BE%8D%E8%99%8E%E5%9C%96_%E8%BB%B8-Dragon_MET_DP-1490-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Creator:Muqi · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Creator:Muqi",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=Creator:Muqi&action=edit&redlink=1",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Zhang Sengyou lived in the Liang dynasty about 1,500 years ago, and his story gave us the idiom 画龙点睛 (huà lóng diǎn jīng, “dotting the dragon's eyes”).",
+      "subcategory": "idiom-stories",
+      "style": null,
+      "concept": "Dotting the dragon's eyes: Zhang Sengyou",
+      "axes": {
+        "move": "origin",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "school"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 5,
+        "description": 5,
+        "difficulty_estimate": 5,
+        "notes": "The facts are right: the 安乐寺 wall in Jinling. Kids know the idiom 画龙点睛, but where the dragons were painted is less well known, so a 4–5 fits better than a 3. Nice story."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced hint 2, which ruled out all three wrong answers, with the reviewer's suggested hint that only rules out the sail.",
+        "previous": {
+          "hints": [
+            "The story takes place in Jinling, today's Nanjing.",
+            "The building belonged to a religion, not to the emperor or the army.",
+            "People went there to burn incense and pray to the Buddha."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28435",
+      "status": "approved",
+      "difficulty": 3,
+      "description": "A show where every cup of tea comes with a secret plan.",
+      "question": "You're watching Nirvana in Fire (琅琊榜) on TV. In what time is its story set?",
+      "answer": "Ancient times, under an emperor",
+      "wrong_answers": [
+        "The 1930s, in old Shanghai",
+        "Today, in a big modern city",
+        "The far future, in space"
+      ],
+      "hints": [
+        "Nobody in the story has a phone or a car.",
+        "The characters wear long robes and carry swords.",
+        "Princes fight over who will sit on the throne next."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "living room television",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALiving_Room_in_Henderson_House.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Living_Room_in_Henderson_House.jpg/3840px-Living_Room_in_Henderson_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Noah Wulf · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Noah Wulf",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Noah_Wulf",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Nirvana in Fire first aired in 2015 and comes from a web novel by Hai Yan (海宴), who also helped write the TV script.",
+      "subcategory": "modern-tv-dramas",
+      "style": null,
+      "concept": "Nirvana in Fire",
+      "axes": {
+        "move": "when",
+        "stimulus": "none",
+        "clue": "scenario",
+        "answer_kind": "time",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 2,
+        "age_fit": 4,
+        "fun": 2,
+        "description": 4,
+        "difficulty_estimate": 3,
+        "notes": "The space and modern-city options can be ruled out at once by anyone who has seen ads for the show, so it is a near-guess with little payoff. The \"You're watching…\" opening is filler. Overlaps only in topic with q-27483, the Nirvana in Fire question about Mei Changsu's real name; it asks a different fact."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28436",
+      "status": "approved",
+      "difficulty": 12,
+      "description": "Handwriting so neat it could make a school copybook blush.",
+      "question": "In the early Ming, a very even, tidy regular script became a standard style. It was named after the place where it was mainly written. Where was that?",
+      "answer": "Imperial government offices",
+      "wrong_answers": [
+        "Buddhist mountain monasteries",
+        "Suzhou private gardens",
+        "Merchant guild halls"
+      ],
+      "hints": [
+        "Every character is upright, smooth and the same size, with no wild or playful strokes.",
+        "Its leading master was Shen Du (沈度), once praised as “the Wang Xizhi of our dynasty”.",
+        "Its name, 台阁体 (táigé tǐ), uses an old word for the highest offices that served the emperor, like the Grand Secretariat (内阁) and Hanlin Academy."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Ming dynasty regular script calligraphy",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%98%8E_%E7%8E%8B%E5%AE%A0_%E6%A5%B7%E4%B9%A6%E9%80%81%E9%99%88%E5%AD%90%E9%BE%84%E4%BC%9A%E8%AF%95%E8%AF%97%E9%A1%B5.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%E6%98%8E_%E7%8E%8B%E5%AE%A0_%E6%A5%B7%E4%B9%A6%E9%80%81%E9%99%88%E5%AD%90%E9%BE%84%E4%BC%9A%E8%AF%95%E8%AF%97%E9%A1%B5.jpg/3840px-%E6%98%8E_%E7%8E%8B%E5%AE%A0_%E6%A5%B7%E4%B9%A6%E9%80%81%E9%99%88%E5%AD%90%E9%BE%84%E4%BC%9A%E8%AF%95%E8%AF%97%E9%A1%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Wang Chong · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Wang Chong",
+        "author_url": "https://www.wikidata.org/wiki/Q4450973",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-auto-expired"
+        ]
+      },
+      "fun_fact": "In the Qing dynasty the same neat look lived on as 馆阁体 (guǎngé tǐ), the handwriting examiners expected on imperial exam papers.",
+      "subcategory": "calligraphy",
+      "style": null,
+      "concept": "Taige style (台阁体)",
+      "axes": {
+        "move": "identify",
+        "stimulus": "detail",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "Facts check out: 台阁体, Shen Du called “我朝王羲之”, and 馆阁体 in the Qing. Fun is 3: this is a dry calligraphy-history question, and the wording is a bit roundabout (“named after the place where it was mainly written”). Strictly, 台阁 means the high offices, not a place. Hint 2 already points hard at the imperial court. Most adults wouldn't know this, so it sits closer to 13."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Rewrote hints 1 and 2 so they no longer point to the court or emperors, as the reviewer asked; hint 3 is unchanged.",
+        "previous": {
+          "hints": [
+            "It flourished in the early Ming, under emperors such as Yongle.",
+            "Its leading master, Shen Du (沈度), wrote imperial documents and was praised by the Yongle Emperor as “the Wang Xizhi of our dynasty”.",
+            "Its name, 台阁体 (táigé tǐ), uses an old word for the highest offices that served the emperor, like the Grand Secretariat (内阁) and Hanlin Academy."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28437",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Three thousand years ago, the royal court already had more doctors than most families have cousins.",
+      "question": "Under the chief physician (医师), how many kinds of doctors do the Rites of Zhou (周礼) list, one of them for animals?",
+      "answer": "4",
+      "wrong_answers": [
+        "3",
+        "6",
+        "9"
+      ],
+      "hints": [
+        "The Rites of Zhou describe how the offices of the Zhou royal court were organised.",
+        "Besides the animal doctor (兽医), the list includes a food doctor (食医).",
+        "The others are the disease doctor (疾医) and the doctor of sores and wounds (疡医)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese bamboo slips",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The animal doctor (兽医) in the Rites of Zhou is often called one of the earliest written records of an official veterinarian anywhere in the world.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Medical officers of the Rites of Zhou",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "nature"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Correct: the 周礼 lists 食医, 疾医, 疡医 and 兽医 under the 医师. Fun is 3: it's a dry counting question. Hints 2 and 3 together list all four doctors, so after hint 3 you only have to count. That is allowed for hint 3, but it's nearly a giveaway. Some Chinese history lessons mention these four kinds of doctors, so 14 fits slightly better than 15."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28438",
+      "status": "approved",
+      "difficulty": 9,
+      "description": "Every secret society needs someone whose word is final, even about lunch.",
+      "question": "Meng Sheng and Fu Tun each led their school of thought as its 巨子 (jùzǐ), whose orders every member had to obey. Which school was it?",
+      "answer": "墨家 (Mòjiā, Mohism)",
+      "wrong_answers": [
+        "儒家 (Rújiā, Confucianism)",
+        "道家 (Dàojiā, Daoism)",
+        "法家 (Fǎjiā, Legalism)"
+      ],
+      "hints": [
+        "This school was famous for its strict, almost army-like discipline.",
+        "Its members were experts at defending cities and spoke out against wars of attack.",
+        "Its founder taught “universal love” (兼爱, jiān ài)."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese city wall",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADatong_Ancient_City_Wall_01.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Datong_Ancient_City_Wall_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "xiquinhosilva · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "xiquinhosilva",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "In the animated series The Legend of Qin (秦时明月), Prince Yan Dan (燕丹) is secretly the Mohists' 巨子.",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "Juzi, the Mohist leader (巨子)",
+      "axes": {
+        "move": "word_meaning",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 3,
+        "difficulty_estimate": 10,
+        "notes": "Correct: Meng Sheng and Fu Tun were Mohist 巨子 (in the 吕氏春秋), and Yan Dan is the 巨子 in 秦时明月. Description is 3: calling the Mohists a “secret society” is misleading, and the line mostly repeats the question's own clue. Hint 2 (defending cities) is already strong. Players who don't know the term 巨子 have to rely on the anime or the Mozi lessons from school, so 9–10 fits."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28439",
+      "status": "approved",
+      "difficulty": 12,
+      "description": "A wall is only as good as the people on it, and the Ming needed lots of them.",
+      "question": "The Ming ran the northern frontier along this wall from garrison towns like Datong and Xuanfu. How many garrisons made up the classic, famous set?",
+      "answer": "9",
+      "wrong_answers": [
+        "5",
+        "6",
+        "12"
+      ],
+      "hints": [
+        "The garrisons stretched from Liaodong in the east to Gansu in the west.",
+        "Together, these zones got a nickname made of that number plus 边 (biān, “frontier”).",
+        "It is the largest single-digit number."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Great Wall Jinshanling",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A20090529_Great_Wall_8185.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/20090529_Great_Wall_8185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Jakub Hałun · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Jakub Hałun",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Jakubhal",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The city of Yulin in Shaanxi grew out of one of these garrisons, Yansui (延绥), and its Zhenbei Tower (镇北台), built in 1607, still looks out over the old frontier.",
+      "subcategory": "ming-dynasty",
+      "style": null,
+      "concept": "Nine Garrisons",
+      "axes": {
+        "move": "count",
+        "stimulus": "photo",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "Correct: the 九边 (Nine Garrisons); Yulin grew out of the Yansui garrison, and the Zhenbei Tower dates from 1607. Fun is 3: a dry counting question, and “the classic, famous set” is clumsy wording that admits other counts exist. Hint 3 (“the largest single-digit number”) gives the answer away outright, which is borderline even for a third hint. The Jinshanling image is safe."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-110",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28440",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "A Song dynasty hospital where the bill was smaller than a poem.",
+      "question": "Around 1090, during a plague, the poet who wrote “Shui Diao Ge Tou” (水调歌头) opened a free public clinic in which city?",
+      "answer": "Hangzhou",
+      "wrong_answers": [
+        "Huangzhou",
+        "Xuzhou",
+        "Mizhou"
+      ],
+      "hints": [
+        "The poet is Su Shi (苏轼), who served as an official in many cities.",
+        "He was not in exile at the time: he was the city's governor.",
+        "The same governor dredged mud from the city's famous lake and used it to build a long causeway."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "Song dynasty painting scroll",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%27The_Hundred_Geese%27%2C_traditionally_attributed_to_Ma_Fen%2C_Northern_Song_dynasty%2C_handscroll%2C_ink_on_paper%2C_Honolulu_Museum_of_Art.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%27The_Hundred_Geese%27%2C_traditionally_attributed_to_Ma_Fen%2C_Northern_Song_dynasty%2C_handscroll%2C_ink_on_paper%2C_Honolulu_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "traditionally attributed to Ma Fen · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "traditionally attributed to Ma Fen",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-old-100"
+        ]
+      },
+      "fun_fact": "Su Shi is said to have given 50 taels of his own gold to help fund the clinic, which treated poor patients for free.",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Anji Fang (安济坊)",
+      "axes": {
+        "move": "identify",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "The facts check out: Su Shi opened the Anle Fang (安乐坊) as governor of Hangzhou around 1089–90, and it was later renamed Anji Fang. The 50 taels of gold is a traditional account, which the fun fact rightly marks with 'is said'. The question runs about 200 characters and packs in three facts, so it is too long to read aloud in one breath. The poem already identifies Su Shi, so hint 1 adds little. The distractors are good because all are cities where Su Shi served. Chinese adults strongly link Su Shi with Hangzhou and can reason their way there, so I estimate 12, not 14. q-26813 also has the answer Hangzhou, but it asks a different fact (his places of exile)."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-111",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Shortened the question as the final reviewer asked by cutting the Anji Fang and Emperor Huizong clause. I left out “as governor” so that hint 2 still adds something.",
+        "previous": {
+          "question": "Around 1090, during a plague, the poet who wrote “Shui Diao Ge Tou” (水调歌头) opened a free clinic here. It later became an Anji Fang (安济坊), and Emperor Huizong copied the idea across the empire. Which city?"
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28441",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Love moved her across the board, and then across the map.",
+      "question": "Chess player Zhu Chen won the women's world title in 2001, then married a Middle Eastern grandmaster and switched teams. Which country did she later play for?",
+      "answer": "Qatar",
+      "wrong_answers": [
+        "United Arab Emirates",
+        "Iran",
+        "Saudi Arabia"
+      ],
+      "hints": [
+        "It is a small but very rich country.",
+        "It sticks out into the Persian Gulf like a thumb.",
+        "It hosted the 2022 FIFA World Cup."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "chess pieces on board",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChess_game_Staunton_No._6_perfil_view_8.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg/3840px-Chess_game_Staunton_No._6_perfil_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Wilfredor · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Wilfredor",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Wilfredor",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Zhu Chen beat Russia's Alexandra Kosteniuk in Moscow in 2001, becoming China's second women's world chess champion after Xie Jun.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Zhu Chen",
+      "axes": {
+        "move": "identify",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "place",
+        "lens": "everyday"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 12,
+        "notes": "Correct: Zhu Chen married the Qatari grandmaster Al-Modiahki and has played for Qatar since about 2006. Calling him a 'Middle Eastern grandmaster' fits all four options, so it narrows the field but stays fair. The hints are strong, and hint 3 (the 2022 World Cup) gives it away, which hint 3 is allowed to do. Qatar is a fairly guessable pick, so I estimate 12–13."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-111",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28442",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "A palace nap that ended with a staff meeting nobody wanted.",
+      "question": "In Han Feizi's “two handles” chapter, Marquis Zhao of Han wakes from a drunken nap with a robe over him. How many officials does he punish?",
+      "answer": "2",
+      "wrong_answers": [
+        "0",
+        "1",
+        "3"
+      ],
+      "hints": [
+        "Han Feizi thought a ruler should judge officials by their job titles, not by their kindness.",
+        "The Marquis asked who had covered him, and was told it was the keeper of his hats.",
+        "Keeping the robes was someone else's job, and that person had failed to do it."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "ancient Chinese bamboo slips",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Han Feizi wrote that a tiger beats a dog because of its claws and teeth, and a ruler who lets ministers hand out rewards and punishments is like a tiger giving its claws to the dog.",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "Two handles (二柄)",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The facts check out: in 二柄, Marquis Zhao punishes both the keeper of hats (典冠) and the keeper of robes (典衣), and the tiger and claws line is also in that chapter. It's a good puzzle you can reason out from Han Feizi's idea that officials must stick to their own jobs. Hints 2 and 3 together nearly add up to 2, which is fine for hints. The story isn't core school material, but because players can reason towards it, 13–14 is about right."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-111",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28443",
+      "status": "approved",
+      "difficulty": 13,
+      "description": "Beijing under Yongle kept three big army camps, each with its own party trick.",
+      "question": "This close-up shows part of an early Ming bronze weapon. Which of Beijing's army camps, set up under the Yongle Emperor, was built around weapons like this?",
+      "answer": "Shenjiying (神机营)",
+      "wrong_answers": [
+        "Wujunying (五军营)",
+        "Sanqianying (三千营)",
+        "Shiertuanying (十二团营)"
+      ],
+      "hints": [
+        "It was one of the Ming capital's “Three Great Camps” (三大营).",
+        "Its gun-making know-how is said to have come partly from the Ming war in Vietnam.",
+        "The second character of its name, 机, hints at clever machines."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Yongle bronze hand cannon",
+        "note": "Close-up of the barrel or muzzle of an early Ming bronze hand cannon (火铳), ideally a Yongle-era piece; no label or caption text visible.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHand_Cannon_%28Chong%29_MET_sfsb2002.560%285-3-07%29s1d2.jpeg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hand_Cannon_%28Chong%29_MET_sfsb2002.560%285-3-07%29s1d2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": null,
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Together with the infantry camp Wujunying and the cavalry camp Sanqianying, the Shenjiying formed the Ming capital's “Three Great Camps” (三大营).",
+      "subcategory": "ming-dynasty",
+      "style": null,
+      "concept": "Shenjiying",
+      "axes": {
+        "move": "identify",
+        "stimulus": "detail",
+        "clue": "direct",
+        "answer_kind": "thing",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 3,
+        "difficulty_estimate": 12,
+        "notes": "The answer is correct: the Shenjiying was the firearms camp, and the Shiertuanying is a good wrong option because it came later. For a Chinese reader, the characters 神机 hint at firearms when set against 五军 and 三千, which makes it easier, but that is reasoning, not a giveaway. Commons does have Ming hand-cannon photos, but a close-up of only part of one may not clearly show a gun, and the question can't be answered without seeing that. The query will probably find whole cannons, which is better. The question is a bit dry and school-like, and the fun fact just repeats hint 1. The description is mild and only lightly funny."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-111",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28444",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Some athletes spin around in circles and somehow still end up on the podium.",
+      "question": "Li Yanfeng (李艳凤) threw from inside a cage, spun before letting go, and in Daegu in 2011 became China's first world champion in her event. Which event?",
+      "answer": "Discus",
+      "wrong_answers": [
+        "Shot put",
+        "Hammer throw",
+        "Javelin"
+      ],
+      "hints": [
+        "Her event is one of the oldest in sport; the ancient Greeks already held it.",
+        "Her throwing circle is 2.5 m across, a little wider than in the other circle throws.",
+        "The women's implement is a flat 1 kg plate, round like a frisbee."
+      ],
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "query": "athletics stadium crowd",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALondon_Olympic_Stadium_5_Aug_%2836244868741%29.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/London_Olympic_Stadium_5_Aug_%2836244868741%29.jpg/3840px-London_Olympic_Stadium_5_Aug_%2836244868741%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "andrewrendell (https://www.flickr.com/photos/anderew/) · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "andrewrendell (https://www.flickr.com/photos/anderew/)",
+        "author_url": "https://www.flickr.com/photos/anderew/",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Li Yanfeng won that 2011 world title with a throw of 66.52 m.",
+      "subcategory": "chinese-sports-stars",
+      "style": null,
+      "concept": "Li Yanfeng",
+      "axes": {
+        "move": "record",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "thing",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 13,
+        "notes": "The 2011 Daegu title and the 66.52 m throw are correct. The clues 'inside a cage' and 'spun' also fit the hammer throw, and shot putters spin too, so only knowing the athlete settles the answer. That is fine for a hard question, but the clues add little. Li Yanfeng is not widely remembered, so the question is fairly dry recall. The description's 'spin around in circles' fits both discus and hammer, so it gives nothing away."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-112",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Rewrote hint 2 so it no longer rules out all three wrong options; it now gives the 2.5 m throwing circle instead.",
+        "previous": {
+          "hints": [
+            "Her event is one of the oldest in sport; the ancient Greeks already held it.",
+            "What she throws has no wire or handle, and it isn't a ball or a spear.",
+            "The women's implement is a flat 1 kg plate, round like a frisbee."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28445",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "Some ministers fight wars; this one just made sure nobody ever turned up for one.",
+      "question": "I was a low-ranking official from Zheng who became chancellor of Han under Marquis Zhao. While I lived, no state invaded Han. Who am I?",
+      "answer": "Shen Buhai (申不害)",
+      "wrong_answers": [
+        "Shang Yang (商鞅)",
+        "Han Fei (韩非)",
+        "Wu Qi (吴起)"
+      ],
+      "hints": [
+        "Han Feizi later built my ideas into his own Legalist system.",
+        "I lived at the same time as Shang Yang, but I served a different state.",
+        "Han Feizi often names me together with Shang Yang, calling us 申商 for short."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese bamboo slips",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg/3840px-Ancient_Chinese_Writing_on_Warring_States_Bamboo_Slips_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Sima Qian wrote that Shen Buhai's ideas grew out of Huang-Lao (黄老) thought, and his book, the Shenzi (申子), now survives only in fragments.",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "Shen Buhai (申不害)",
+      "axes": {
+        "move": "who",
+        "stimulus": "none",
+        "clue": "riddle",
+        "answer_kind": "person",
+        "lens": "pop_culture"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "This matches the Shiji account (故郑之贱臣, 无侵韩者), and the distractors are strong fellow Legalists and reformers. Hint 1 names Han Feizi, which rules out the Han Fei option early. Hint 3 (申商) nearly spells out the surname, which is acceptable for a third hint. It is quite a dry recall of a school-history name. A rating of 14–15 is reasonable."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-112",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28446",
+      "status": "approved",
+      "difficulty": 10,
+      "description": "A royal cookbook that was also a doctor's note: eat your soup, Your Majesty, it's medicine.",
+      "question": "Hu Sihui (忽思慧) cooked for the Yuan emperors. His 1330 food-therapy book Yinshan Zhengyao (饮膳正要) uses one meat in most recipes. Which one?",
+      "answer": "Mutton",
+      "wrong_answers": [
+        "Pork",
+        "Duck",
+        "Beef"
+      ],
+      "hints": [
+        "Think about who ruled China in the Yuan dynasty and how they lived.",
+        "The rulers came from the grasslands, where herds grazed on wide open plains.",
+        "It comes from a woolly animal that says “baa”."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese woodblock book",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATen_Thousand_Tales_Selected_From_Ancient_and_Present_Times_WDL4462.jpg",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ten_Thousand_Tales_Selected_From_Ancient_and_Present_Times_WDL4462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Zhou, Jinquan, flourished 1573-1629 · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Zhou, Jinquan, flourished 1573-1629",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-100"
+        ]
+      },
+      "fun_fact": "Yinshan Zhengyao also has one of the earliest Chinese descriptions of distilled liquor, which it calls 阿剌吉 (alaji, from the Arabic “arak”).",
+      "subcategory": "chinese-medicine-history",
+      "style": null,
+      "concept": "Hu Sihui",
+      "axes": {
+        "move": "made_of",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "nature"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 4,
+        "no_giveaway": 4,
+        "no_overlap": 4,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 4,
+        "difficulty_estimate": 9,
+        "notes": "The facts hold up. Mutton is the main meat in Yinshan Zhengyao, and the book records 阿剌吉 as an early distilled liquor. Players can work out the answer by linking the Mongol Yuan court to the grasslands, which makes it satisfying. q-28424 is about the same book but asks a different fact (the capital), so the overlap is only in topic. Beef is the strongest wrong answer. The question runs to about 150 characters and is a bit long to read aloud, but still acceptable."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-112",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28447",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "An art heist with no break-in, just good manners, chess and many cups of tea.",
+      "question": "This detail shows the story of Xiao Yi tricking the monk Biancai out of the Orchid Pavilion scroll. In which temple was it hidden?",
+      "answer": "Yongxin Temple (永欣寺)",
+      "wrong_answers": [
+        "Lingyin Temple (灵隐寺)",
+        "Hanshan Temple (寒山寺)",
+        "Guoqing Temple (国清寺)"
+      ],
+      "hints": [
+        "The temple stood in the old Kuaiji area, the same region as the Orchid Pavilion itself.",
+        "Before Biancai, the monk Zhiyong, Wang Xizhi's descendant, lived and practised calligraphy there.",
+        "The temple's name means roughly “forever joyful”."
+      ],
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "query": "Xiao Yi Lanting Yan Liben painting",
+        "note": "A close-up from the painting “Xiao Yi Obtains the Orchid Pavilion” (萧翼赚兰亭图), attributed to Yan Liben: the monk Biancai and Xiao Yi seated, or the servants brewing tea. Crop so that no title, inscription or label text is visible.",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AYan_Liben._Xiao_Yi_Trying_to_Swipe_the_Lanting_Scroll._National_Palace_Museum%2C_Taipei.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Yan_Liben._Xiao_Yi_Trying_to_Swipe_the_Lanting_Scroll._National_Palace_Museum%2C_Taipei.jpg/3840px-Yan_Liben._Xiao_Yi_Trying_to_Swipe_the_Lanting_Scroll._National_Palace_Museum%2C_Taipei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Yan Liben · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Yan Liben",
+        "author_url": "https://en.wikipedia.org/wiki/en:Yan_Liben",
+        "restrictions": [],
+        "pd_reasons": [
+          "PD-Art",
+          "PD-old-100"
+        ]
+      },
+      "fun_fact": "The painting is often called one of the earliest pictures of tea being brewed in China: two servants tend a stove in the corner.",
+      "subcategory": "calligraphy",
+      "style": null,
+      "concept": "Xiao Yi obtains the Orchid Pavilion (萧翼赚兰亭)",
+      "axes": {
+        "move": "identify",
+        "stimulus": "detail",
+        "clue": "direct",
+        "answer_kind": "place",
+        "lens": "history"
+      },
+      "quality": {
+        "correct": 4,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 5,
+        "difficulty_estimate": 15,
+        "notes": "The facts hold up: in He Yanzhi's account, Biancai kept the scroll at Yongxin Temple in Kuaiji, where Zhiyong had lived. The 'earliest tea-brewing picture' claim is common but loosely sourced. The question is a pure memory recall of a minor detail, so it is a dry, borderline-fair 15. The fun is moderate. Role 'essential' is a stretch: the painting doesn't help anyone answer, so 'illustrative' fits better. The painting is likely on Commons, but cropping out labels needs care. Hint 1 gives the answer away to anyone who knows where the other temples are (Hangzhou, Suzhou, Tiantai). That is fine for a hint."
+      },
+      "fact_checked": true,
+      "needs_media": true,
+      "batch": "batch-113",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
     }
   ]
 }
