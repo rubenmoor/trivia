@@ -52984,6 +52984,20 @@ Done when: tests pass; a dry run (no calls) of `qgen batch --bundle chinese-base
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2442, 140, 'Top-up drafting runs for chinese-base until the minimums are met (decision 831)', 'work', 'open', NULL, NULL, 'Run `qgen batch --bundle chinese-base` per `authoring/RUNBOOK.md` (the top-up mode of task 2441) until `qgen report --bundle chinese-base --locale en` shows no subcategory below the minimum per difficulty band and no level short (decision 831, `decision 829: zh-Hans chinese-base: 6325 of 6000 approved but 122 short at levels 4, 11, 13 and 15: close out or draft more?`). Budget: decision 810''s remainder (about $228); a run that would exceed it ends at a pm decision. Health stops and the developer''s English review as RUNBOOK says. Translation of the new drafts is `task 2304`''s (same command with `--translate zh-Hans`).
 
 Done when: the report shows the criterion met in `en`; `npm run check`, `npm test`, `npm run build`, `qgen validate` pass.', '2026-11-27T16:06:28Z', NULL, 2304, 0, NULL, 'questions', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2443, NULL, 'Top-up drafting: stop re-drawing concepts whose drafts were dropped for overlap (decision 841)', 'exec', 'open', NULL, NULL, 'Fix for `decision 841: chinese-base top-up stalls at 15 easy questions short`. batch-102 and batch-103 drew the same easy concepts again and lost them to the same overlaps (zongzi → q-27520, Qin Shi Huang → q-26420, 静夜思 → q-26273/q-27445, Hou Yi → q-26705, opium at Humen → q-27428, Beijing opera mask → q-27347; 9 identical drops in both runs).
+
+## Cause
+- `authoring/tools/concepts.py` `uses()` counts only pool questions; a draft dropped at merge for overlap never reaches the pool, so `unused()` / `draw_concepts()` hand its concept out again on the next top-up.
+- `authoring/tools/qgen.py` `existing_answers()` shows the drafter only the subcategory''s own and neighbours'' answers; the overlaps are with other subcategories (festivals, poems, myths).
+
+## Fix
+- A concept whose draft is dropped for overlap counts as used (or is retired) for later draws: persist it in the concept list (e.g. `retired` with a reason, or a dropped count `uses()` adds), so every later run and `qgen report` see it.
+- Cheap extra if small: in top-up slots, add the bundle-wide answers of the target difficulty band to the avoid list.
+- Test in `authoring/tools/test_chinese_drafting.py` (or next to it): a concept dropped for overlap is not drawn again.
+
+## Done when
+- The fix and its test pass; `npm run check`, `npm test`, `npm run build`, `qgen validate` pass.
+- No drafting run in this task; top-up runs resume in `task 2442: Top-up drafting runs for chinese-base until the minimums are met (decision 831)` after it.', '2026-11-30T15:41:49Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
