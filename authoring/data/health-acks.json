@@ -110,5 +110,9 @@
   "batch-95": {
     "date": "2026-11-30",
     "note": "needs_work overlap 1.1 % vs 1.0 %, gap 1.51 vs 1.50, rest ✓; seen"
+  },
+  "tr-zh-Hans-10": {
+    "date": "2026-11-30",
+    "note": "agreement ✗ from media-title false positives (9 essential media 'missing'), fixed by task 2430 after this run; overlap 2/114, already needs_work"
   }
 }

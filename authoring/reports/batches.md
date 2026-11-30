@@ -100,6 +100,7 @@ Failing batches the developer has looked at (`qgen health ack`): looked at, the 
 - tr-zh-Hans-7 (2026-11-23): Agreement 85 %: all 8 major findings are the audit's media title-null false positive (task 2430); giveaways minor only; nothing to change
 - tr-zh-Hans-8 (2026-11-23): Agreement 88 %: the 7 major findings on approved translations are the audit's media title-null false positive (task 2430); the giveaway/difficulty major is on a translation already needs_work; nothing to change
 - tr-zh-Hans-9 (2026-11-23): Agreement 87 %: the 5 media-only majors are the audit's title-null false positive (task 2430); q-21420 overlap with q-21916 is source-level, q-21214 hint 2 minor; nothing to change
+- tr-zh-Hans-10 (2026-11-30): agreement ✗ from media-title false positives (9 essential media 'missing'), fixed by task 2430 after this run; overlap 2/114, already needs_work
 
 ## Fit runs
 
