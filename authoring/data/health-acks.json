@@ -70,5 +70,45 @@
   "tr-zh-Hans-9": {
     "date": "2026-11-23",
     "note": "Agreement 87 %: the 5 media-only majors are the audit's title-null false positive (task 2430); q-21420 overlap with q-21916 is source-level, q-21214 hint 2 minor; nothing to change"
+  },
+  "batch-96": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-97": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-98": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-99": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-100": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-101": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-102": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-103": {
+    "date": "2026-11-30",
+    "note": "top-up mode (task 2442): high overlap/drop and $/approved expected, it targets saturated easy slots; repeated draws fixed by task 2443 (decision 841)"
+  },
+  "batch-94": {
+    "date": "2026-11-30",
+    "note": "needs_work overlap 1.2 % vs 1.0 %, rest ✓; seen"
+  },
+  "batch-95": {
+    "date": "2026-11-30",
+    "note": "needs_work overlap 1.1 % vs 1.0 %, gap 1.51 vs 1.50, rest ✓; seen"
   }
 }
