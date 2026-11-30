@@ -91,7 +91,7 @@ Notes:
 | `question` | Question screen (before an answer is locked) | thinking; slightly more tension | Question.svelte:149,155,208,230; MUSIC map |
 | `submitted` | An answer is locked in | tension rises: decision made | Question.svelte:149,155,208 |
 | `roll` | «Respuesta final» until the reveal | drum roll, crescendo (6 s build), then steady | Question.svelte:196 |
-| `victory` | Victory screen, once | Elgar finale; the big moment | Game.svelte MUSIC map (victory) |
+| `victory` | Victory screen, once; not in competitive modes (task 2445: a last one standing gets the normal loop, light applause, no fireworks) | Elgar finale; the big moment | Game.svelte MUSIC map (victory), `musicFor` |
 | `timed` | Competitive (timed) question after its media | faster than `question` (the soundtrack's `question` file plays; synth has its own variant) | Timed.svelte:360 |
 
 - `normal`, `question`, `submitted`, `timed` are loops from the chosen soundtrack (`timed` plays the soundtrack's `question` file; only the generated set has a faster own variant). `roll` and `victory` are shared by every soundtrack:

@@ -90,6 +90,11 @@
     badges: "normal",
   };
 
+  /** The victory loop is for reaching the top; a competitive end (last one standing) plays none (task 2445). */
+  const musicFor = (s: Screen): Track | null => (s === "victory" && game?.session && game.session.mode !== "rr-coop" ? "normal" : MUSIC[s]);
+  /** Cue into Victory: big applause at the top, a light one for a last one standing. */
+  const victoryCue = (): Cue => (game?.session && game.session.mode !== "rr-coop" ? "applause" : "applause-big");
+
   // Next and Completed: both `Revealed` (answers off, D-105).
   const OURS = { Start, Language, Player, Bundles, Mode, Choice, Join, Level, Select, Question, Timed, Correct, Wrong, Next: Revealed, Completed: Revealed, Victory, Badges: Career };
   type Name = keyof typeof OURS;
@@ -264,13 +269,14 @@
    * screen keeps plays on uncut (task 2120). */
   async function go(next: Screen, effect: Cue | null, apply?: () => void) {
     busy = true;
-    if (MUSIC[next] !== sound.music) music(null);
+    const track = musicFor(next);
+    if (track !== sound.music) music(null);
     if (effect) sfx(effect);
     veil = effect === "rewind" ? "rewind" : "black";
     black = true;
     await sleep(FADE_MS);
     apply?.();
-    music(MUSIC[next]);
+    music(track);
     if (screen !== "turn" && screen !== "tower" && screen !== "dropout") previous = screen; // the drop on Level follows the answer, not the handover
     screen = next;
     picked = null;
@@ -492,8 +498,8 @@
       // on the answer and the session's end: rr-competitive's top level is already the next seat's game
       if (!next.last?.correct) await go("wrong", wrongTransitionCue(revealSounded), apply);
       else if (next.result === null) await go("correct", "applause", apply);
-      else await go("victory", "applause-big", apply);
-    } else if (next.phase === "won") await go("victory", "applause-big", apply);
+      else await go("victory", victoryCue(), apply);
+    } else if (next.phase === "won") await go("victory", victoryCue(), apply);
     else if (next.phase === "lost") await go("wrong", wrongTransitionCue(revealSounded), apply);
     else if (next.phase === "completed") await go("completed", "whoosh", apply);
     else if (next.last?.revealed) await go("next", "whoosh", apply);
@@ -511,9 +517,9 @@
     const recent = next.session?.seats.flatMap((x, i) => (was?.[i]?.status === "playing" && x.status === "out" ? [i] : [])) ?? [];
     if (next.result === "won" && recent.length) {
       await dropout(next, recent, true, () => (game = next));
-      await go("victory", "applause-big");
+      await go("victory", victoryCue());
     }
-    else if (next.result === "won") await go("victory", "applause-big", () => (game = next));
+    else if (next.result === "won") await go("victory", victoryCue(), () => (game = next));
     else await go("wrong", "boom", () => (game = next));
   }
 
@@ -537,7 +543,7 @@
       await turnHandover();
       await go("level", "whoosh");
     }
-    else await go("victory", "applause-big");
+    else await go("victory", victoryCue());
   }
   const outGoesOn = $derived(session?.mode === "rr-competitive");
 

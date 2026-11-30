@@ -18,6 +18,7 @@
   /** Names on the team line before «y n más»: one line at Deck size. */
   const TEAM_NAMES = 4;
 
+  /** Competitive modes: a quiet finish, no fireworks, smaller title (task 2445). */
   const session = $derived(game.session);
   const competitive = $derived(session?.mode === "rr-competitive");
   const timed = $derived(session?.mode === "timed");
@@ -27,8 +28,8 @@
   const others = $derived(session?.seats.map((_, i) => i).filter((i) => i !== winner) ?? []);
 </script>
 
-<Fireworks mode="finale" />
-<section class="screen result victory" class:many={(session?.seats.length ?? 0) > MANY_SEATS}>
+{#if !(competitive || timed)}<Fireworks mode="finale" />{/if}
+<section class="screen result victory" class:many={(session?.seats.length ?? 0) > MANY_SEATS} class:calm={competitive || timed}>
   {#if timed && session && winner >= 0}
     <div class="stack">
       <Tower filled={standing ? game.level - 1 : levels} {levels} drop={!standing} />
@@ -107,6 +108,9 @@
   }
   .many .stack {
     gap: calc(0.8 * var(--u));
+  }
+  .calm .title.big {
+    font-size: calc(4.5 * var(--u));
   }
   .many .title.big {
     font-size: calc(5.5 * var(--u));
