@@ -1061,18 +1061,34 @@ def cmd_draft(args):
     return parallel(work, todo, args.jobs, "draft", "subcategories")
 
 
+SKIPS_TO_RETIRE = 2
+
+
 def retire(bundle, sub, slots, skipped):
-    """Skips that say a concept is used up or unaskable retire it from its list (PE-10)."""
-    why = {slots[x["slot"]]["concept"]: f"{x['retire']}: {x['reason']}" for x in skipped
-           if x["retire"] != "no" and 0 <= x["slot"] < len(slots)}
-    if not why:
+    """Skips that say a concept is used up or unaskable retire it from its list (PE-10); a `no`
+    skip is counted, and the second one retires it too, so it isn't drawn again."""
+    valid = [x for x in skipped if 0 <= x["slot"] < len(slots)]
+    why = {slots[x["slot"]]["concept"]: f"{x['retire']}: {x['reason']}" for x in valid if x["retire"] != "no"}
+    declined = {slots[x["slot"]]["concept"]: f"no, skipped {SKIPS_TO_RETIRE} times: {x['reason']}"
+                for x in valid if x["retire"] == "no"}
+    if not why and not declined:
         return
     lst = concepts.load(bundle, sub)
+    done = []
     for c in lst["concepts"]:
         if c["name"] in why:
             c["retired"] = why[c["name"]]
+        elif c["name"] in declined and not c.get("retired"):
+            c["skips"] = c.get("skips", 0) + 1
+            if c["skips"] < SKIPS_TO_RETIRE:
+                continue
+            c["retired"] = declined[c["name"]]
+        else:
+            continue
+        done.append(c["name"])
     concepts.save(bundle, sub, lst)
-    progress.detail(f"  {sub}: retired {', '.join(why)}")
+    if done:
+        progress.detail(f"  {sub}: retired {', '.join(done)}")
 
 
 def retire_overlap(q, reason):

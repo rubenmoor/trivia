@@ -146,18 +146,20 @@ def unused(lst, used):
 def draw_concepts(lst, used, difficulties, rng):
     """One concept per target difficulty, all different (D-38, plan 13). From a window
     |known_at − d| ≤ 1, widened to ±2, ±3 … only while it holds no unused concept; inside it the
-    fewest questions win, random among ties. Retired concepts never."""
+    fewest questions win, random among ties. Retired concepts never. A skip (`skips`) counts as a
+    use, so a concept the drafter declined isn't drawn again while another is available."""
+    uses_of = lambda c: used.get(c["name"], 0) + c.get("skips", 0)
     picked, out = set(), []
     for d in difficulties:
         pool = [c for c in lst["concepts"] if not c.get("retired") and c["name"] not in picked]
         if not pool:
             break
         dist = lambda c: abs(c["known_at"] - d)
-        fresh = [c for c in pool if not used.get(c["name"])]
+        fresh = [c for c in pool if not uses_of(c)]
         width = max(1, min(map(dist, fresh or pool)))
         window = [c for c in pool if dist(c) <= width]
-        least = min(used.get(c["name"], 0) for c in window)
-        c = rng.choice([c for c in window if used.get(c["name"], 0) == least])
+        least = min(map(uses_of, window))
+        c = rng.choice([c for c in window if uses_of(c) == least])
         picked.add(c["name"])
         out.append(c)
     return out
