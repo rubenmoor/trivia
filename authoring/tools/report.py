@@ -444,7 +444,8 @@ def target_check(locale, pool=None, bundle="base"):
     t = targets.load_targets(bundle)
     by = targets.approved_by_level(pool, bundle, locale)
     short = targets.deficits(pool, bundle, locale) or {}
-    short = {d: n for d, n in short.items() if n}
+    ok_short = (targets.load_all().get(bundle) or {}).get("accepted_short", {}).get(locale, {})
+    short = {d: n for d, n in short.items() if n > ok_short.get(str(d), 0)}  # decision 858
     n = sum(by.values())
     return {"locale": locale, "bundle": bundle, "ok": n >= t["total"] and not short, "approved": n, "total": t["total"],
             "short": short}
