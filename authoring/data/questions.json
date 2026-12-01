@@ -2206806,6 +2206806,234 @@
       "bundle": "chinese-base",
       "locale": "en",
       "background": null
+    },
+    {
+      "id": "q-28487",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "The first time anyone in China could read the rules before breaking them, and not everyone was pleased.",
+      "question": "In 536 BC, Zichan of Zheng had the criminal laws cast on a bronze ding (铸刑书). Shuxiang (叔向) of Jin wrote to protest. What did he fear?",
+      "answer": "People would argue over the text instead of obeying rulers",
+      "wrong_answers": [
+        "Zheng would run short of bronze for its weapons",
+        "Rival states would copy the laws and grow stronger",
+        "Only the Zhou king had the right to cast such vessels"
+      ],
+      "hints": [
+        "Shuxiang was a respected Jin minister who believed states should be governed by the old Zhou rites (礼), not by written punishments.",
+        "Confucius made the same complaint when Jin cast its own penal ding in 513 BC: 民在鼎矣，何以尊贵？",
+        "He thought commoners who could read the written rules would quarrel over every word and stop respecting nobles."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "ancient Chinese bronze ding",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Qin_Bronze_Ding.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ancient_Chinese_Writing_on_Qin_Bronze_Ding.jpg/3840px-Ancient_Chinese_Writing_on_Qin_Bronze_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Zichan wrote back that he had no talent to plan for future generations: he did it “to save the present world” (吾以救世也).",
+      "subcategory": "hundred-schools",
+      "style": null,
+      "concept": "Zichan's cast law code (铸刑书)",
+      "axes": {
+        "move": "cause_effect",
+        "stimulus": "none",
+        "clue": "three_facts",
+        "answer_kind": "word",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 4,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 14,
+        "notes": "Facts check out: Zuo Zhuan, Zhao 6 (536 BC); Shuxiang's letter says people would appeal to the text (征于书) and stop fearing their superiors; Confucius's 513 BC remark and Zichan's reply 吾以救世也 are quoted correctly. The answer is a bit more abstract than the three concrete distractors, so it may stand out slightly. Fun: a dense classical-history question with a long setup, close to a school exam on the Zuo Zhuan. The difficulty is fine for specialists, maybe a 14 for well-read Chinese adults."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-143",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null,
+      "revision": {
+        "action": "revise",
+        "reason": "Replaced hint 1, which ruled out every wrong option, with a vague hint about Shuxiang's belief in ruling by the Zhou rites, as the final reviewer asked.",
+        "previous": {
+          "hints": [
+            "His worry was about how ordinary people would behave once the laws were public.",
+            "Confucius made the same complaint when Jin cast its own penal ding in 513 BC: 民在鼎矣，何以尊贵？",
+            "He thought commoners who could read the written rules would quarrel over every word and stop respecting nobles."
+          ]
+        },
+        "revised_on": "2026-11-30"
+      }
+    },
+    {
+      "id": "q-28488",
+      "status": "approved",
+      "difficulty": 14,
+      "description": "Never write poems on a restaurant wall after a few cups of wine, especially when the local prefect has a famous father.",
+      "question": "Prefect Cai Jiu (蔡九) sentenced Song Jiang to death over a poem on Xunyang Tower ending “他时若遂凌云志，敢笑___不丈夫”. Whose name fills the gap?",
+      "answer": "Huang Chao (黄巢)",
+      "wrong_answers": [
+        "Chen Sheng (陈胜)",
+        "Zhang Jiao (张角)",
+        "An Lushan (安禄山)"
+      ],
+      "hints": [
+        "The missing name belongs to a rebel who rose long before the Song dynasty.",
+        "He led a huge rebel army at the end of the Tang dynasty and took Chang'an in 880.",
+        "He also wrote a chrysanthemum poem with the line “我花开后百花杀”."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "Xunyang Lou Jiujiang",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AXunyang_Lou%2C_Jiujiang.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Xunyang_Lou%2C_Jiujiang.jpg/3840px-Xunyang_Lou%2C_Jiujiang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "钉钉 · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "钉钉",
+        "author_url": "https://commons.wikimedia.org/wiki/User:%E9%92%89%E9%92%89",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "The official Huang Wenbing spotted the poem and reported it to Cai Jiu, who was the son of the powerful chancellor Cai Jing.",
+      "subcategory": "water-margin",
+      "style": null,
+      "concept": "Cai Jiu",
+      "axes": {
+        "move": "word_meaning",
+        "stimulus": "none",
+        "clue": "completion",
+        "answer_kind": "word",
+        "lens": "language"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 4,
+        "no_overlap": 5,
+        "distractors": 5,
+        "age_fit": 4,
+        "fun": 4,
+        "description": 5,
+        "difficulty_estimate": 13,
+        "notes": "The poem line 敢笑黄巢不丈夫 is correct, and so are the Cai Jiu/Cai Jing and Huang Wenbing details, Huang Chao taking Chang'an in 880, and the line 我花开后百花杀. Hint 2 basically settles it among the options, which is fine for hint 2. The question is fairly long when read aloud. For Chinese adults who know Water Margin, this famous line is probably a 13 rather than a 14."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-143",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
+    },
+    {
+      "id": "q-28489",
+      "status": "approved",
+      "difficulty": 15,
+      "description": "A calligrapher who could not stop drawing long-legged birds in his spare time.",
+      "question": "Tang calligrapher Xue Ji (薛稷) was also famous for painting cranes. Crane screens with how many panels are said to have started with him?",
+      "answer": "6",
+      "wrong_answers": [
+        "4",
+        "8",
+        "12"
+      ],
+      "hints": [
+        "The Tang art historian Zhang Yanyuan (张彦远) recorded it in his “Record of Famous Painters of All the Dynasties” (历代名画记).",
+        "It is fewer than a dozen.",
+        "It is the number of sides on a honeycomb cell."
+      ],
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "query": "red-crowned crane",
+        "note": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg/3840px-Gr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Isiwal · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Isiwal",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Isiwal",
+        "restrictions": [],
+        "pd_reasons": []
+      },
+      "fun_fact": "Xue Ji's cranes were so admired that Du Fu wrote a poem about the cranes he painted on an office wall in Tongquan, Sichuan.",
+      "subcategory": "calligraphy",
+      "style": null,
+      "concept": "Xue Ji",
+      "axes": {
+        "move": "count",
+        "stimulus": "none",
+        "clue": "direct",
+        "answer_kind": "number",
+        "lens": "educational_media"
+      },
+      "quality": {
+        "correct": 5,
+        "unambiguous": 5,
+        "no_giveaway": 5,
+        "no_overlap": 5,
+        "distractors": 4,
+        "age_fit": 3,
+        "fun": 3,
+        "description": 4,
+        "difficulty_estimate": 15,
+        "notes": "The facts are correct. Zhang Yanyuan's Record of Famous Painters (历代名画记) says the six-panel crane screen started with Xue Ji (屏风六扇鹤样，自稷始也). Du Fu's poem about Xue Ji's crane painting on the office wall in Tongquan is real. Age fit is 3: only a specialist would know this number, and no one can reason towards it, so it comes close to the 'exact count nobody could know' type the house style warns about. Fun is 3: it is a dry number-recall question, and the context is interesting but plain. The distractors are plausible screen panel counts. Hint 3 (honeycomb) nearly gives the answer away, which is allowed for hint 3. The crane image is safe. There is no real overlap: the Du Fu candidate asks about Shaoxing homes."
+      },
+      "fact_checked": true,
+      "needs_media": false,
+      "batch": "batch-144",
+      "review": {
+        "decision": "approved",
+        "feedback": null,
+        "problems": [],
+        "reviewed_on": "2026-11-30",
+        "reviewer": "llm",
+        "model": "claude-opus-5-5",
+        "previous": null
+      },
+      "bundle": "chinese-base",
+      "locale": "en",
+      "background": null
     }
   ]
 }

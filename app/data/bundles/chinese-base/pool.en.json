@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "c134cdd6",
+  "hash": "76bbc338",
   "questions": [
     {
       "id": "q-21210",
@@ -237570,6 +237570,111 @@
         "license_url": null,
         "author": "NASA / Apollo 11",
         "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28487",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "hundred-schools",
+      "bundle": "chinese-base",
+      "description": "The first time anyone in China could read the rules before breaking them, and not everyone was pleased.",
+      "question": "In 536 BC, Zichan of Zheng had the criminal laws cast on a bronze ding (铸刑书). Shuxiang (叔向) of Jin wrote to protest. What did he fear?",
+      "answer": "People would argue over the text instead of obeying rulers",
+      "wrong_answers": [
+        "Zheng would run short of bronze for its weapons",
+        "Rival states would copy the laws and grow stronger",
+        "Only the Zhou king had the right to cast such vessels"
+      ],
+      "hints": [
+        "Shuxiang was a respected Jin minister who believed states should be governed by the old Zhou rites (礼), not by written punishments.",
+        "Confucius made the same complaint when Jin cast its own penal ding in 513 BC: 民在鼎矣，何以尊贵？",
+        "He thought commoners who could read the written rules would quarrel over every word and stop respecting nobles."
+      ],
+      "fun_fact": "Zichan wrote back that he had no talent to plan for future generations: he did it “to save the present world” (吾以救世也).",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ancient_Chinese_Writing_on_Qin_Bronze_Ding.jpg/3840px-Ancient_Chinese_Writing_on_Qin_Bronze_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_Chinese_Writing_on_Qin_Bronze_Ding.jpg",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28488",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "water-margin",
+      "bundle": "chinese-base",
+      "description": "Never write poems on a restaurant wall after a few cups of wine, especially when the local prefect has a famous father.",
+      "question": "Prefect Cai Jiu (蔡九) sentenced Song Jiang to death over a poem on Xunyang Tower ending “他时若遂凌云志，敢笑___不丈夫”. Whose name fills the gap?",
+      "answer": "Huang Chao (黄巢)",
+      "wrong_answers": [
+        "Chen Sheng (陈胜)",
+        "Zhang Jiao (张角)",
+        "An Lushan (安禄山)"
+      ],
+      "hints": [
+        "The missing name belongs to a rebel who rose long before the Song dynasty.",
+        "He led a huge rebel army at the end of the Tang dynasty and took Chang'an in 880.",
+        "He also wrote a chrysanthemum poem with the line “我花开后百花杀”."
+      ],
+      "fun_fact": "The official Huang Wenbing spotted the poem and reported it to Cai Jiu, who was the son of the powerful chancellor Cai Jing.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Xunyang_Lou%2C_Jiujiang.jpg/3840px-Xunyang_Lou%2C_Jiujiang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AXunyang_Lou%2C_Jiujiang.jpg",
+        "credit": "钉钉 · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "钉钉",
+        "author_url": "https://commons.wikimedia.org/wiki/User:%E9%92%89%E9%92%89",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-28489",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "calligraphy",
+      "bundle": "chinese-base",
+      "description": "A calligrapher who could not stop drawing long-legged birds in his spare time.",
+      "question": "Tang calligrapher Xue Ji (薛稷) was also famous for painting cranes. Crane screens with how many panels are said to have started with him?",
+      "answer": "6",
+      "wrong_answers": [
+        "4",
+        "8",
+        "12"
+      ],
+      "hints": [
+        "The Tang art historian Zhang Yanyuan (张彦远) recorded it in his “Record of Famous Painters of All the Dynasties” (历代名画记).",
+        "It is fewer than a dozen.",
+        "It is the number of sides on a honeycomb cell."
+      ],
+      "fun_fact": "Xue Ji's cranes were so admired that Du Fu wrote a poem about the cranes he painted on an office wall in Tongquan, Sichuan.",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg/3840px-Gr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg",
+        "credit": "Isiwal · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Isiwal",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Isiwal",
         "excerpt": null
       },
       "background": null
