@@ -270,5 +270,25 @@
   "batch-142": {
     "date": "2026-11-30",
     "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-143": {
+    "date": "2026-12-01",
+    "note": "2-question top-up run; spread metrics meaningless at this size"
+  },
+  "batch-144": {
+    "date": "2026-12-01",
+    "note": "1-question top-up run; spread metrics meaningless at this size"
+  },
+  "tr-zh-Hans-24": {
+    "date": "2026-12-01",
+    "note": "small 28-source run; overlap slightly over in 22-23, nothing systemic"
+  },
+  "tr-zh-Hans-26": {
+    "date": "2026-12-01",
+    "note": "88 sources, 80 approved; overlap 3.4 % only"
+  },
+  "tr-zh-Hans-27": {
+    "date": "2026-12-01",
+    "note": "8 hard leftover sources; the 7 failures stay needs_work (decision 858)"
   }
 }
