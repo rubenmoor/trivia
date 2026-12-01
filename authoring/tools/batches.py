@@ -31,8 +31,9 @@ def top_up(pool, bundle, locale="en"):
     """{subcategory: [slot specs]} of a top-up run (decision 831), {} without "minimums" or once they and the draft
     gaps are met. Per subcategory short of a band: one slot per missing question, its level inside every short band
     it can fill (the largest draft gap, then the lowest), `difficulty_range` = the band. The draft gaps (D-54) left
-    after those: one slot per question, scarce levels first, each to the subcategory with the most unused concepts
-    within ±1 per slot it already has (ties: `subcategories` order)."""
+    after those: one slot per question, scarce levels first, each to the subcategory with the most unused, never
+    skipped concepts within ±1, per slot it already has and per skipped concept within ±1 (a slot the drafter
+    declined ranks its subcategory lower, decision 852; ties: `subcategories` order)."""
     if not targets.load_minimums(bundle):
         return {}
     gaps = dict(targets.draft_gaps(pool, bundle) or {})
@@ -49,11 +50,14 @@ def top_up(pool, bundle, locale="en"):
             gaps[lvl] = max(0, gaps.get(lvl, 0) - 1)
             short = {x: n - (x in b) for x, n in short.items() if n - (x in b) > 0}
     order = subcategories(pool, len(categories.subcategories(bundle)), bundle)
-    fresh = {s: [c["known_at"] for c in concepts.unused(lst, concepts.uses(pool, bundle, s))]
-             for s in order if (lst := concepts.load(bundle, s))}
-    for lvl in sorted((l for l in gaps if gaps[l]), key=lambda l: sum(abs(k - l) <= 1 for ks in fresh.values() for k in ks)):
+    lists = {s: lst for s in order if (lst := concepts.load(bundle, s))}
+    unused = {s: concepts.unused(lst, concepts.uses(pool, bundle, s)) for s, lst in lists.items()}
+    fresh = {s: [c["known_at"] for c in cs if not c.get("skips")] for s, cs in unused.items()}
+    skipped = {s: [c["known_at"] for c in cs if c.get("skips")] for s, cs in unused.items()}
+    near = lambda ks, lvl: sum(abs(k - lvl) <= 1 for k in ks)
+    for lvl in sorted((l for l in gaps if gaps[l]), key=lambda l: sum(near(ks, l) for ks in fresh.values())):
         for _ in range(gaps[lvl]):
-            s = max(fresh, key=lambda s: (sum(abs(k - lvl) <= 1 for k in fresh[s]) / (1 + len(out.get(s, []))),
+            s = max(fresh, key=lambda s: (near(fresh[s], lvl) / (1 + len(out.get(s, [])) + near(skipped[s], lvl)),
                                           -order.index(s)), default=None)
             if s is None:
                 break

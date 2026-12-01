@@ -370,18 +370,21 @@
     {
       "name": "Johnny Weissmuller",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Dawn Fraser",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Eric Moussambani",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Caeleb Dressel",
@@ -407,30 +410,35 @@
       "name": "Krisztina Egerszegi",
       "facet": "World swimming legends",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Dara Torres",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Alexander Popov",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Pieter van den Hoogenband",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Emma McKeon",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Ariarne Titmus",
@@ -440,13 +448,15 @@
     {
       "name": "Sarah Sjöström",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Duke Kahanamoku",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Park Tae-hwan",
@@ -457,7 +467,8 @@
       "name": "Rikako Ikee",
       "facet": "World swimming legends",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "1896 Athens Olympics",
@@ -473,19 +484,22 @@
       "name": "Melbourne 1956 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Munich 1972 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Stockholm 1912 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "World Aquatics Championships",
@@ -506,12 +520,14 @@
       "name": "Gwangju 2019 World Aquatics Championships",
       "facet": "Olympic and world championship history",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Doha 2024 World Aquatics Championships",
       "facet": "Olympic and world championship history",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Supersuit ban",
@@ -558,19 +574,22 @@
       "name": "Matthew Webb",
       "facet": "Open water and long-distance swims",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Gertrude Ederle",
       "facet": "Open water and long-distance swims",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Diana Nyad",
       "facet": "Open water and long-distance swims",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Strait of Gibraltar",
@@ -586,7 +605,8 @@
       "name": "Bosphorus Cross-Continental Swim",
       "facet": "Open water and long-distance swims",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Ice swimming",
@@ -609,7 +629,8 @@
       "name": "Lynne Cox",
       "facet": "Open water and long-distance swims",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: no Chinese angle"
     },
     {
       "name": "Tsugaru Strait",
