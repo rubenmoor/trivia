@@ -114,5 +114,161 @@
   "tr-zh-Hans-10": {
     "date": "2026-11-30",
     "note": "agreement ✗ from media-title false positives (9 essential media 'missing'), fixed by task 2430 after this run; overlap 2/114, already needs_work"
+  },
+  "batch-104": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-105": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-106": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-107": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-108": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-109": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-110": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-111": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-112": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-113": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-114": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-115": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-116": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-117": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-118": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-119": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-120": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-121": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-122": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-123": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-124": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-125": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-126": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-127": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-128": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-129": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-130": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-131": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-132": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-133": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-134": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-135": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-136": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-137": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-138": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-139": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-140": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-141": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
+  },
+  "batch-142": {
+    "date": "2026-11-30",
+    "note": "chinese-base top-up runs (task 2442), 0-11 merged each; ✗ mostly from tiny batch size; real issues (overlap drops, $/approved 0.78 over 104-142) covered by task 2443 and decision 852's fix task; audit major on q-28466 (giveaway) to review"
   }
 }
