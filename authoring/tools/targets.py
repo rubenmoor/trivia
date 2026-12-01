@@ -149,7 +149,9 @@ def source_supply(pool_questions, bundle="base", draft="en"):
                                if q["status"] == "approved" and q.get("bundle") == bundle and translations.translatable(q)
                                and translations.source_locale(q) != l
                                and (q["id"] not in ts or translations.is_stale(ts[q["id"]], q)))
-        out[l] = {"yield": translations.yield_rate(l), "deficit": deficits(pool_questions, bundle, l) or {},
+        ok = (load_all().get(bundle) or {}).get("accepted_short", {}).get(l, {})  # decision 858
+        short = {d: n - ok.get(str(d), 0) for d, n in (deficits(pool_questions, bundle, l) or {}).items()}
+        out[l] = {"yield": translations.yield_rate(l), "deficit": {d: n for d, n in short.items() if n > 0},
                   "untranslated": dict(untranslated), "draft": l == draft}
     return out
 
