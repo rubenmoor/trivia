@@ -40,6 +40,11 @@ class TargetBundles(unittest.TestCase):
         self.assertEqual(report.target_bundles("base,colombia", "es", ["base"]), ["base"])
 
 
+class AcceptedShort(unittest.TestCase):
+    def test_zh_hans_close_out(self):
+        self.assertTrue(report.target_check("zh-Hans", bundle="chinese-base")["ok"])  # decision 858
+
+
 class Unoffered(unittest.TestCase):
     def test_skips_locales_a_bundle_lacks(self):
         got = report.unoffered("chinese-base", ["es", "en", "zh-Hans", "de"], CATALOGUE)
