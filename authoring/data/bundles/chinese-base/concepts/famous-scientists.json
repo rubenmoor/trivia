@@ -151,7 +151,8 @@
     {
       "name": "Paul Dirac",
       "facet": "Physicists and their laws",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not known to families"
     },
     {
       "name": "Christian Doppler",
@@ -311,7 +312,8 @@
     {
       "name": "Alfred Russel Wallace",
       "facet": "Biologists and evolution",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Specialist-level"
     },
     {
       "name": "Carl Linnaeus",
@@ -406,7 +408,8 @@
     {
       "name": "Tycho Brahe",
       "facet": "Astronomers and the universe",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Obscure in China"
     },
     {
       "name": "Edwin Hubble",
@@ -426,12 +429,14 @@
     {
       "name": "William Herschel",
       "facet": "Astronomers and the universe",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Carl Sagan",
       "facet": "Astronomers and the universe",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US popular figure"
     },
     {
       "name": "Vera Rubin",
@@ -486,7 +491,8 @@
     {
       "name": "Clyde Tombaugh",
       "facet": "Astronomers and the universe",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Minor American astronomer, not widely known in China"
     },
     {
       "name": "Pluto",
@@ -651,7 +657,8 @@
     {
       "name": "Srinivasa Ramanujan",
       "facet": "Great mathematicians",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Abel Prize",
@@ -747,7 +754,8 @@
     {
       "name": "Joseph Lister",
       "facet": "Pioneers of medicine",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Obscure in China"
     },
     {
       "name": "Antisepsis",
@@ -807,7 +815,8 @@
     {
       "name": "Ignaz Semmelweis",
       "facet": "Pioneers of medicine",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Hungarian physician, little known in China"
     },
     {
       "name": "Ivermectin",
@@ -867,12 +876,14 @@
     {
       "name": "Al-Khwarizmi",
       "facet": "Ancient and medieval scholars",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Obscure in China"
     },
     {
       "name": "Ibn al-Haytham",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche medieval scholar, little known in China"
     },
     {
       "name": "Thales of Miletus",
@@ -887,22 +898,26 @@
     {
       "name": "Aryabhata",
       "facet": "Ancient and medieval scholars",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Indian astronomer, little known in China"
     },
     {
       "name": "Brahmagupta",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Indian mathematician, little known in China"
     },
     {
       "name": "Hipparchus",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Greek astronomer, not in Chinese curriculum"
     },
     {
       "name": "Omar Khayyam",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Obscure"
     },
     {
       "name": "Library of Alexandria",
@@ -912,17 +927,20 @@
     {
       "name": "Hero of Alexandria",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche ancient engineer, not commonly known in China"
     },
     {
       "name": "Roger Bacon",
       "facet": "Ancient and medieval scholars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche medieval English scholar, not in Chinese curriculum"
     },
     {
       "name": "Antikythera mechanism",
       "facet": "Ancient and medieval scholars",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche trivia"
     },
     {
       "name": "Alfred Nobel",
@@ -1092,7 +1110,8 @@
     {
       "name": "Post-it note",
       "facet": "Famous discovery stories",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Western brand story"
     },
     {
       "name": "Conductive polymers",
@@ -1117,7 +1136,8 @@
     {
       "name": "Galvani's frog legs",
       "facet": "Famous discovery stories",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche story"
     },
     {
       "name": "Discovery of Neptune",
@@ -1212,7 +1232,8 @@
     {
       "name": "Curie (unit)",
       "facet": "Units named after scientists",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Obsolete niche unit"
     },
     {
       "name": "Farad",
@@ -1267,7 +1288,8 @@
     {
       "name": "Grace Hopper",
       "facet": "Computing and space age scientists",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche American computing pioneer, no Chinese link"
     },
     {
       "name": "Yuri Gagarin",
@@ -1292,17 +1314,20 @@
     {
       "name": "Wernher von Braun",
       "facet": "Computing and space age scientists",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Sergei Korolev",
       "facet": "Computing and space age scientists",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Katherine Johnson",
       "facet": "Computing and space age scientists",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche NASA mathematician, known mainly in US"
     },
     {
       "name": "Valentina Tereshkova",
@@ -1322,7 +1347,8 @@
     {
       "name": "Margaret Hamilton",
       "facet": "Computing and space age scientists",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Apollo software engineer, little known in China"
     },
     {
       "name": "Enigma machine",

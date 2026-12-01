@@ -726,7 +726,8 @@
     {
       "name": "Beresheet",
       "facet": "Other countries' uncrewed missions",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Israeli failed lander, no Chinese link"
     },
     {
       "name": "Hope Mars probe",
@@ -766,17 +767,20 @@
     {
       "name": "Mars Express",
       "facet": "Other countries' uncrewed missions",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche ESA orbiter, little known in China"
     },
     {
       "name": "Lunar Reconnaissance Orbiter",
       "facet": "Other countries' uncrewed missions",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche NASA orbiter, no Chinese link"
     },
     {
       "name": "Danuri",
       "facet": "Other countries' uncrewed missions",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Korean orbiter, little known in China"
     },
     {
       "name": "Ouyang Ziyuan",

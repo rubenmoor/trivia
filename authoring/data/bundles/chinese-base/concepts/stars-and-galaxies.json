@@ -512,17 +512,20 @@
     {
       "name": "Callisto and the Great Bear",
       "facet": "Cowherd, Weaver Girl and star legends",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche Greek myth, not known to Chinese families"
     },
     {
       "name": "Seven Sisters legend",
       "facet": "Cowherd, Weaver Girl and star legends",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Greek/Western Pleiades myth, niche, no Chinese link"
     },
     {
       "name": "Matariki",
       "facet": "Cowherd, Weaver Girl and star legends",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Māori New Year star festival, no Chinese link"
     },
     {
       "name": "Three Enclosures (三垣)",
@@ -747,7 +750,8 @@
     {
       "name": "ALMA",
       "facet": "Telescopes and observatories",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Chilean observatory, niche, no Chinese link"
     },
     {
       "name": "Kepler space telescope",

@@ -121,12 +121,14 @@
     {
       "name": "Kabaddi",
       "facet": "Chasing and tag games",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: South Asian sport, little known to Chinese families"
     },
     {
       "name": "Fox and geese",
       "facet": "Chasing and tag games",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Western playground game, no Chinese link"
     },
     {
       "name": "Rubber-band skipping (跳皮筋)",
@@ -191,7 +193,8 @@
     {
       "name": "Pat-a-cake",
       "facet": "Hand and clapping games",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: English nursery rhyme, not known in China"
     },
     {
       "name": "Clapping game (拍手游戏)",
@@ -226,12 +229,14 @@
     {
       "name": "Rock-paper-scissors-lizard-Spock",
       "facet": "Hand and clapping games",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Niche Western TV-fan variant"
     },
     {
       "name": "Mora",
       "facet": "Hand and clapping games",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Italian finger game, no Chinese link"
     },
     {
       "name": "High five (击掌)",
@@ -246,7 +251,8 @@
     {
       "name": "Itsy Bitsy Spider",
       "facet": "Hand and clapping games",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: English nursery rhyme, not widely known in China"
     },
     {
       "name": "Dodgeball (躲避球)",
@@ -296,7 +302,8 @@
     {
       "name": "Hacky sack",
       "facet": "Throwing and catching games",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: American footbag toy, niche in China"
     },
     {
       "name": "Beanbag toss",
@@ -426,12 +433,14 @@
     {
       "name": "Twenty questions",
       "facet": "Guessing and hiding games",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: Western parlour game, little known in China"
     },
     {
       "name": "I spy",
       "facet": "Guessing and hiding games",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: English guessing game, no Chinese link"
     },
     {
       "name": "Guess which hand (猜猜在哪只手)",
@@ -501,7 +510,8 @@
     {
       "name": "Duck, duck, goose",
       "facet": "Freeze and circle games",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: American circle game, no Chinese link"
     },
     {
       "name": "Big wind blows (大风吹)",
@@ -511,7 +521,8 @@
     {
       "name": "Ring a Ring o' Roses",
       "facet": "Freeze and circle games",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: English nursery rhyme, not known in China"
     },
     {
       "name": "Simon says (老师说)",
@@ -526,7 +537,8 @@
     {
       "name": "Hokey cokey",
       "facet": "Freeze and circle games",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: British dance song, not known in China"
     },
     {
       "name": "Train game (开火车)",
@@ -541,7 +553,8 @@
     {
       "name": "Farmer in the dell",
       "facet": "Freeze and circle games",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: English singing game, not known in China"
     },
     {
       "name": "Paper airplane (纸飞机)",
@@ -601,12 +614,14 @@
     {
       "name": "Kirigami",
       "facet": "String and paper folding play",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Japanese term, not known in China"
     },
     {
       "name": "Eeny, meeny, miny, moe",
       "facet": "Counting-out rhymes and chants",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: English counting rhyme, no Chinese link"
     },
     {
       "name": "You clap one, I clap one (你拍一，我拍一)",
@@ -707,7 +722,8 @@
     {
       "name": "Children's Games (Bruegel painting)",
       "facet": "Children's games in history and art",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche European painting"
     },
     {
       "name": "Sadako Sasaki",
@@ -732,12 +748,14 @@
     {
       "name": "Senet",
       "facet": "Children's games in history and art",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Ancient Egyptian game, niche"
     },
     {
       "name": "Mancala",
       "facet": "Children's games in history and art",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: African board game family, little known in China"
     }
   ]
 }

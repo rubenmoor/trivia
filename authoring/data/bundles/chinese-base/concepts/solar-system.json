@@ -321,7 +321,8 @@
     {
       "name": "Blue moon",
       "facet": "The Moon and its phases",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: Western calendar lore"
     },
     {
       "name": "Phobos",
@@ -627,12 +628,14 @@
     {
       "name": "Chuseok",
       "facet": "Moon myths and festivals",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Korean festival custom, no Chinese link"
     },
     {
       "name": "Tsukimi",
       "facet": "Moon myths and festivals",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese moon-viewing custom, no Chinese link"
     },
     {
       "name": "Gan De",
@@ -792,17 +795,20 @@
     {
       "name": "OSIRIS-REx",
       "facet": "World missions to planets",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche US mission"
     },
     {
       "name": "Hayabusa2",
       "facet": "World missions to planets",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Japanese mission, niche"
     },
     {
       "name": "Rosetta",
       "facet": "World missions to planets",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche European mission"
     },
     {
       "name": "Parker Solar Probe",
@@ -812,7 +818,8 @@
     {
       "name": "DART mission",
       "facet": "World missions to planets",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Niche US mission"
     },
     {
       "name": "Deep Space Network",

@@ -306,7 +306,8 @@
     {
       "name": "Masahiro Hara",
       "facet": "Mobile payment and QR codes",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Japanese QR code engineer, little known in China"
     },
     {
       "name": "Fingerprint payment",

@@ -80,27 +80,24 @@
     {
       "name": "Luna 3",
       "facet": "Sputnik and Soviet firsts",
-      "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 13
     },
     {
       "name": "Venera 7",
       "facet": "Sputnik and Soviet firsts",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Venera 9",
       "facet": "Sputnik and Soviet firsts",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Skipped; niche Soviet probe"
     },
     {
       "name": "Mars 3",
       "facet": "Sputnik and Soviet firsts",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Salyut 1",
@@ -110,8 +107,7 @@
     {
       "name": "Voskhod 1",
       "facet": "Sputnik and Soviet firsts",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Buzz Aldrin",
@@ -131,7 +127,8 @@
     {
       "name": "Alan Shepard",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US national lore"
     },
     {
       "name": "John Glenn",
@@ -141,8 +138,7 @@
     {
       "name": "Gherman Titov",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Sally Ride",
@@ -152,26 +148,25 @@
     {
       "name": "Svetlana Savitskaya",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Valeri Polyakov",
       "facet": "Pioneering cosmonauts and astronauts",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Fan-level cosmonaut"
     },
     {
       "name": "Mae Jemison",
       "facet": "Pioneering cosmonauts and astronauts",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: US-centric figure, little known in China"
     },
     {
       "name": "Eugene Cernan",
       "facet": "Pioneering cosmonauts and astronauts",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Not widely known in China"
     },
     {
       "name": "Jim Lovell",
@@ -181,13 +176,13 @@
     {
       "name": "Christina Koch",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 13
     },
     {
       "name": "Dennis Tito",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level"
     },
     {
       "name": "Taylor Wang",
@@ -208,18 +203,21 @@
     {
       "name": "Chris Hadfield",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Canadian astronaut, little known in China"
     },
     {
       "name": "Scott Kelly",
       "facet": "Pioneering cosmonauts and astronauts",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level astronaut"
     },
     {
       "name": "Mercury Seven",
       "facet": "Pioneering cosmonauts and astronauts",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: US-centric group, niche in China"
     },
     {
       "name": "Apollo program",
@@ -234,7 +232,8 @@
     {
       "name": "Apollo 12",
       "facet": "Apollo Moon landings",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level mission"
     },
     {
       "name": "Apollo 13",
@@ -245,13 +244,13 @@
       "name": "Apollo 14",
       "facet": "Apollo Moon landings",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche individual mission"
     },
     {
       "name": "Apollo 15",
       "facet": "Apollo Moon landings",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Fan-level mission"
     },
     {
       "name": "Apollo 17",
@@ -313,7 +312,7 @@
       "facet": "Animals in early spaceflight",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche Soviet gift dog, little known in China"
     },
     {
       "name": "Ham the chimpanzee",
@@ -325,18 +324,19 @@
       "facet": "Animals in early spaceflight",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US test animal"
     },
     {
       "name": "Albert II",
       "facet": "Animals in early spaceflight",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US test monkey"
     },
     {
       "name": "Félicette",
       "facet": "Animals in early spaceflight",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche French space cat"
     },
     {
       "name": "Zond 5 tortoises",
@@ -353,13 +353,13 @@
       "facet": "Animals in early spaceflight",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US test monkeys"
     },
     {
       "name": "Arabella the spider",
       "facet": "Animals in early spaceflight",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche Skylab experiment"
     },
     {
       "name": "Mice in space",
@@ -374,12 +374,14 @@
     {
       "name": "Medaka fish in space",
       "facet": "Animals in early spaceflight",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Japanese experiment"
     },
     {
       "name": "Jellyfish in space",
       "facet": "Animals in early spaceflight",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche experiment, not known in China"
     },
     {
       "name": "Space dogs",
@@ -394,8 +396,7 @@
     {
       "name": "R-7 Semyorka",
       "facet": "Rockets and launch sites",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Soyuz rocket",
@@ -405,21 +406,19 @@
     {
       "name": "Proton rocket",
       "facet": "Rockets and launch sites",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "N1 rocket",
       "facet": "Rockets and launch sites",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Energia",
       "facet": "Rockets and launch sites",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche Soviet rocket"
     },
     {
       "name": "Falcon 9",
@@ -455,7 +454,7 @@
       "name": "Guiana Space Centre",
       "facet": "Rockets and launch sites",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche European launch site"
     },
     {
       "name": "Plesetsk Cosmodrome",
@@ -468,13 +467,13 @@
       "facet": "Rockets and launch sites",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche Russian launch site"
     },
     {
       "name": "Robert Goddard",
       "facet": "Rockets and launch sites",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Not household name in China"
     },
     {
       "name": "Rocket stages",
@@ -510,13 +509,13 @@
       "name": "Mercury capsule",
       "facet": "Capsules, spacecraft and space suits",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US hardware"
     },
     {
       "name": "Gemini capsule",
       "facet": "Capsules, spacecraft and space suits",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US hardware"
     },
     {
       "name": "Apollo command module",
@@ -561,20 +560,18 @@
     {
       "name": "Sokol space suit",
       "facet": "Capsules, spacecraft and space suits",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Orlan space suit",
       "facet": "Capsules, spacecraft and space suits",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Extravehicular Mobility Unit",
       "facet": "Capsules, spacecraft and space suits",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Technical jargon"
     },
     {
       "name": "Launch and entry suit",
@@ -619,22 +616,26 @@
     {
       "name": "Space Shuttle Discovery",
       "facet": "Space Shuttle era",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level orbiter"
     },
     {
       "name": "Space Shuttle Atlantis",
       "facet": "Space Shuttle era",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level orbiter"
     },
     {
       "name": "Space Shuttle Endeavour",
       "facet": "Space Shuttle era",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level orbiter"
     },
     {
       "name": "Space Shuttle Enterprise",
       "facet": "Space Shuttle era",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Fan-level orbiter"
     },
     {
       "name": "Buran",
@@ -646,7 +647,7 @@
       "facet": "Space Shuttle era",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche mission designation"
     },
     {
       "name": "Shuttle external tank",
@@ -666,19 +667,21 @@
     {
       "name": "Shuttle Carrier Aircraft",
       "facet": "Space Shuttle era",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Niche NASA hardware"
     },
     {
       "name": "Canadarm",
       "facet": "Space Shuttle era",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche Canadian hardware"
     },
     {
       "name": "Spacelab",
       "facet": "Space Shuttle era",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche European/NASA module"
     },
     {
       "name": "Hubble servicing missions",
@@ -708,48 +711,47 @@
     {
       "name": "Salyut 7",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Zarya module",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 13
     },
     {
       "name": "Zvezda module",
       "facet": "Mir, Skylab and the ISS",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Fan-level ISS module"
     },
     {
       "name": "Destiny laboratory",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Kibo module",
       "facet": "Mir, Skylab and the ISS",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche ISS module"
     },
     {
       "name": "Columbus module",
       "facet": "Mir, Skylab and the ISS",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche ISS module"
     },
     {
       "name": "Cupola",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level ISS module"
     },
     {
       "name": "Canadarm2",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level"
     },
     {
       "name": "ISS solar arrays",
@@ -760,20 +762,19 @@
       "name": "Progress cargo ship",
       "facet": "Mir, Skylab and the ISS",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Fan-level"
     },
     {
       "name": "Expedition 1",
       "facet": "Mir, Skylab and the ISS",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Shuttle–Mir program",
       "facet": "Mir, Skylab and the ISS",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Skipped; niche"
     },
     {
       "name": "Point Nemo",
@@ -833,7 +834,8 @@
     {
       "name": "Maximum Absorbency Garment",
       "facet": "Daily life and training in orbit",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: Niche NASA technical item"
     },
     {
       "name": "Human centrifuge",
@@ -853,8 +855,7 @@
     {
       "name": "Star City",
       "facet": "Daily life and training in orbit",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Mission control",
@@ -869,7 +870,8 @@
     {
       "name": "Tortillas in space",
       "facet": "Daily life and training in orbit",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: US food custom, no Chinese link"
     },
     {
       "name": "Space Race",
@@ -880,7 +882,7 @@
       "name": "Sputnik crisis",
       "facet": "Cold War rivalry and milestones",
       "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: US domestic history, niche in China"
     },
     {
       "name": "Founding of NASA",
@@ -892,23 +894,24 @@
       "facet": "Cold War rivalry and milestones",
       "known_at": 13,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche US satellite"
     },
     {
       "name": "Vanguard TV3",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 15,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 15
     },
     {
       "name": "Project Mercury",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US lore"
     },
     {
       "name": "Project Gemini",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US lore"
     },
     {
       "name": "Kennedy's Moon speech",
@@ -918,8 +921,7 @@
     {
       "name": "Soviet crewed Moon program",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Apollo–Soyuz Test Project",
@@ -939,13 +941,13 @@
     {
       "name": "Interkosmos",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Cosmonautics Day",
       "facet": "Cold War rivalry and milestones",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Russian national day presented as Russia's"
     },
     {
       "name": "First docking in space",
@@ -965,7 +967,8 @@
     {
       "name": "“Poyekhali!”",
       "facet": "Famous words, photos and moments",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Russian lore"
     },
     {
       "name": "“Houston, we have a problem”",
@@ -1007,7 +1010,7 @@
       "facet": "Famous words, photos and moments",
       "known_at": 13,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Skipped; niche"
     },
     {
       "name": "Moon landing TV broadcast",
@@ -1017,13 +1020,13 @@
     {
       "name": "Apollo 8 Genesis reading",
       "facet": "Famous words, photos and moments",
-      "known_at": 14,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 14
     },
     {
       "name": "Golf on the Moon",
       "facet": "Famous words, photos and moments",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Niche Apollo trivia"
     },
     {
       "name": "Hammer and feather drop",
@@ -1035,20 +1038,19 @@
       "facet": "Famous words, photos and moments",
       "known_at": 14,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Niche Soviet trivia"
     },
     {
       "name": "Overview effect",
       "facet": "Famous words, photos and moments",
-      "known_at": 13,
-      "retired": "off-topic: no Chinese angle"
+      "known_at": 13
     },
     {
       "name": "Space Oddity on the ISS",
       "facet": "Famous words, photos and moments",
       "known_at": 13,
       "skips": 1,
-      "retired": "off-topic: no Chinese angle"
+      "retired": "off-topic: Western pop culture moment, niche in China"
     },
     {
       "name": "First spacewalk photo",

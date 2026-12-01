@@ -236,17 +236,20 @@
     {
       "name": "Ex Machina",
       "facet": "Robots and artificial intelligence",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche film"
     },
     {
       "name": "Replicant",
       "facet": "Robots and artificial intelligence",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Blade Runner fan term"
     },
     {
       "name": "GLaDOS",
       "facet": "Robots and artificial intelligence",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Western video game AI, niche in China"
     },
     {
       "name": "Chell",
@@ -261,7 +264,8 @@
     {
       "name": "Her",
       "facet": "Robots and artificial intelligence",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche film"
     },
     {
       "name": "E.T. the Extra-Terrestrial",
@@ -286,7 +290,8 @@
     {
       "name": "Roswell",
       "facet": "Aliens and first contact",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US UFO lore"
     },
     {
       "name": "Arrival",
@@ -296,7 +301,8 @@
     {
       "name": "Heptapods",
       "facet": "Aliens and first contact",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Too-specific detail of Arrival, fan knowledge"
     },
     {
       "name": "Alien",
@@ -341,12 +347,14 @@
     {
       "name": "Close Encounters of the Third Kind",
       "facet": "Aliens and first contact",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Old niche film in China"
     },
     {
       "name": "District 9",
       "facet": "Aliens and first contact",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche film"
     },
     {
       "name": "Krypton",
@@ -356,7 +364,8 @@
     {
       "name": "Stranger Things",
       "facet": "Aliens and first contact",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: Western streaming fan show"
     },
     {
       "name": "Thanos",
@@ -376,7 +385,8 @@
     {
       "name": "Flux capacitor",
       "facet": "Time travel stories",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Fan-level prop detail, no Chinese link"
     },
     {
       "name": "Marty McFly",
@@ -386,7 +396,8 @@
     {
       "name": "Doc Brown",
       "facet": "Time travel stories",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Fan-level character detail, no Chinese link"
     },
     {
       "name": "Hoverboard",
@@ -411,12 +422,14 @@
     {
       "name": "Doctor Who",
       "facet": "Time travel stories",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: British cult show"
     },
     {
       "name": "TARDIS",
       "facet": "Time travel stories",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: British cult lore"
     },
     {
       "name": "Time loop",
@@ -426,12 +439,14 @@
     {
       "name": "Groundhog Day",
       "facet": "Time travel stories",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: US cult film"
     },
     {
       "name": "Edge of Tomorrow",
       "facet": "Time travel stories",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Looper",
@@ -451,7 +466,8 @@
     {
       "name": "Dark",
       "facet": "Time travel stories",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: German series, niche in China"
     },
     {
       "name": "Neo",
@@ -506,7 +522,8 @@
     {
       "name": "Tron",
       "facet": "Dystopias and virtual worlds",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Cult film"
     },
     {
       "name": "Black Mirror",
@@ -521,7 +538,8 @@
     {
       "name": "Snowpiercer",
       "facet": "Dystopias and virtual worlds",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche film"
     },
     {
       "name": "The Maze Runner",
@@ -531,12 +549,14 @@
     {
       "name": "Divergent",
       "facet": "Dystopias and virtual worlds",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Westworld",
       "facet": "Dystopias and virtual worlds",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche HBO series"
     },
     {
       "name": "Metaverse",
@@ -586,7 +606,8 @@
     {
       "name": "Isla Nublar",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Fan-level location"
     },
     {
       "name": "Pacific Rim",
@@ -606,32 +627,38 @@
     {
       "name": "Mothra",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Kaiju fan lore"
     },
     {
       "name": "King Ghidorah",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Kaiju fan lore"
     },
     {
       "name": "Mechagodzilla",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Kaiju fan lore"
     },
     {
       "name": "Skull Island",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Fan-level location"
     },
     {
       "name": "The Host",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Korean film"
     },
     {
       "name": "Cloverfield",
       "facet": "Giant monsters and dinosaurs",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Cult US film, little known in China"
     },
     {
       "name": "Thriller",
@@ -651,7 +678,8 @@
     {
       "name": "Super Sentai",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: Tokusatsu fan-level"
     },
     {
       "name": "Neon Genesis Evangelion",
@@ -671,22 +699,26 @@
     {
       "name": "Mazinger Z",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Old fan-level anime"
     },
     {
       "name": "Macross",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche anime franchise, mainly known to fans"
     },
     {
       "name": "Space Battleship Yamato",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Fan-level anime"
     },
     {
       "name": "Galaxy Express 999",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Fan-level anime"
     },
     {
       "name": "Castle in the Sky",
@@ -706,7 +738,8 @@
     {
       "name": "Steins;Gate",
       "facet": "Japanese anime and tokusatsu sci-fi",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Fan-level anime"
     },
     {
       "name": "Attack on Titan",
@@ -786,27 +819,32 @@
     {
       "name": "Megamind",
       "facet": "Animated sci-fi films",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: Minor DreamWorks film, little known in China"
     },
     {
       "name": "Monsters vs. Aliens",
       "facet": "Animated sci-fi films",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: Little known in China"
     },
     {
       "name": "The Iron Giant",
       "facet": "Animated sci-fi films",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Cult animation"
     },
     {
       "name": "Treasure Planet",
       "facet": "Animated sci-fi films",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Minor Disney film, little known in China"
     },
     {
       "name": "Meet the Robinsons",
       "facet": "Animated sci-fi films",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Minor Disney film, little known in China"
     },
     {
       "name": "Cloudy with a Chance of Meatballs",
@@ -891,7 +929,8 @@
     {
       "name": "Stanisław Lem",
       "facet": "Classic novels on screen",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Polish author, little known in China"
     },
     {
       "name": "Nineteen Eighty-Four",
@@ -921,12 +960,14 @@
     {
       "name": "Philip K. Dick",
       "facet": "Classic novels on screen",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche author"
     },
     {
       "name": "Fahrenheit 451",
       "facet": "Classic novels on screen",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Ted Chiang",
@@ -936,7 +977,8 @@
     {
       "name": "Frank Herbert",
       "facet": "Classic novels on screen",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche author"
     },
     {
       "name": "Gargantua",
@@ -966,7 +1008,8 @@
     {
       "name": "Passengers",
       "facet": "Space survival and exploration films",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Minor film"
     },
     {
       "name": "Armageddon",
@@ -976,32 +1019,38 @@
     {
       "name": "Deep Impact",
       "facet": "Space survival and exploration films",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Old minor film"
     },
     {
       "name": "Sunshine",
       "facet": "Space survival and exploration films",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Minor British film, little known in China"
     },
     {
       "name": "Ad Astra",
       "facet": "Space survival and exploration films",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Minor film"
     },
     {
       "name": "Contact",
       "facet": "Space survival and exploration films",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not widely known"
     },
     {
       "name": "Project Hail Mary",
       "facet": "Space survival and exploration films",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Niche novel/film"
     },
     {
       "name": "First Man",
       "facet": "Space survival and exploration films",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Minor film"
     },
     {
       "name": "Laser",
@@ -1031,7 +1080,8 @@
     {
       "name": "Hyperdrive",
       "facet": "Spaceships, gadgets and inventions",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Fan-level term"
     },
     {
       "name": "Shrink ray",
@@ -1051,7 +1101,8 @@
     {
       "name": "Tractor beam",
       "facet": "Spaceships, gadgets and inventions",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Fan-level term"
     },
     {
       "name": "Cryosleep",
@@ -1121,7 +1172,8 @@
     {
       "name": "Ridley Scott",
       "facet": "Sci-fi directors and stars",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Cinephile-level director"
     },
     {
       "name": "Stanley Kubrick",
@@ -1131,12 +1183,14 @@
     {
       "name": "Denis Villeneuve",
       "facet": "Sci-fi directors and stars",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Cinephile-level director"
     },
     {
       "name": "Bong Joon-ho",
       "facet": "Sci-fi directors and stars",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Cinephile-level director"
     },
     {
       "name": "Hayao Miyazaki",
@@ -1151,7 +1205,8 @@
     {
       "name": "Ishirō Honda",
       "facet": "Sci-fi directors and stars",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Japanese director, little known in China"
     },
     {
       "name": "Keanu Reeves",
@@ -1171,12 +1226,14 @@
     {
       "name": "Sigourney Weaver",
       "facet": "Sci-fi directors and stars",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not household name in China"
     },
     {
       "name": "Mark Hamill",
       "facet": "Sci-fi directors and stars",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level actor"
     },
     {
       "name": "Millie Bobby Brown",
@@ -1196,12 +1253,14 @@
     {
       "name": "Zendaya",
       "facet": "Sci-fi directors and stars",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Not household name in China"
     },
     {
       "name": "Michael Jackson",
       "facet": "Sci-fi directors and stars",
-      "known_at": 6
+      "known_at": 6,
+      "retired": "off-topic: Not a sci-fi figure, off-topic for this subcategory"
     }
   ]
 }

@@ -194,7 +194,8 @@
     {
       "name": "Al Bayt Stadium",
       "facet": "Host countries and stadiums",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "Estadio Azteca",
@@ -205,7 +206,8 @@
       "name": "Estadio Centenario",
       "facet": "Host countries and stadiums",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Niche Uruguayan stadium, known only to fans"
     },
     {
       "name": "Uruguay 1930",
@@ -215,7 +217,8 @@
     {
       "name": "Soccer City",
       "facet": "Host countries and stadiums",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "International Stadium Yokohama",
@@ -230,7 +233,8 @@
     {
       "name": "Luzhniki Stadium",
       "facet": "Host countries and stadiums",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "Russia 2018",
@@ -240,12 +244,14 @@
     {
       "name": "MetLife Stadium",
       "facet": "Host countries and stadiums",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "Stade de France",
       "facet": "Host countries and stadiums",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "Italy 1990",
@@ -306,13 +312,15 @@
       "name": "Maracanazo",
       "facet": "Champions and famous finals",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; historic upset lore"
     },
     {
       "name": "Miracle of Bern",
       "facet": "Champions and famous finals",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; German national lore"
     },
     {
       "name": "2022 World Cup final",
@@ -413,7 +421,8 @@
       "name": "Just Fontaine",
       "facet": "Football World Cup legends",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Roberto Baggio",
@@ -424,7 +433,8 @@
       "name": "Lothar Matthäus",
       "facet": "Football World Cup legends",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Gianluigi Buffon",
@@ -440,25 +450,29 @@
       "name": "Roger Milla",
       "facet": "Football World Cup legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Lev Yashin",
       "facet": "Football World Cup legends",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Garrincha",
       "facet": "Football World Cup legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Gerd Müller",
       "facet": "Football World Cup legends",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level legend"
     },
     {
       "name": "Park Ji-sung",
@@ -494,7 +508,8 @@
       "name": "Pickles the dog",
       "facet": "Trophies, mascots and balls",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: English football trivia, niche, no Chinese link"
     },
     {
       "name": "FIFA Women's World Cup Trophy",
@@ -514,34 +529,40 @@
     {
       "name": "Zabivaka",
       "facet": "Trophies, mascots and balls",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: Mascot, fan-level"
     },
     {
       "name": "Zakumi",
       "facet": "Trophies, mascots and balls",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Mascot, fan-level"
     },
     {
       "name": "Fuleco",
       "facet": "Trophies, mascots and balls",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Mascot, fan-level"
     },
     {
       "name": "Goleo VI",
       "facet": "Trophies, mascots and balls",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Mascot, fan-level"
     },
     {
       "name": "Footix",
       "facet": "Trophies, mascots and balls",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Niche French mascot, little known in China"
     },
     {
       "name": "World Cup Willie",
       "facet": "Trophies, mascots and balls",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: 1966 England mascot, niche, no Chinese link"
     },
     {
       "name": "Naranjito",
@@ -557,33 +578,39 @@
     {
       "name": "Adidas Telstar",
       "facet": "Trophies, mascots and balls",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Ball model"
     },
     {
       "name": "Jabulani",
       "facet": "Trophies, mascots and balls",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Ball model"
     },
     {
       "name": "Brazuca",
       "facet": "Trophies, mascots and balls",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Ball model"
     },
     {
       "name": "Al Rihla",
       "facet": "Trophies, mascots and balls",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Ball model"
     },
     {
       "name": "Fevernova",
       "facet": "Trophies, mascots and balls",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Ball model"
     },
     {
       "name": "Adidas Tango",
       "facet": "Trophies, mascots and balls",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; ball model"
     },
     {
       "name": "FIFA",
@@ -764,7 +791,8 @@
     {
       "name": "Germany men's national basketball team",
       "facet": "FIBA Basketball World Cup",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level, no Chinese link"
     },
     {
       "name": "Ricky Rubio",
@@ -795,7 +823,8 @@
       "name": "Yugoslavia national basketball team",
       "facet": "FIBA Basketball World Cup",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level"
     },
     {
       "name": "ITTF Table Tennis World Cup",
@@ -811,7 +840,8 @@
       "name": "FIVB? no",
       "facet": "Table tennis and other World Cups",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Malformed junk entry"
     },
     {
       "name": "FINA Diving World Cup",
@@ -831,7 +861,8 @@
     {
       "name": "Cricket World Cup",
       "facet": "Table tennis and other World Cups",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Cricket largely unknown to Chinese families"
     },
     {
       "name": "FIFA Club World Cup",
@@ -871,7 +902,8 @@
     {
       "name": "Hayya Hayya",
       "facet": "Fans, songs and World Cup culture",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Little-known song in China"
     },
     {
       "name": "Dreamers (Jung Kook)",
@@ -886,7 +918,8 @@
     {
       "name": "Be the Reds",
       "facet": "Fans, songs and World Cup culture",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Korean fan lore"
     },
     {
       "name": "Japanese fans cleaning the stadium",
