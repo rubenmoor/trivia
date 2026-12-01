@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import qgen  # noqa: E402,F401  (import order: the command modules import each other)
 import report  # noqa: E402
+import targets  # noqa: E402
 
 CATALOGUE = [
     {"id": "base", "kind": "base", "languages": ["es", "es-ES", "en", "de"]},
@@ -43,6 +44,13 @@ class TargetBundles(unittest.TestCase):
 class AcceptedShort(unittest.TestCase):
     def test_zh_hans_close_out(self):
         self.assertTrue(report.target_check("zh-Hans", bundle="chinese-base")["ok"])  # decision 858
+        self.assertTrue(report.target_check("zh-Hant", bundle="chinese-base")["ok"])
+
+    def test_drafting_gap_closed(self):
+        from unittest import mock
+        with mock.patch.object(targets, "deficits", lambda pool, bundle, locale=None: {11: 12, 15: 60, 2: 1}):
+            got = targets.source_supply([], "chinese-base")["zh-Hans"]["deficit"]
+        self.assertEqual(got, {15: 7, 2: 1})  # decision 858: 12 and 53 accepted, no top-up drafts
 
 
 class Unoffered(unittest.TestCase):
