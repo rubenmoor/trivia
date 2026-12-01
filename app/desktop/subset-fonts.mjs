@@ -21,8 +21,8 @@ const FONTS = [
   { out: "zh-lxgw-wenkai.woff2", src: "LXGWWenKai-Medium.ttf", script: "both" },
   { out: "zh-rhr-sc-regular.woff2", src: "ResourceHanRoundedCN-Regular.ttf", script: "hans" },
   { out: "zh-rhr-sc-bold.woff2", src: "ResourceHanRoundedCN-Bold.ttf", script: "hans" },
-  { out: "zh-rhr-tc-regular.woff2", src: "ResourceHanRoundedTW-Regular.ttf", script: "hant" },
-  { out: "zh-rhr-tc-bold.woff2", src: "ResourceHanRoundedTW-Bold.ttf", script: "hant" },
+  { out: "zh-rhr-tc-regular.woff2", src: "ResourceHanRoundedTW-Regular.ttf", script: "hant", fallback: "zh-rhr-sc-regular.woff2" },
+  { out: "zh-rhr-tc-bold.woff2", src: "ResourceHanRoundedTW-Bold.ttf", script: "hant", fallback: "zh-rhr-sc-bold.woff2" },
 ];
 const PUNCT = "，。？！：；、“”‘’「」『』（）…—《》·％＋－～＝＜＞／＆";
 const BASIC = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).join("");
@@ -51,7 +51,23 @@ function inputs() {
   return list;
 }
 const used = { hans: new Set(), hant: new Set() };
-for (const [f, s] of inputs()) for (const c of readFileSync(f, "utf8").match(CJK) ?? []) used[s].add(c);
+// Media credits keep their authors' own (often Simplified) names in every pool: they count as Simplified, the zh-Hant stack falls back to Han Rounded SC.
+const CREDIT = /"(?:credit|author)": "((?:[^"\\]|\\.)*)"/g;
+for (const [f, s] of inputs()) {
+  let text = readFileSync(f, "utf8");
+  if (/^pool\./.test(path.basename(f))) {
+    for (const m of text.matchAll(CREDIT)) for (const c of m[1].match(CJK) ?? []) used.hans.add(c);
+    text = text.replace(CREDIT, "");
+  }
+  for (const c of text.match(CJK) ?? []) used[s].add(c);
+}
+
+// The committed files' cmaps against the wanted characters (the font families' real coverage is what ships).
+const probe = "import sys,json\nfrom fontTools.ttLib import TTFont\nprint(json.dumps(''.join(map(chr,TTFont(sys.argv[1]).getBestCmap()))))";
+const cmap = (file) => new Set(JSON.parse(execFileSync("python3", ["-c", probe, file], { encoding: "utf8" })));
+// Traditional characters the Taiwan source font lacks (e.g. 鉳) go into the Simplified subsets: the zh-Hant stack falls back to them.
+const twSrc = path.join(SRC, "ResourceHanRoundedTW-Regular.ttf");
+if (existsSync(twSrc)) { const tw = cmap(twSrc); for (const c of used.hant) if (!tw.has(c)) used.hans.add(c); }
 
 const wanted = (script) => {
   const set = new Set([...PUNCT]);
@@ -67,9 +83,6 @@ if (!process.argv.includes("--check")) {
   }
 }
 
-// Check: the committed files' cmaps against the wanted characters (the font families' real coverage is what ships).
-const probe = "import sys,json\nfrom fontTools.ttLib import TTFont\nprint(json.dumps(''.join(map(chr,TTFont(sys.argv[1]).getBestCmap()))))";
-const cmap = (file) => new Set(JSON.parse(execFileSync("python3", ["-c", probe, file], { encoding: "utf8" })));
 let bad = 0;
 for (const f of FONTS) {
   const file = path.join(OUT, f.out);

@@ -131,8 +131,8 @@
 }
 .game:lang(zh-Hant),
 .game [lang]:lang(zh-Hant) {
-  --font-text: "Nunito", "Han Rounded TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
-  --font-display: "Baloo 2", "LXGW WenKai", "Han Rounded TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
+  --font-text: "Nunito", "Han Rounded TC", "Han Rounded SC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
+  --font-display: "Baloo 2", "LXGW WenKai", "Han Rounded TC", "Han Rounded SC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
   --font-brush: var(--font-display);
 }
 .game [lang]:lang(zh-Hans),
