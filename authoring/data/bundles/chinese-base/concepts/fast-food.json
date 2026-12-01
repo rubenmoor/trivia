@@ -501,7 +501,8 @@
     {
       "name": "Calzone",
       "facet": "Pizza, noodles and rice bowls",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Little known Italian dish"
     },
     {
       "name": "Naples",
@@ -652,12 +653,14 @@
     {
       "name": "Grimace",
       "facet": "Mascots, logos and slogans",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: US McDonald's mascot, niche in China"
     },
     {
       "name": "Hamburglar",
       "facet": "Mascots, logos and slogans",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: US McDonald's mascot, unknown in China"
     },
     {
       "name": "Burger King crown",
@@ -672,7 +675,8 @@
     {
       "name": "Jollibee",
       "facet": "Mascots, logos and slogans",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Philippine chain, no mainland presence"
     },
     {
       "name": "Krusty Krab",
@@ -712,7 +716,8 @@
     {
       "name": "Currywurst",
       "facet": "Fast-food dishes around the world",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: German street food, niche in China"
     },
     {
       "name": "Bánh mì",
@@ -727,7 +732,8 @@
     {
       "name": "Poutine",
       "facet": "Fast-food dishes around the world",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Canadian regional dish, little Chinese awareness"
     },
     {
       "name": "Gimbap",
@@ -757,7 +763,8 @@
     {
       "name": "Bunny chow",
       "facet": "Fast-food dishes around the world",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: South African local dish, no Chinese link"
     },
     {
       "name": "Meat pie",
@@ -837,7 +844,8 @@
     {
       "name": "Ray Kroc",
       "facet": "Fast-food history and inventors",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: US business trivia, not well known"
     },
     {
       "name": "McDonald brothers",
@@ -862,12 +870,14 @@
     {
       "name": "Speedee Service System",
       "facet": "Fast-food history and inventors",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche US fast-food history"
     },
     {
       "name": "White Castle",
       "facet": "Fast-food history and inventors",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: US regional chain, unknown in China"
     },
     {
       "name": "Hamburg",
@@ -877,7 +887,8 @@
     {
       "name": "Raffaele Esposito",
       "facet": "Fast-food history and inventors",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Italian history"
     },
     {
       "name": "Kê-tsiap",
@@ -892,12 +903,14 @@
     {
       "name": "Automat",
       "facet": "Fast-food history and inventors",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Niche US history, no Chinese link"
     },
     {
       "name": "Frozen french fries",
       "facet": "Fast-food history and inventors",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche industry history"
     },
     {
       "name": "Glen Bell",
@@ -938,7 +951,8 @@
     {
       "name": "Super Size Me",
       "facet": "Fast food and health",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: US documentary, little known in China"
     },
     {
       "name": "Chinese Food Pagoda (中国居民平衡膳食宝塔)",

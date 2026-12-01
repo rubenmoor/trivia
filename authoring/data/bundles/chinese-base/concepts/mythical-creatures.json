@@ -882,12 +882,14 @@
     {
       "name": "Quetzalcoatl",
       "facet": "Mythical creatures of other lands",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Aztec deity, no Chinese link, little known in China"
     },
     {
       "name": "Thunderbird",
       "facet": "Mythical creatures of other lands",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: North American Indigenous myth, no Chinese link"
     },
     {
       "name": "Shisa",

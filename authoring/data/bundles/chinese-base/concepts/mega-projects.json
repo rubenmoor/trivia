@@ -121,17 +121,20 @@
     {
       "name": "Hoover Dam",
       "facet": "Dams and hydropower",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Aswan High Dam",
       "facet": "Dams and hydropower",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Grand Ethiopian Renaissance Dam",
       "facet": "Dams and hydropower",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Ethiopian dam, niche for Chinese families"
     },
     {
       "name": "Hangzhou Bay Bridge",
@@ -197,17 +200,20 @@
       "name": "Golden Gate Bridge",
       "facet": "Bridges and sea crossings",
       "known_at": 4,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Akashi Kaikyō Bridge",
       "facet": "Bridges and sea crossings",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese bridge, niche, no Chinese link"
     },
     {
       "name": "Øresund Bridge",
       "facet": "Bridges and sea crossings",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Danish–Swedish bridge, no Chinese link"
     },
     {
       "name": "South–North Water Diversion",
@@ -253,23 +259,27 @@
       "name": "Panama Canal",
       "facet": "Water diversion and canals",
       "known_at": 6,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Suez Canal",
       "facet": "Water diversion and canals",
       "known_at": 6,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Kiel Canal",
       "facet": "Water diversion and canals",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: German canal, little known in China"
     },
     {
       "name": "Great Man-Made River",
       "facet": "Water diversion and canals",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Libyan project, niche"
     },
     {
       "name": "FAST telescope",
@@ -310,17 +320,20 @@
       "name": "Hubble Space Telescope",
       "facet": "Telescopes and observatories",
       "known_at": 6,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "James Webb Space Telescope",
       "facet": "Telescopes and observatories",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Event Horizon Telescope",
       "facet": "Telescopes and observatories",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Arecibo Telescope",
@@ -335,7 +348,8 @@
     {
       "name": "Mauna Kea Observatories",
       "facet": "Telescopes and observatories",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Hawaiian observatory site, niche"
     },
     {
       "name": "Supercomputer",
@@ -396,7 +410,8 @@
     {
       "name": "ENIAC",
       "facet": "Supercomputers",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Quantum key distribution",
@@ -441,7 +456,8 @@
     {
       "name": "Starlink",
       "facet": "Quantum and satellite networks",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "West–East Power Transmission",
@@ -566,22 +582,26 @@
     {
       "name": "Large Hadron Collider",
       "facet": "Tunnels and underground labs",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Channel Tunnel",
       "facet": "Tunnels and underground labs",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Gotthard Base Tunnel",
       "facet": "Tunnels and underground labs",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Swiss tunnel, not widely known in China"
     },
     {
       "name": "Seikan Tunnel",
       "facet": "Tunnels and underground labs",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese tunnel, niche, no Chinese link"
     },
     {
       "name": "Hong Kong International Airport",
@@ -636,18 +656,21 @@
     {
       "name": "Petronas Towers",
       "facet": "Airports, ports and landmark buildings",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Singapore Changi Airport",
       "facet": "Airports, ports and landmark buildings",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Sydney Opera House",
       "facet": "Airports, ports and landmark buildings",
       "known_at": 4,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Three-North Shelter Forest Program",
@@ -688,7 +711,8 @@
     {
       "name": "Bathyscaphe Trieste",
       "facet": "Deep-sea and polar engineering",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: world fact with no Chinese link"
     },
     {
       "name": "Shenhai-1 gas platform",

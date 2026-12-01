@@ -253,12 +253,14 @@
     {
       "name": "Ifugao people",
       "facet": "Famous rice terraces",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Philippine ethnic group, niche, no Chinese link"
     },
     {
       "name": "Tegallalang rice terraces",
       "facet": "Famous rice terraces",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Bali tourist site, niche, no Chinese link"
     },
     {
       "name": "Sapa rice terraces",

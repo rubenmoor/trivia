@@ -122,7 +122,8 @@
     {
       "name": "Number 17 unlucky in Italy",
       "facet": "Lucky and unlucky numbers",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Italian superstition, no Chinese link"
     },
     {
       "name": "Number 4 avoided in Japan and Korea",
@@ -417,7 +418,8 @@
     {
       "name": "Omiyage (Japanese souvenir gifts)",
       "facet": "Gift-giving customs and taboos",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese local custom, niche in China"
     },
     {
       "name": "Teacher's Day gifts",
@@ -452,7 +454,8 @@
     {
       "name": "Passing food chopstick to chopstick (Japan)",
       "facet": "Chopsticks and table manners",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Japanese-specific taboo, niche"
     },
     {
       "name": "Chopstick rest",
@@ -598,7 +601,8 @@
     {
       "name": "Moroccan mint tea",
       "facet": "Tea and toasting etiquette",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Moroccan custom, little known in China"
     },
     {
       "name": "Indian chai",
@@ -708,7 +712,8 @@
     {
       "name": "Henna (Mehndi) in Indian weddings",
       "facet": "Wedding customs",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Indian regional custom, niche"
     },
     {
       "name": "Longevity noodles on birthdays",
@@ -788,12 +793,14 @@
     {
       "name": "Quinceañera",
       "facet": "Birthdays and longevity",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Latin American custom, unknown in China"
     },
     {
       "name": "Sweet sixteen",
       "facet": "Birthdays and longevity",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: American custom, niche in China"
     },
     {
       "name": "Piñata",
@@ -883,7 +890,8 @@
     {
       "name": "Shichi-Go-San (Japan)",
       "facet": "Birth and childhood milestones",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese local festival, niche"
     },
     {
       "name": "Coming of Age Day (Japan)",
@@ -1088,7 +1096,8 @@
     {
       "name": "Hongi (Māori greeting)",
       "facet": "Etiquette around the world",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Māori custom, little known in China"
     },
     {
       "name": "Cheek kissing in France",
@@ -1138,7 +1147,8 @@
     {
       "name": "Nodding for “no” in Bulgaria",
       "facet": "Etiquette around the world",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Bulgarian custom, no Chinese link"
     },
     {
       "name": "Queueing in Britain",
@@ -1178,7 +1188,8 @@
     {
       "name": "Finnish sauna",
       "facet": "Etiquette around the world",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Finnish custom, niche in China"
     }
   ]
 }

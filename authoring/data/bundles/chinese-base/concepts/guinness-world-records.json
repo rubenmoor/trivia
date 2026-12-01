@@ -191,7 +191,8 @@
     {
       "name": "Wolffia",
       "facet": "Record-holding animals and plants",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Obscure botanical record"
     },
     {
       "name": "Baobab",
@@ -266,12 +267,14 @@
     {
       "name": "Sultan Kösen",
       "facet": "Human body records",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Foreign individual, fan-level"
     },
     {
       "name": "Jeanne Calment",
       "facet": "Human body records",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Not known in China"
     },
     {
       "name": "Skin",
@@ -377,7 +380,8 @@
     {
       "name": "Kumbh Mela",
       "facet": "Mass gatherings and crowd records",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Indian festival, little known in China"
     },
     {
       "name": "Hajj",
@@ -392,7 +396,8 @@
     {
       "name": "Maracanã Stadium",
       "facet": "Mass gatherings and crowd records",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Foreign stadium, fan-level"
     },
     {
       "name": "Giant pumpkin",
@@ -448,7 +453,8 @@
     {
       "name": "Paella",
       "facet": "Giant food and festival records",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Regional foreign dish"
     },
     {
       "name": "Shinkansen",
@@ -508,12 +514,14 @@
     {
       "name": "Hugh Beaver",
       "facet": "Guinness World Records book",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Guinness founder, little known in China"
     },
     {
       "name": "Norris and Ross McWhirter",
       "facet": "Guinness World Records book",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Niche British book founders, no Chinese link"
     },
     {
       "name": "Guinness Brewery",
@@ -523,12 +531,14 @@
     {
       "name": "Golden plover",
       "facet": "Guinness World Records book",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Obscure Guinness origin anecdote, no Chinese link"
     },
     {
       "name": "Guinness World Records Day",
       "facet": "Guinness World Records book",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Niche, little known"
     },
     {
       "name": "Record adjudicator",

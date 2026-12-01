@@ -100,12 +100,14 @@
     {
       "name": "Horchata",
       "facet": "Soy milk and grain drinks",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Spanish/Latin American drink, little known in China"
     },
     {
       "name": "Amazake",
       "facet": "Soy milk and grain drinks",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Japanese drink, Chinese 醪糟 already covered"
     },
     {
       "name": "Tapioca pearls (珍珠)",
@@ -195,7 +197,8 @@
     {
       "name": "Rooibos",
       "facet": "Herbal and cooling drinks",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: South African niche tea"
     },
     {
       "name": "Camellia sinensis",
@@ -245,7 +248,8 @@
     {
       "name": "Kaldi",
       "facet": "Coffee from bean to cup",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche coffee legend, not known in China"
     },
     {
       "name": "Coffee roasting",
@@ -320,7 +324,8 @@
     {
       "name": "Vietnamese drip coffee",
       "facet": "Coffee from bean to cup",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Regional niche"
     },
     {
       "name": "Frappé",
@@ -465,27 +470,32 @@
     {
       "name": "Ginger ale",
       "facet": "Soda and fizzy drinks",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Western soda, little known in China"
     },
     {
       "name": "Root beer",
       "facet": "Soda and fizzy drinks",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: American regional soda"
     },
     {
       "name": "Tonic water",
       "facet": "Soda and fizzy drinks",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Western mixer, niche"
     },
     {
       "name": "Guaraná",
       "facet": "Soda and fizzy drinks",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Brazilian soda, no Chinese link"
     },
     {
       "name": "Inca Kola",
       "facet": "Soda and fizzy drinks",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Peruvian soda, no Chinese link"
     },
     {
       "name": "Aluminum can",
@@ -505,7 +515,8 @@
     {
       "name": "Soda fountain",
       "facet": "Soda and fizzy drinks",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: American soda culture, no Chinese link"
     },
     {
       "name": "Milk",
@@ -570,12 +581,14 @@
     {
       "name": "Lassi",
       "facet": "Milk and yogurt drinks",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Indian regional drink"
     },
     {
       "name": "Ayran",
       "facet": "Milk and yogurt drinks",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Turkish yogurt drink, little known in China"
     },
     {
       "name": "Calpis",
@@ -595,12 +608,14 @@
     {
       "name": "Masala chai",
       "facet": "Traditional drinks around the world",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: Indian regional drink"
     },
     {
       "name": "Turkish coffee",
       "facet": "Traditional drinks around the world",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Regional niche"
     },
     {
       "name": "Thai iced tea",
@@ -610,12 +625,14 @@
     {
       "name": "Teh tarik",
       "facet": "Traditional drinks around the world",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Malaysian regional drink"
     },
     {
       "name": "Yerba mate",
       "facet": "Traditional drinks around the world",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: South American niche"
     },
     {
       "name": "Kvass",
@@ -625,12 +642,14 @@
     {
       "name": "Samovar",
       "facet": "Traditional drinks around the world",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Russian niche item"
     },
     {
       "name": "Sikhye",
       "facet": "Traditional drinks around the world",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Korean niche drink"
     },
     {
       "name": "Sujeonggwa",
@@ -646,17 +665,20 @@
     {
       "name": "Xocolatl",
       "facet": "Traditional drinks around the world",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Niche Aztec term, not known in China"
     },
     {
       "name": "Chicha morada",
       "facet": "Traditional drinks around the world",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Peruvian drink, no Chinese link"
     },
     {
       "name": "Salep",
       "facet": "Traditional drinks around the world",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Turkish drink, no Chinese link"
     },
     {
       "name": "The Mad Hatter",
@@ -861,7 +883,8 @@
     {
       "name": "Henry's law",
       "facet": "Science inside a drink",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Not in school textbooks"
     },
     {
       "name": "Coca-Cola",
@@ -916,17 +939,20 @@
     {
       "name": "Gatorade",
       "facet": "Drink brands and history",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: American brand, little known"
     },
     {
       "name": "Perrier",
       "facet": "Drink brands and history",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: French brand, niche"
     },
     {
       "name": "John Pemberton",
       "facet": "Drink brands and history",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche American brand history, not known in China"
     }
   ]
 }

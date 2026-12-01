@@ -137,7 +137,8 @@
     {
       "name": "Sazae-san (海螺小姐)",
       "facet": "Doraemon and family anime",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese local family anime, little known in China"
     },
     {
       "name": "Detective Conan (名侦探柯南)",
@@ -822,7 +823,8 @@
     {
       "name": "The Flintstones (摩登原始人)",
       "facet": "Classic American cartoons",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: American nostalgia, little known in China"
     },
     {
       "name": "The Pink Panther (粉红豹)",
@@ -947,7 +949,8 @@
     {
       "name": "Fireman Sam (消防员山姆)",
       "facet": "Preschool cartoons and their families",
-      "known_at": 8
+      "known_at": 8,
+      "retired": "off-topic: British regional cartoon"
     },
     {
       "name": "Gargamel (格格巫)",
@@ -967,17 +970,20 @@
     {
       "name": "Snowy (白雪)",
       "facet": "European cartoon characters",
-      "known_at": 9
+      "known_at": 9,
+      "retired": "off-topic: fan-level Tintin detail"
     },
     {
       "name": "Asterix (阿斯特克斯)",
       "facet": "European cartoon characters",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Franco-Belgian comic, niche in China"
     },
     {
       "name": "Obelix (奥贝利克斯)",
       "facet": "European cartoon characters",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Franco-Belgian comic character, niche in China"
     },
     {
       "name": "Shaun the Sheep (小羊肖恩)",
@@ -1002,7 +1008,8 @@
     {
       "name": "The Moomins (姆明)",
       "facet": "European cartoon characters",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Nordic lore, little known in China"
     },
     {
       "name": "The Little Mole (鼹鼠的故事)",
@@ -1012,7 +1019,8 @@
     {
       "name": "Pat & Mat (邻居帕特与迈特)",
       "facet": "European cartoon characters",
-      "known_at": 10
+      "known_at": 10,
+      "retired": "off-topic: Czech regional cartoon"
     },
     {
       "name": "Miraculous Ladybug (瓢虫雷迪)",
@@ -1022,22 +1030,26 @@
     {
       "name": "Lucky Luke (幸运星卢克)",
       "facet": "European cartoon characters",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Belgian comic, little known in China"
     },
     {
       "name": "Cheburashka (切布拉什卡)",
       "facet": "European cartoon characters",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Russian national lore"
     },
     {
       "name": "Nu, pogodi! (兔子，等着瞧)",
       "facet": "European cartoon characters",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Soviet national lore"
     },
     {
       "name": "The Snowman (雪人)",
       "facet": "European cartoon characters",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: British Christmas short, niche in China"
     },
     {
       "name": "Walt Disney (华特·迪士尼)",
@@ -1122,12 +1134,14 @@
     {
       "name": "John Lasseter (约翰·拉塞特)",
       "facet": "Animation creators and studios",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: fan-level animator"
     },
     {
       "name": "Hanna-Barbera (汉纳-巴伯拉)",
       "facet": "Animation creators and studios",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: fan-level studio"
     },
     {
       "name": "Aardman Animations (阿德曼)",
@@ -1142,12 +1156,14 @@
     {
       "name": "Hergé (埃尔热)",
       "facet": "Animation creators and studios",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: fan-level creator"
     },
     {
       "name": "Tex Avery (特克斯·艾弗里)",
       "facet": "Animation creators and studios",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche American animator, no Chinese link"
     },
     {
       "name": "Anime (日本动画)",
@@ -1212,12 +1228,14 @@
     {
       "name": "Thaumatrope (幻盘)",
       "facet": "Animation history and techniques",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: obscure history"
     },
     {
       "name": "Gertie the Dinosaur (恐龙格蒂)",
       "facet": "Animation history and techniques",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Obscure early US cartoon, specialist knowledge"
     }
   ]
 }

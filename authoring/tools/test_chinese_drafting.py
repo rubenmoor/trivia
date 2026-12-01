@@ -287,6 +287,17 @@ class TopUp(unittest.TestCase):
             "b": [{"target_difficulty": 3, "difficulty_range": [3, 3]}],  # one question fills both bands
             "c": [{"target_difficulty": 3, "difficulty_range": [3, 3]}] * 2})  # level 3's gap used up by b's slot
 
+    def test_declined_slot_ranks_the_subcategory_lower(self):
+        self.pool = [x for x in self.pool if x["subcategory"] != "c"]
+        self.gaps = {15: 1}
+        self.MIN = {"per_subcategory": 0, "bands": []}
+        concepts.save(B, "a", {"subcategory": "a", "facets": ["F"], "axis_fit": FIT, "concepts": [
+            {"name": "a0", "facet": "F", "known_at": 15, "skips": 1}, {"name": "a1", "facet": "F", "known_at": 15, "skips": 1},
+            {"name": "a2", "facet": "F", "known_at": 15}, {"name": "a3", "facet": "F", "known_at": 15}]})
+        concepts.save(B, "b", {"subcategory": "b", "facets": ["F"], "axis_fit": FIT, "concepts": [
+            {"name": "b0", "facet": "F", "known_at": 15}, {"name": "b1", "facet": "F", "known_at": 14}]})
+        self.assertEqual(batches.top_up(self.pool, B), {"b": [{"target_difficulty": 15}]})  # a: 2 fresh / 3 < b: 2 / 1
+
     def test_level_in_one_band_follows_the_gap(self):
         self.MIN = {"per_subcategory": 1, "bands": [(2, 3)]}
         self.pool = [x for x in self.pool if x["subcategory"] != "b"]

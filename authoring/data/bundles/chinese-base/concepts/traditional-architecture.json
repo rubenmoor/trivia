@@ -116,7 +116,8 @@
     {
       "name": "Hanok",
       "facet": "Traditional houses and dwellings",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Korean house type, niche, no Chinese link"
     },
     {
       "name": "Igloo",
@@ -266,7 +267,8 @@
     {
       "name": "Sanchi Stupa",
       "facet": "Pagodas and stupas",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Indian site, not known to Chinese families"
     },
     {
       "name": "Horyu-ji five-storey pagoda (法隆寺五重塔)",
@@ -516,7 +518,8 @@
     {
       "name": "Himeji Castle",
       "facet": "Palaces and imperial complexes",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Japanese castle, little known in China"
     },
     {
       "name": "Taj Mahal",

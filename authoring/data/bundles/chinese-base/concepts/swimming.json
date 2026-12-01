@@ -370,23 +370,27 @@
     {
       "name": "Johnny Weissmuller",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Early US swimmer, little known in China"
     },
     {
       "name": "Dawn Fraser",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Australian legend, niche in China"
     },
     {
       "name": "Eric Moussambani",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Western trivia anecdote, niche in China"
     },
     {
       "name": "Caeleb Dressel",
       "facet": "World swimming legends",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Not widely known in China"
     },
     {
       "name": "Adam Peaty",
@@ -396,7 +400,8 @@
     {
       "name": "Léon Marchand",
       "facet": "World swimming legends",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Not widely known in China"
     },
     {
       "name": "Kosuke Kitajima",
@@ -407,30 +412,35 @@
       "name": "Krisztina Egerszegi",
       "facet": "World swimming legends",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Hungarian swimmer, niche, no Chinese link"
     },
     {
       "name": "Dara Torres",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: US swimmer, niche in China"
     },
     {
       "name": "Alexander Popov",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Russian sprinter, niche in China"
     },
     {
       "name": "Pieter van den Hoogenband",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Dutch swimmer, niche in China"
     },
     {
       "name": "Emma McKeon",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Australian swimmer, niche in China"
     },
     {
       "name": "Ariarne Titmus",
@@ -440,13 +450,15 @@
     {
       "name": "Sarah Sjöström",
       "facet": "World swimming legends",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Swedish swimmer, niche in China"
     },
     {
       "name": "Duke Kahanamoku",
       "facet": "World swimming legends",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Hawaiian legend, niche in China"
     },
     {
       "name": "Park Tae-hwan",
@@ -457,7 +469,8 @@
       "name": "Rikako Ikee",
       "facet": "World swimming legends",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; Japanese lore"
     },
     {
       "name": "1896 Athens Olympics",
@@ -473,19 +486,22 @@
       "name": "Melbourne 1956 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Niche Olympic swimming history, no Chinese link"
     },
     {
       "name": "Munich 1972 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; no Chinese angle"
     },
     {
       "name": "Stockholm 1912 Olympics",
       "facet": "Olympic and world championship history",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Niche Olympic history, no Chinese link"
     },
     {
       "name": "World Aquatics Championships",
@@ -506,7 +522,8 @@
       "name": "Gwangju 2019 World Aquatics Championships",
       "facet": "Olympic and world championship history",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; no Chinese angle"
     },
     {
       "name": "Doha 2024 World Aquatics Championships",
@@ -517,7 +534,8 @@
       "name": "Supersuit ban",
       "facet": "Olympic and world championship history",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; fan-level"
     },
     {
       "name": "Olympic podium",
@@ -558,19 +576,22 @@
       "name": "Matthew Webb",
       "facet": "Open water and long-distance swims",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: British Channel swimmer, niche in China"
     },
     {
       "name": "Gertrude Ederle",
       "facet": "Open water and long-distance swims",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: US Channel swimmer, niche in China"
     },
     {
       "name": "Diana Nyad",
       "facet": "Open water and long-distance swims",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: US marathon swimmer, niche in China"
     },
     {
       "name": "Strait of Gibraltar",
@@ -586,7 +607,8 @@
       "name": "Bosphorus Cross-Continental Swim",
       "facet": "Open water and long-distance swims",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Turkish local event, no Chinese link"
     },
     {
       "name": "Ice swimming",
@@ -609,7 +631,8 @@
       "name": "Lynne Cox",
       "facet": "Open water and long-distance swims",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: US open-water swimmer, niche in China"
     },
     {
       "name": "Tsugaru Strait",
@@ -752,7 +775,8 @@
       "name": "Swimmer's shoulder",
       "facet": "Swimming body and training",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; niche"
     },
     {
       "name": "Shaving down",
@@ -763,7 +787,8 @@
       "name": "Tapering",
       "facet": "Swimming body and training",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; niche jargon"
     },
     {
       "name": "Interval training",
@@ -890,7 +915,8 @@
       "name": "Eggbeater kick",
       "facet": "Diving and artistic swimming",
       "known_at": 13,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; niche jargon"
     },
     {
       "name": "High diving",

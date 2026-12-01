@@ -211,7 +211,8 @@
     {
       "name": "Footbag",
       "facet": "Shuttlecock kicking (毽子)",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: American hacky sack, little known in China"
     },
     {
       "name": "Sepak takraw (藤球)",
@@ -221,12 +222,14 @@
     {
       "name": "Đá cầu",
       "facet": "Shuttlecock kicking (毽子)",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Vietnamese custom, niche, no Chinese name"
     },
     {
       "name": "Jegichagi",
       "facet": "Shuttlecock kicking (毽子)",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Korean custom, niche, no Chinese name"
     },
     {
       "name": "PE class (体育课)",

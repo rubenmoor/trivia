@@ -930,12 +930,14 @@
     {
       "name": "Ganggangsullae (강강술래)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Korean folk dance, niche, no Chinese link"
     },
     {
       "name": "Charye (차례)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Korean ancestral rite, local knowledge"
     },
     {
       "name": "Hanbok (한복)",
@@ -945,7 +947,8 @@
     {
       "name": "Ssireum (씨름)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Korean wrestling, niche to Korea"
     },
     {
       "name": "Tsukimi (月見)",
@@ -955,17 +958,20 @@
     {
       "name": "Tsukimi dango (月見団子)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Japanese festival snack, niche"
     },
     {
       "name": "Jugoya (十五夜)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Japanese term, niche local knowledge"
     },
     {
       "name": "Susuki pampas grass (芒)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Japanese Tsukimi decoration, niche"
     },
     {
       "name": "Moon rabbit pounding mochi",
@@ -980,17 +986,20 @@
     {
       "name": "Vietnamese star lantern (đèn ông sao)",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Vietnamese local custom, niche"
     },
     {
       "name": "Chú Cuội",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Vietnamese folk figure, unknown in China"
     },
     {
       "name": "Bánh trung thu",
       "facet": "Mid-Autumn across East Asia",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Vietnamese term, local knowledge"
     },
     {
       "name": "Mid-Autumn in Singapore",

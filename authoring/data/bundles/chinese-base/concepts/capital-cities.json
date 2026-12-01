@@ -197,7 +197,8 @@
       "name": "Sri Jayawardenepura Kotte",
       "facet": "Southeast and South Asian capitals",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; obscure capital"
     },
     {
       "name": "Malé",
@@ -533,7 +534,8 @@
       "name": "Dodoma",
       "facet": "African capitals",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; not a household name"
     },
     {
       "name": "Antananarivo",
@@ -648,7 +650,8 @@
     {
       "name": "Cusco",
       "facet": "Capitals of the Americas",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Not a current capital; niche"
     },
     {
       "name": "Canberra",
@@ -679,7 +682,8 @@
       "name": "Apia",
       "facet": "Capitals of Oceania and islands",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; obscure Pacific capital"
     },
     {
       "name": "Nuku'alofa",
@@ -691,19 +695,22 @@
       "name": "Honiara",
       "facet": "Capitals of Oceania and islands",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; obscure Pacific capital"
     },
     {
       "name": "Port Vila",
       "facet": "Capitals of Oceania and islands",
       "known_at": 15,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; obscure Pacific capital"
     },
     {
       "name": "Tarawa",
       "facet": "Capitals of Oceania and islands",
       "known_at": 14,
-      "skips": 1
+      "skips": 1,
+      "retired": "off-topic: Skipped; obscure Pacific capital"
     },
     {
       "name": "Majuro",
@@ -714,12 +721,14 @@
     {
       "name": "Yaren",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Obscure micro-state capital"
     },
     {
       "name": "Ngerulmud",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 15
+      "known_at": 15,
+      "retired": "off-topic: Obscure Palau capital, little known in China"
     },
     {
       "name": "Brisbane",
@@ -729,7 +738,8 @@
     {
       "name": "Victoria (Seychelles)",
       "facet": "Capitals of Oceania and islands",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Obscure island capital"
     },
     {
       "name": "Port Louis",
@@ -824,7 +834,8 @@
     {
       "name": "Victoria Memorial",
       "facet": "Landmarks of world capitals",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Kolkata monument, not a current capital"
     },
     {
       "name": "Grand Palace (Bangkok)",
@@ -839,17 +850,20 @@
     {
       "name": "Dragon Bridge (Ljubljana)",
       "facet": "Landmarks of world capitals",
-      "known_at": 14
+      "known_at": 14,
+      "retired": "off-topic: Niche Slovenian landmark, no Chinese link"
     },
     {
       "name": "Charles Bridge",
       "facet": "Landmarks of world capitals",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Fan-level European landmark"
     },
     {
       "name": "Atomium",
       "facet": "Landmarks of world capitals",
-      "known_at": 12
+      "known_at": 12,
+      "retired": "off-topic: Regional landmark, little known"
     },
     {
       "name": "Little Mermaid statue",
@@ -974,7 +988,8 @@
     {
       "name": "Pearl of the Danube",
       "facet": "Capital names and their meanings",
-      "known_at": 13
+      "known_at": 13,
+      "retired": "off-topic: Niche Budapest nickname, not known in China"
     },
     {
       "name": "Venice of the North",
@@ -984,7 +999,8 @@
     {
       "name": "Garden City",
       "facet": "Capital names and their meanings",
-      "known_at": 11
+      "known_at": 11,
+      "retired": "off-topic: Vague, ambiguous nickname"
     },
     {
       "name": "Capital city",
