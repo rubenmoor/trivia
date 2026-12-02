@@ -290,5 +290,9 @@
   "tr-zh-Hans-27": {
     "date": "2026-12-01",
     "note": "8 hard leftover sources; the 7 failures stay needs_work (decision 858)"
+  },
+  "vocab-zh-Hant-1": {
+    "date": "2026-12-01",
+    "note": "Developer looked at the pilot and acked (decision 859): 24 ok, 25 fixed, 0 flagged, 1 skipped; run the pass over every unread row"
   }
 }

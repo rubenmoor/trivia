@@ -145,6 +145,7 @@ Failing batches the developer has looked at (`qgen health ack`): looked at, the 
 - tr-zh-Hans-24 (2026-12-01): small 28-source run; overlap slightly over in 22-23, nothing systemic
 - tr-zh-Hans-26 (2026-12-01): 88 sources, 80 approved; overlap 3.4 % only
 - tr-zh-Hans-27 (2026-12-01): 8 hard leftover sources; the 7 failures stay needs_work (decision 858)
+- vocab-zh-Hant-1 (2026-12-01): Developer looked at the pilot and acked (decision 859): 24 ok, 25 fixed, 0 flagged, 1 skipped; run the pass over every unread row
 
 ## Fit runs
 
