@@ -1,4 +1,5 @@
 // The TS referee in the browser (plan 50, PORT-7): data and save loaded once per page, one action at a time.
+import { UI_LANGS } from "./i18n.ts";
 import type { ErrorBody, Reply } from "../engine/api.ts";
 import { actionRng } from "../engine/rng.ts";
 import { behind, catchUp } from "../engine/career.ts";
@@ -9,7 +10,6 @@ import { gameLocale, newest, type EngineData, type Io, type Language, type SaveD
 import { GameError, messageOf } from "./http.ts";
 import { availableLocales, loadEngineData, loadOldKeys } from "./data.ts";
 import { desktop, steam, validUser } from "./desktop.ts";
-import { pickable } from "./i18n.ts";
 import { useNames } from "./names.svelte.ts";
 import { FileStore, MemoryStore, type SaveNotice } from "./store.ts";
 import { telemetryCheckpoint, telemetryLoad } from "./telemetry.ts";
@@ -62,7 +62,7 @@ function ready(): Promise<Loaded> {
 async function load(): Promise<Loaded> {
   const [stored, locales, oldKeys] = await Promise.all([store.load(), availableLocales(), loadOldKeys()]);
   const save = mapOldKeys(stored, oldKeys); // slug keys (decision 259); written with the next action
-  const language = save.language ?? defaultLanguage(await guessTag(), await offered(save, locales));
+  const language = save.language ?? defaultLanguage(await guessTag(), UI_LANGS);
   const fresh = !save.language;
   const loaded = { save: { ...save, language }, locales, fresh };
   const data = await dataFor(loaded, "game"); // a missing data file fails here, not on the first action
@@ -113,14 +113,9 @@ function exclusive<T>(fn: () => Promise<T>): Promise<T> {
 /** The stored language (fresh save: the default), the options a player can pick from, and whether
  * the first-start screen asks (a fresh save with something to pick). */
 export async function language(): Promise<{ language: Language; options: string[]; ask: boolean }> {
-  const { save, fresh, locales } = await ready();
-  const options = await offered(save, locales);
-  return { language: save.language, options, ask: fresh && options.length > 1 };
+  const { save, fresh } = await ready();
+  return { language: save.language, options: UI_LANGS, ask: fresh };
 }
-
-/** A gated language ships once its pool does and its default bundles' supply passes (decision 222). */
-const offered = (save: SaveData, locales: string[]): Promise<string[]> =>
-  pickable(async (l) => locales.includes(l) && supply(save, await loadEngineData(l)).ok, steam?.dev === true);
 
 /** The questions of `lang` (plan 126): its own pool if it has one whose default bundles' supply passes, else es. */
 const localeOf = ({ save, locales }: Loaded, lang: Language): Promise<string> =>

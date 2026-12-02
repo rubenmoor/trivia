@@ -431,7 +431,7 @@ async function checkCjkFont() {
 
 /** The game's question locale is the run's. */
 function assertLocale(locale) {
-  if (locale !== LANG) throw new Error(`the game plays ${locale}, not ${LANG} (pool below the supply bar, decision 222?)`);
+  if (locale !== LANG) throw new Error(`the game plays ${locale}, not ${LANG} (pool below the supply bar?)`);
   allowed = DEMO ? null : allowedIds(locale, bundle());
 }
 

@@ -152,7 +152,7 @@ Research-time recommendations; the developer's answers are under "Decisions" bel
 ## Decisions
 Answered 2026-11-19; they override the recommendations above where they differ.
 - `decision 756: Chinese variant(s): which written Chinese does the game ship in milestone 12?` → `zh-Hans` and `zh-Hant` both in milestone 12, a player choice like any language.
-  - "The zh locale(s)" in every later part = `zh-Hans` + `zh-Hant`; each is its own locale in the picker, own pool, own catalog, own native reviewer (decision 220), own gate (decision 222).
+  - "The zh locale(s)" in every later part = `zh-Hans` + `zh-Hant`; each is its own locale in the picker, own pool, own catalog, own native reviewer (decision 220).
   - Steam languages `schinese` + `tchinese`; fonts SC + TC; Hong Kong and Macau read `zh-Hant`.
   - How `zh-Hant` is translated: `decision 762: zh-Hant translation path: its own translation run, or conversion from zh-Hans?` → OpenCC `s2twp` conversion of approved zh-Hans (`authoring/tools/hant.py`, exceptions `authoring/data/zh-hant-exceptions.json`) + vocabulary pass + native read; no own run.
 - `decision 757: Sensitivity rule for Chinese content: how do drafting, the fit pass and zh translation treat contested political topics?` → neutral facts only.
