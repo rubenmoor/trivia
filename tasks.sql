@@ -53081,6 +53081,11 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - the demo build loads chinese-base too (load() in app/client/src/lib/data.ts filters to base under buildInfo().demo; availableLocales'' demo branch)
 - the demo''s bundle screen in zh-Hans and zh-Hant shows chinese-base; in en both base bundles
 - trivia-gallery --demo and smoke.mjs --demo --matrix cover zh', '2026-12-02T16:47:28Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2450, NULL, 'No question fallback; build check: every offered language has a base bundle (decision 865)', 'exec', 'open', NULL, NULL, 'Decision 865, after the demo task this one requires.
+- localeFor (app/client/src/engine/pool.ts) and localeOf/nextLocale (app/client/src/lib/engine.ts): a game''s locale is its language; drop the es fallback
+- build check (npm run check or qgen validate, full and demo): for every catalog language, a base bundle with a pool in it; else fail
+- catalogs: also fail on empty strings (satisfies Catalog misses them)
+- rg "decision 156", "decision 864", "falls back to es", plan 126 over code, plans, .md (decision 200)', '2026-12-02T16:47:28Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
@@ -67158,6 +67163,7 @@ INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2442, 244
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2442, 2443);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2442, 2444);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2442, 2446);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2450, 2449);
 
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (33, 38, 'default bundles only: non-base bundles off by default');
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (99, 33, 'jokers field only: presets Estándar / Sin límite / Personalizado are back on the configure screen; Como las cartas dropped');
