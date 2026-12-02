@@ -80,7 +80,7 @@ if (DEMO) {
 }
 // Flags for the flag list.
 saves.flags = flagged(structuredClone(saves.question), data.pool.slice(0, 2).map((q) => q.id));
-// A UI language with a pool of its own plays it (engine.ts localeOf), so these three also mark and block from it.
+// A UI language with a pool of its own plays it (its game locale, decision 865), so these three also mark and block from it.
 const lpool = (loadData(ui) ?? data).pool;
 const midlevels = ui === "es" ? [] : lpool.filter((q) => q.bundle === "base" && q.difficulty >= 5 && q.difficulty <= 9).slice(1);
 // A game on base + colombia, every colombia question seen: the supply notice before level 1.

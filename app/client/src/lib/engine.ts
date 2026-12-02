@@ -3,8 +3,7 @@ import { UI_LANGS } from "./i18n.ts";
 import type { ErrorBody, Reply } from "../engine/api.ts";
 import { actionRng } from "../engine/rng.ts";
 import { behind, catchUp } from "../engine/career.ts";
-import { repair, supply } from "../engine/game.ts";
-import { localeFor } from "../engine/pool.ts";
+import { repair } from "../engine/game.ts";
 import { defaultLanguage, mapOldKeys } from "../engine/save.ts";
 import { gameLocale, newest, type EngineData, type Io, type Language, type SaveData } from "../engine/state.ts";
 import { GameError, messageOf } from "./http.ts";
@@ -117,15 +116,8 @@ export async function language(): Promise<{ language: Language; options: string[
   return { language: save.language, options: UI_LANGS, ask: fresh };
 }
 
-/** The questions of `lang` (plan 126): its own pool if it has one whose default bundles' supply passes, else es. */
-const localeOf = ({ save, locales }: Loaded, lang: Language): Promise<string> =>
-  localeFor(lang, locales, async (l) => supply(save, await loadEngineData(l)).ok);
-
-/** The question locale of the save's language: what a new game plays. */
-export async function nextLocale(): Promise<string> {
-  const loaded = await ready();
-  return localeOf(loaded, loaded.save.language);
-}
+/** The question locale of the save's language: what a new game plays (decision 865: no es fallback). */
+export const nextLocale = async (): Promise<string> => (await ready()).save.language;
 
 /** `game`: the newest game's data (it keeps its locale), else the language's; `next`: the language's
  * (a new game). No mid-game pool swap. */
@@ -133,7 +125,7 @@ export type DataScope = "game" | "next";
 
 async function dataFor(loaded: Loaded, scope: DataScope): Promise<EngineData> {
   const row = newest(loaded.save.games);
-  return loadEngineData(scope === "game" && row ? gameLocale(row) : await localeOf(loaded, loaded.save.language), loaded.save.language);
+  return loadEngineData(scope === "game" && row ? gameLocale(row) : loaded.save.language, loaded.save.language);
 }
 
 export type Route<T> = (save: SaveData, data: EngineData, io: Io) => Reply<T>;

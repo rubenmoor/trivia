@@ -451,7 +451,7 @@ async function game(dir) {
   begin("solo");
   const offered = await chooseSingle("solo");
   await h.click(".level .hint");
-  // The new game's question locale (plan 126: es unless the language has its own pool).
+  // The new game's question locale (decision 865: the save's language).
   const locale = (await saved((s) => s.games?.length, "new game")).games.at(-1).locale ?? "es";
   assertLocale(locale);
   oneStoredBase(locale);

@@ -4,9 +4,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { defaultChoice } from "../engine/choice.ts";
-import { supply, newGame } from "../engine/game.ts";
+import { newGame } from "../engine/game.ts";
 import {
-  baseListsLocale, bundleFile, bundlesFor, loadCategories, localeFor, packsFor, parseAgeGroups, parseBundles,
+  baseListsLocale, bundleFile, bundlesFor, loadCategories, packsFor, parseAgeGroups, parseBundles,
   parsePool, poolFile, poolLocales, readBasePool, withPacks,
 } from "../engine/pool.ts";
 import { seededRng } from "../engine/rng.ts";
@@ -69,13 +69,8 @@ test("load: a missing base pool is still an error where base lists the locale, a
   assert.ok(/missing/.test(await error(readBasePool(bundles, "zh-Hans", read, `demo/${poolFile("zh-Hans")}`, true))));
 });
 
-test("new game locale: zh-Hans when chinese-base's supply passes; zh-Hant and a failing supply fall back to es", async () => {
+test("new game locale: a game plays its language (decision 865), zh-Hans from chinese-base", async () => {
   const save = emptySave();
-  const locales = await poolLocales(LOCALES, bundles, has);
-  const ok = async (l: string) => supply(save, await load(l)).ok;
-  assert.equal(await localeFor("zh-Hans", locales, ok), "zh-Hans");
-  assert.equal(await localeFor("zh-Hant", locales, ok), "es");
-  assert.equal(await localeFor("zh-Hans", locales, async () => false), "es");
   const data = await load("zh-Hans");
   const row = newGame(save, data, { rng: seededRng(1), now: "2026-11-20T12:00:00" }, "ana").save.games.at(-1)!;
   assert.equal(gameLocale(row), "zh-Hans");

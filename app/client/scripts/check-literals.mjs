@@ -171,7 +171,8 @@ for (const [lang, catalog] of Object.entries(CATALOGS)) {
   const full = lang === "es-ES" ? new Map([...base, ...own]) : own;
   for (const [p, v] of own) {
     const b = base.get(p);
-    if (b === undefined) problems.push(`${lang}: ${p} is not in es`);
+    if (texts(v).some((t) => typeof t !== "string" || (!t.trim() && !/[oO]pen$/.test(p)))) problems.push(`${lang}: ${p} is empty (only an opening-mark prefix \`…Open\` may be)`);
+    else if (b === undefined) problems.push(`${lang}: ${p} is not in es`);
     else if (params(v) !== params(b)) problems.push(`${lang}: ${p} has {${params(v)}}, es {${params(b)}}`);
     else if ((lang === "en" || lang === "de" || lang.startsWith("zh")) && JSON.stringify(v) === JSON.stringify(b) && !SAME_OK.some((r) => r.test(p))
       && /\p{L}/u.test(texts(v).join("").replace(/\{\w+\}/g, "")))
@@ -186,6 +187,16 @@ for (const [lang, catalog] of Object.entries(CATALOGS)) {
       else if (seen.has(k.toLowerCase())) problems.push(`${lang}: ${p} «${k}» = ${seen.get(k.toLowerCase())} (${screen})`);
       else seen.set(k.toLowerCase(), p);
     }
+  }
+}
+// Every catalog language has a base bundle with a pool, in the full build and the demo (decision 865).
+const DATA = resolve(root, "../data");
+const bundles = JSON.parse(readFileSync(join(DATA, "bundles.json"), "utf8")).bundles.filter((b) => b.kind === "base" && b.source !== "mod");
+for (const lang of Object.keys(CATALOGS)) {
+  for (const dir of ["", "demo/"]) {
+    const files = bundles.filter((b) => b.languages.includes(lang)).map((b) => `${dir}${b.id === "base" ? "" : `bundles/${b.id}/`}${lang === "es" ? "pool.json" : `pool.${lang}.json`}`);
+    const has = files.some((f) => { try { return JSON.parse(readFileSync(join(DATA, f), "utf8")).questions.length > 0; } catch { return false; } });
+    if (!has) problems.push(`${lang}: no base bundle with questions in app/data/${dir} (looked for ${files.join(", ") || "no base bundle lists it"})`);
   }
 }
 for (const p of problems) console.log(`src/locales: ${p}`);

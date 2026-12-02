@@ -72,7 +72,7 @@ export interface Choice {
   jokers: JokerBudget;
 }
 
-/** The save's one language tag, UI and questions (plan 126); questions fall back to es without its own pool.
+/** The save's one language tag, UI and questions (plan 126); a game's questions are in that language (decision 865: no es fallback).
  * A game keeps the question locale it started in. */
 export type Language = string;
 

@@ -305,12 +305,6 @@ export async function readBasePool(
   return pool;
 }
 
-/** The question locale of a language (plan 126): its own if it has a pool whose default bundles' supply passes, else es. */
-export async function localeFor(lang: string, locales: readonly string[], ok: (locale: string) => Promise<boolean>): Promise<string> {
-  if (lang === "es" || !locales.includes(lang)) return "es";
-  return (await ok(lang)) ? lang : "es";
-}
-
 /** base's pool plus the packs' pools of `locale` (packsFor order); a pack without a file (null) isn't
  * offered there: `locale` leaves its languages, so a stored choice naming it reads as the defaults. */
 export function withPacks(
