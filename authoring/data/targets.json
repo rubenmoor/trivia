@@ -330,9 +330,9 @@
       "15": 150
     },
     "accepted_short": {
-      "about": "Shortfalls the D-75 target check accepts per locale (decision 858: zh-Hans, and zh-Hant converted from it, close out at 384/396 at difficulty 11 and 97/150 at difficulty 15).",
+      "about": "Shortfalls the D-75 target check accepts per locale (decision 858: zh-Hans, and zh-Hant converted from it, close out at 384/396 at difficulty 11 and 97/150 at difficulty 15; zh-Hant 2 more at 11: the vocabulary pass flagged q-27589, q-27629, decision 757).",
       "zh-Hans": {"11": 12, "15": 53},
-      "zh-Hant": {"11": 12, "15": 53}
+      "zh-Hant": {"11": 14, "15": 53}
     },
     "minimums": {
       "about": "Top-up criterion (decision 831): every subcategory has at least per_subcategory approved questions with a difficulty in each band (young teens' level 2 and 3 ranges); `qgen batch --bundle chinese-base` drafts a top-up for these and the draft gaps while any is open.",
