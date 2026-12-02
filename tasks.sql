@@ -53076,6 +53076,11 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - remove GATED_LANGS and pickable()''s ships/devUser check (`app/client/src/lib/i18n.ts`), and its use in `offered()` (`app/client/src/lib/engine.ts`)
 - every catalog language in Start''s picker and the first-start guess (dev-only `xx` stays dev-only)
 - update `i18n.test.ts`; `rg "decision 222"` over code, plans and `.md`, fix every hit (decision 200)', '2026-12-02T16:21:12Z', '2026-12-02T16:24:32Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2449, NULL, 'Demo: chinese-base demo list for zh-Hans, zh-Hant, en (decision 865)', 'exec', 'open', NULL, NULL, 'Decision 865: the demo ships both base bundles.
+- a demo question list for chinese-base like authoring/data/demo.json for base (plan 174, qgen demo), exported to app/data/demo/ for zh-Hans, zh-Hant, en
+- the demo build loads chinese-base too (load() in app/client/src/lib/data.ts filters to base under buildInfo().demo; availableLocales'' demo branch)
+- the demo''s bundle screen in zh-Hans and zh-Hant shows chinese-base; in en both base bundles
+- trivia-gallery --demo and smoke.mjs --demo --matrix cover zh', '2026-12-02T16:47:28Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
