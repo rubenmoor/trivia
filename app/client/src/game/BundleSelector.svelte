@@ -125,7 +125,7 @@
     onclick={() => toggle(b)}
     disabled={busy}
     data-focus-id="bundle-{b.id}"
-    caption={b.base && buildInfo().demo ? t("bundles.demoName") : b.name}
+    caption={b.base && buildInfo().demo && bundles.filter((x) => x.base).length === 1 ? t("bundles.demoName") : b.name}
   >
     {#snippet icon()}<BundleMark bundle={b} />{/snippet}
     {#snippet chip()}{#if key}<Prompt action={{ type: "letter", key }} hold />{/if}{/snippet}

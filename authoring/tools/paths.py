@@ -29,11 +29,13 @@ def pool_files():
     return sorted([*DATA.glob("pool*.json"), *BUNDLE_DATA.glob("*/pool*.json")])
 
 
-DEMO_DATA = DATA / "demo"  # decision 339: the demo's pools (base's entries of the listed ids)
+DEMO_DATA = DATA / "demo"  # decisions 339, 865: the demo's pools (the listed ids of each base bundle)
 
 
-def demo_pool(locale="es"):
-    return DEMO_DATA / ("pool.json" if locale == "es" else f"pool.{locale}.json")
+def demo_pool(locale="es", bundle="base"):
+    """The demo's pool of a base bundle in a locale: base's at the top, chinese-base's in demo/bundles/<id>/ (decision 865)."""
+    name = "pool.json" if locale == "es" else f"pool.{locale}.json"
+    return DEMO_DATA / name if bundle == "base" else DEMO_DATA / "bundles" / bundle / name
 
 
 def names(locale, bundle="base"):

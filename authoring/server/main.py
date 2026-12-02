@@ -28,7 +28,7 @@ API:
          &licence=replace                          licence=replace: not rejected, a picked file to replace, plan 53;
          &played=outliers                          played=outliers: played difficulty outliers of `qgen report --played`
                                                    (too easy / too hard, not mixed), by |Δ|, plan 109;
-         &demo=1                                   demo=1: the demo list's ids (translate.demo_listed), plan 174)
+         &demo=1                                   demo=1: the demo lists' ids, every base bundle's (translate.demo_listed), plan 174, decision 865)
     GET  /api/questions?locale=en&stale=1          locale (translations.LOCALES; absent = the above, the sources in any
                                                    language, each with its locale, decision 235): one item per
                                                    entry of questions.<locale>.json, the source with the translation's
@@ -112,6 +112,7 @@ from reviews import (NoQuestion, POOL, load_pool, save_pool, set_review,  # noqa
 import save_file  # noqa: E402  (authoring/tools/save_file.py)
 from qgen import PROBLEMS, load_age_groups, load_bundles  # noqa: E402  (authoring/tools/qgen.py; first, it loads the command modules)
 from audit import audit_of, is_major, translation_audit_of  # noqa: E402  (authoring/tools/audit.py)
+import pool_export  # noqa: E402  (authoring/tools/pool_export.py)
 from translate import demo_listed  # noqa: E402  (authoring/tools/translate.py)
 from validate import run_ids  # noqa: E402  (authoring/tools/validate.py)
 import spot_checks  # noqa: E402  (authoring/server/spot_checks.py)
@@ -214,7 +215,7 @@ def filter_pairs(pairs, query, audit_fn):
     if query.get("licence") == "replace":
         pairs = keep(lambda x, q: media.to_replace(q))
     if query.get("demo") == "1":
-        listed = set(demo_listed())
+        listed = {i for b in pool_export.base_bundles() for i in demo_listed(b["id"])}
         pairs = keep(lambda x, q: q["id"] in listed)
     if query.get("audit") == "flagged":
         pairs = keep(lambda x, q: (a := audit_fn(x)) and is_major(a))

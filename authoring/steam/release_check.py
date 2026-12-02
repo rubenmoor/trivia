@@ -37,12 +37,12 @@ Steps, each ✓/✗ with its time; all automated steps run, exit 1 on any ✗:
             SAVE_VERSION changed, locale only when a zh pool is new since the previous tag (plans/11-steam.md "Release checklist (ST-4)")
 
 --demo (plan 177, decision 342): the demo build. Steps tag, checks, licenses, desktop (trivia-desktop-build --dir --demo, trivia-steam
-stage --demo), media-budget (stage-media.mjs --check --demo), credits (on release/demo/*-unpacked), smoke (smoke.mjs --demo --trace a),
+stage --demo), media-budget (stage-media.mjs --check --demo), credits (on release/demo/*-unpacked), smoke (smoke.mjs --demo --trace a, then zh-Hans and zh-Hant with chinese-base),
 determinism (the smoke again, trace b; ✗ names the first difference), multiplayer (--demo --multiplayer), matrix (plan 179, decision 347:
-smoke.mjs --demo --matrix twice side by side, every built mode × age group to a win and a loss; ✗ names the run's failed game and step,
-or the first difference of traces trace-matrix-{a,b}.json); no quality, nix, report,
+smoke.mjs --demo --matrix twice side by side per language (es, zh-Hans, zh-Hant; decision 865), every built mode × age group to a win and a loss; ✗ names the run's failed game and step,
+or the first difference of traces trace-matrix[-<zh locale>]-{a,b}.json); no quality, nix, report,
 modkit, mods (mods off, decision 337). Manual rows: offline, windows, sound, cloud, signoff, start-line. Report:
-work/steam/<tag>/demo/release-check.{md,json}, header: version, demo list hash (authoring/data/demo.json), demo pool count per locale.
+work/steam/<tag>/demo/release-check.{md,json}, header: version, demo list hash (authoring/data/demo.json and demo-<bundle>.json), demo pool count per locale.
 
 Report header: version, every shipped pool's hash (app/data/pool.json = es, pool.<locale>.json, a pack's as <locale>/<bundle>), previous tag (newest v* reachable from HEAD, not HEAD's own), kind
 (`full`, or `content-only` when nothing shipped but app/data/ changed since it) SAVE_VERSION change and the shipped Steamworks SDK libs' version (information only).
@@ -97,16 +97,19 @@ UNPACKED_DEMO_WIN = "app/desktop/release/demo/win-unpacked"
 def demo_steps(out: Path) -> dict[str, list[list[str]]]:
     """The demo's steps in order (tag runs apart); trace files in `out`."""
     smoke = ["node", "authoring/steam/smoke.mjs", "--demo"]
+    zh = [[*smoke, "--lang", loc, "--bundle", "chinese-base", UNPACKED_DEMO] for loc in ("zh-Hans", "zh-Hant")]  # decision 865
     return {
         "checks": STEPS["checks"],
         "licenses": STEPS["licenses"],
         "desktop": [["trivia-desktop-build", "--dir", "--demo"], ["trivia-steam", "stage", "--demo"]],
         "media-budget": [["node", "app/desktop/stage-media.mjs", "--check", "--demo"]],
         "credits": [["node", "authoring/steam/credits_check.mjs", UNPACKED_DEMO, UNPACKED_DEMO_WIN]],
-        "smoke": [[*smoke, "--trace", str(out / "trace-a.json"), UNPACKED_DEMO]],
+        "smoke": [[*smoke, "--trace", str(out / "trace-a.json"), UNPACKED_DEMO], *zh],
         "determinism": [[*smoke, "--trace", str(out / "trace-b.json"), UNPACKED_DEMO]],
         "multiplayer": [[*smoke, "--multiplayer", UNPACKED_DEMO]],
-        "matrix": [[*smoke, "--matrix", "--trace", str(out / f"trace-matrix-{x}.json"), UNPACKED_DEMO] for x in "ab"],
+        "matrix": [[*smoke, "--matrix", *lang, "--trace", str(out / f"trace-matrix{tag}-{x}.json"), UNPACKED_DEMO]
+                   for lang, tag in ((["--lang", "es"], ""), *((["--lang", loc, "--bundle", "chinese-base"], f"-{loc}") for loc in ("zh-Hans", "zh-Hant")))
+                   for x in "ab"],
     }
 SHIPPED = ("app/", "flake.nix", "flake.lock", "package.json", "package-lock.json")
 STATE_TS = "app/client/src/engine/state.ts"
@@ -154,7 +157,7 @@ DEMO_MANUAL = {
     "windows": ("always", "start test on a clean Windows machine from Steam (the demo's beta)", None),
     "sound": ("always", "sound: music, effects, video questions", None),
     "cloud": ("full", "Cloud A→B (plan 87), the demo app's App ID (steam.json demo.appid): play on A, quit, B shows the same players and seen counts", None),
-    "start-line": ("always", "the Start screen's demo line («Versión de demostración gratuita») and the bundle screen's one tile", None),
+    "start-line": ("always", "the Start screen's demo line («Versión de demostración gratuita») and the bundle screen's base bundle tiles (decision 865)", None),
     "signoff": ("always", "the developer plays the demo from the demo app's beta", None),
 }
 # Row → answer prefix that passes (best effort, decision 125).
@@ -301,17 +304,24 @@ def run(name: str, logs: Path, steps: dict[str, list[list[str]]]) -> str | None:
 
 
 def matrix(log, cmds: list[list[str]], out: Path) -> str | None:
-    """The demo matrix runs side by side (each ~40 min, mostly the game's reveal waits), then their traces compared."""
-    procs = [subprocess.Popen(c, cwd=REPO, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for c in cmds]
-    outs = [p.communicate()[0] for p in procs]
-    for cmd, p, text in zip(cmds, procs, outs):
-        log.write(f"$ {' '.join(cmd)}\n{text}")
-    for x, p, text in zip("ab", procs, outs):
-        if p.returncode:
-            last = next((l for l in reversed(text.splitlines()) if l.startswith("smoke:")), "")
-            return f"run {x} exit {p.returncode}: {last}"
-    diff = first_difference(*(json.loads((out / f"trace-matrix-{x}.json").read_text()) for x in "ab"))
-    return f"runs a and b differ: {diff}" if diff else None
+    """The demo matrix per language (es, zh-Hans, zh-Hant: two runs each) side by side (each ~40 min, mostly the game's
+    reveal waits), then each pair's traces compared."""
+    for i in range(0, len(cmds), 2):
+        pair = cmds[i:i + 2]
+        procs = [subprocess.Popen(c, cwd=REPO, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for c in pair]
+        outs = [p.communicate()[0] for p in procs]
+        for cmd, p, text in zip(pair, procs, outs):
+            log.write(f"$ {' '.join(cmd)}\n{text}")
+        lang = next((c[c.index("--lang") + 1] for c in pair[:1] if "--lang" in c), "es")
+        for x, p, text in zip("ab", procs, outs):
+            if p.returncode:
+                last = next((l for l in reversed(text.splitlines()) if l.startswith("smoke:")), "")
+                return f"{lang} run {x} exit {p.returncode}: {last}"
+        tag = "" if lang == "es" else f"-{lang}"
+        diff = first_difference(*(json.loads((out / f"trace-matrix{tag}-{x}.json").read_text()) for x in "ab"))
+        if diff:
+            return f"{lang} runs a and b differ: {diff}"
+    return None
 
 
 def checklist(kd: str, prev: str | None, save_changed: bool, table: dict = MANUAL, zh_new: bool = False) -> dict[str, tuple[str, str | None]]:
@@ -356,15 +366,19 @@ def pools() -> dict[str, str | None]:
 
 
 def demo_list_hash() -> str:
-    """sha256 (12 hex) of authoring/data/demo.json."""
-    return hashlib.sha256((REPO / "authoring" / "data" / "demo.json").read_bytes()).hexdigest()[:12]
+    """sha256 (12 hex) of the demo lists, base's authoring/data/demo.json first, then demo-<bundle>.json (decision 865)."""
+    data = REPO / "authoring" / "data"
+    return hashlib.sha256(b"".join(f.read_bytes() for f in [data / "demo.json", *sorted(data.glob("demo-*.json"))])).hexdigest()[:12]
 
 
 def demo_pools() -> dict[str, int]:
-    """{locale: question count} of the demo pools in app/data/demo/, es first."""
-    files = sorted((REPO / "app" / "data" / "demo").glob("pool*.json"), key=lambda f: (f.name != "pool.json", f.name))
-    return {"es" if f.name == "pool.json" else f.name.removeprefix("pool.").removesuffix(".json"): len(json.loads(f.read_text())["questions"])
-            for f in files}
+    """{locale: question count} of the demo pools in app/data/demo/ (base's and the base packs' under bundles/), es first."""
+    out: dict[str, int] = {}
+    files = sorted((REPO / "app" / "data" / "demo").glob("**/pool*.json"), key=lambda f: (f.name != "pool.json", f.name, str(f)))
+    for f in files:
+        loc = "es" if f.name == "pool.json" else f.name.removeprefix("pool.").removesuffix(".json")
+        out[loc] = out.get(loc, 0) + len(json.loads(f.read_text())["questions"])
+    return out
 
 
 def sdk_libs() -> str:

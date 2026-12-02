@@ -20,7 +20,13 @@ SFX_RECORDS = AUTHORING / "data" / "sfx"  # one provenance record per sound effe
 MUSIC_RECORDS = AUTHORING / "data" / "music"  # one provenance record per library track (plan 221)
 SPOT_CHECKS = AUTHORING / "data" / "spot-checks.json"  # human spot checks per batch (plan 16)
 ENGLISH_KEYS = AUTHORING / "data" / "english-keys.json"  # English answer + concept per non-en source (decision 232)
-DEMO_LIST = AUTHORING / "data" / "demo.json"  # the demo's question ids (decision 339)
+DEMO_LIST = AUTHORING / "data" / "demo.json"  # the demo's question ids of base (decision 339)
+
+
+def demo_list(bundle="base"):
+    """A base bundle's demo list: base's demo.json, another's demo-<id>.json (decision 865)."""
+    return DEMO_LIST if bundle == "base" else AUTHORING / "data" / f"demo-{bundle}.json"
+
 UI_FLAGS = AUTHORING / "data" / "ui-flags.json"  # the developer's flags on UI strings in /gallery (plan 100)
 REGIONAL_CATEGORIES = AUTHORING / "data" / "regional-categories.json"  # general list for qgen taxonomy (decision 213)
 AXES_FILE = AUTHORING / "data" / "question-axes.json"  # question styles as axes (D-37)
@@ -30,7 +36,12 @@ PROMPTS = AUTHORING / "tools" / "prompts"
 REPORTS = AUTHORING / "reports"
 DIST = AUTHORING / "ui" / "dist"
 WORK = Path(os.environ.get("TRIVIA_WORK") or REPO / "work")  # gitignored pipeline work files
-DEMO_WORK = WORK / "demo"  # qgen demo --propose's proposal (plan 174)
+DEMO_WORK = WORK / "demo"  # qgen demo --propose's proposal (plan 174); another base bundle's in demo/<id>/
+
+
+def demo_work(bundle="base"):
+    return DEMO_WORK if bundle == "base" else DEMO_WORK / bundle
+
 GALLERY = WORK / "gallery"  # trivia-gallery's shots and manifest (plan 100)
 GALLERY_DEMO = WORK / "gallery-demo"  # the same for trivia-gallery --demo (plan 176)
 MUSIC_WORK = WORK / "music"  # trivia-music: catalogue, originals, stems, loops (plan 221)

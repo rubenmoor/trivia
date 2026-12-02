@@ -12,8 +12,9 @@
 // of theme.css loaded; a stored choice with several base bundles resolves to the first. A level type without a media question
 // in the pool is skipped with a note.
 // --demo (plan 177): the demo build (release/demo/linux-unpacked): the solo and Gamemaster games, the multiplayer sessions
-// of the built modes (BUILT_MODES) with --multiplayer; on the way the Start screen's demo line, one bundle tile and no pack,
-// no PLACEHOLDER in the visible text, every question in app/data/demo/pool.json.
+// of the built modes (BUILT_MODES) with --multiplayer; on the way the Start screen's demo line, the language's base bundle tiles
+// (decision 865: base, chinese-base; zh only chinese-base) and no pack, no PLACEHOLDER in the visible text, every question in
+// a demo pool (app/data/demo/pool*.json, demo/bundles/<id>/pool*.json).
 // --demo --matrix (plan 179, decision 347) instead: per single-player BUILT_MODES mode × age group (the build's age-groups.json) one
 // game on screen from Choice to a win at the last level, first card each level, Soplo, Bájale, Paso, Cambiazo and
 // Francotirador played on the way, then one to a loss (last card, a wrong answer); fresh HOME each; ✗ on a refused start
@@ -71,8 +72,10 @@ const TYPES = ["image", "audio", "video"]; // levels 1–3
 const PLAYER = "Smoke";
 
 // The demo's question list (--demo): every question on screen is one of these.
+const demoPools = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+  e.isDirectory() ? demoPools(path.join(dir, e.name)) : /^pool(\.[\w-]+)?\.json$/.test(e.name) ? [path.join(dir, e.name)] : []);
 const DEMO_IDS = DEMO
-  ? new Set(JSON.parse(readFileSync(path.join(REPO, "app", "data", "demo", "pool.json"), "utf8")).questions.map((q) => q.id))
+  ? new Set(demoPools(path.join(REPO, "app", "data", "demo")).flatMap((f) => JSON.parse(readFileSync(f, "utf8")).questions.map((q) => q.id)))
   : null;
 // What --trace writes: per scene the questions offered and shown, with their answer orders.
 const trace = [];
@@ -136,7 +139,8 @@ function bundle() {
 /** A bundle's pool file of `locale` in the build (as pool.ts poolFile): base's at the top, a pack's in bundles/<id>/. */
 function poolPath(locale, id) {
   const file = locale === "es" ? "pool.json" : `pool.${locale}.json`;
-  return path.join(DIR ?? BUILD, "resources", "data", DEMO ? "demo" : id === "base" ? "" : path.join("bundles", id), file);
+  const dir = id === "base" ? "" : path.join("bundles", id);
+  return path.join(DIR ?? BUILD, "resources", "data", DEMO ? path.join("demo", dir) : dir, file);
 }
 
 /** The question ids a game of `locale` may show: the base bundle's pool plus the add-on packs' (all on by default). */
@@ -376,7 +380,7 @@ async function enterPlayer() {
   await h.click('[data-focus-id="play"]');
 }
 
-/** Mode screens → age → the Bundles screen (packs show there; in the demo one tile, no pack) → Start: the bundles offered. */
+/** Mode screens → age → the Bundles screen (packs show there; in the demo the base bundles of the language, no pack) → Start: the bundles offered. */
 async function chooseSingle(mode) {
   at(`mode ${mode}`);
   await h.click('[data-focus-id="kind-single"]');
@@ -390,7 +394,8 @@ async function chooseSingle(mode) {
   await h.waitFor(visibleEl('[data-focus-id="start"]'), "bundles screen");
   const offered = await h.evaluate(`JSON.stringify([...document.querySelectorAll(".bundles [data-focus-id^='bundle-']")]
     .map((b) => b.dataset.focusId.slice(7)))`);
-  if (DEMO && offered !== '["base"]') throw new Error(`demo bundles offered: ${offered}, want base only`);
+  const want = JSON.stringify(bundleRows().filter((b) => b.kind === "base" && b.languages.includes(LANG) && existsSync(poolPath(LANG, b.id))).map((b) => b.id));
+  if (DEMO && offered !== want) throw new Error(`demo bundles offered: ${offered}, want ${want}`);
   await pickBase();
   await h.click('[data-focus-id="start"]');
   return offered;

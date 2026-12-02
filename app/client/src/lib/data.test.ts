@@ -42,7 +42,14 @@ async function load(locale: string, from = read) {
 test("available locales: zh-Hans by chinese-base's pool alone, zh-Hant (no pool) not", async () => {
   assert.equal(baseListsLocale(bundles, "zh-Hans"), false);
   assert.deepEqual(await poolLocales(LOCALES, bundles, has), ["es", "es-ES", "en", "de", "zh-Hans"]);
-  assert.deepEqual(await poolLocales(LOCALES, [], has, (l) => `demo/${poolFile(l)}`), ["es"], "demo: base's own list only");
+  assert.deepEqual(await poolLocales(LOCALES, [], has, (l) => `demo/${poolFile(l)}`), ["es"], "demo: no base bundle, no pool");
+});
+
+test("available locales in the demo: a base bundle's own demo pool offers its locale (decision 865)", async () => {
+  const demoFile = (l: string, b = "base") => `demo/${poolFile(l, b)}`;
+  const demo = new Set(["demo/pool.json", "demo/pool.en.json", demoFile("zh-Hans", "chinese-base"), demoFile("en", "chinese-base")]);
+  const base = bundles.filter((b) => b.kind === "base");
+  assert.deepEqual(await poolLocales(LOCALES, base, async (f) => demo.has(f), demoFile, demoFile), ["es", "en", "zh-Hans"]);
 });
 
 test("load: zh-Hans without base's pool loads chinese-base alone; bundlesFor gives only chinese-base", async () => {

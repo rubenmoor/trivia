@@ -281,15 +281,16 @@ const baseBundlesFor = (bundles: Bundle[], locale: string): Bundle[] =>
 export const baseListsLocale = (bundles: Bundle[], locale: string): boolean =>
   bundles.some((b) => b.id === "base" && b.languages.includes(locale));
 
-/** Locales of `locales` with questions (es always): base's pool file (`baseFile`), else the pool of one of our base
+/** Locales of `locales` with questions (es always): base's pool file (`baseFile`), else the pool (`packFile`) of one of our base
  * packs listing it (zh: chinese-base); `has`: whether a data file exists (lib/data.ts availableLocales). */
 export async function poolLocales(
   locales: readonly string[], bundles: Bundle[], has: (file: string) => Promise<boolean>, baseFile = poolFile,
+  packFile: (locale: string, bundle: string) => string = poolFile,
 ): Promise<string[]> {
   const found = await Promise.all(locales.map(async (l) => {
     if (l === "es" || (await has(baseFile(l)))) return true;
     const packs = baseBundlesFor(bundles, l).filter((b) => b.id !== "base");
-    return (await Promise.all(packs.map((b) => has(poolFile(l, b.id))))).some(Boolean);
+    return (await Promise.all(packs.map((b) => has(packFile(l, b.id))))).some(Boolean);
   }));
   return locales.filter((_, i) => found[i]);
 }

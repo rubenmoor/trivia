@@ -39,30 +39,41 @@ def split(entries, locale="es"):
     return {layout.POOL_FILE(locale, b): pool_text(es) for b, es in by.items()}
 
 
-def demo_ids():
-    """The demo list's ids, or None without a list (decision 339)."""
-    if not layout.DEMO_LIST.exists():
+def base_bundles():
+    """[{id, languages}] of our base bundles (kind base) in bundles.json order: the demo ships each (decision 865)."""
+    return [b for b in json.loads(layout.BUNDLES.read_text(encoding="utf-8"))["bundles"] if b["kind"] == "base"]
+
+
+def demo_ids(bundle="base"):
+    """A base bundle's demo list ids, or None without a list (decisions 339, 865)."""
+    path = layout.demo_list(bundle)
+    if not path.exists():
         return None
-    return json.loads(layout.DEMO_LIST.read_text(encoding="utf-8")).get("ids") or []
+    return json.loads(path.read_text(encoding="utf-8")).get("ids") or []
 
 
 def demo_exports(pool):
-    """{path: text}: app/data/demo/pool[.<locale>].json, base's entries of the listed ids unchanged, in base's
-    languages only; {} without a list."""
+    """{path: text}: the demo's pools, each listed base bundle's entries of its list unchanged (base: app/data/demo/pool[.<locale>].json,
+    another: demo/bundles/<id>/); base's file also exists, empty, in a locale only another listed bundle offers
+    (as split() does); {} without a list."""
     import translations  # authoring/tools/translations.py (imports this module)
-    ids = demo_ids()
-    if ids is None:
-        return {}
-    want = set(ids)
-    langs = next(b["languages"] for b in json.loads(layout.BUNDLES.read_text(encoding="utf-8"))["bundles"] if b["id"] == "base")
-    return {layout.DEMO_POOL(l): pool_text([e for e in translations.play_entries(l, pool)
-                                            if e["id"] in want and e["bundle"] == "base"])
-            for l in translations.LOCALES if l in langs and translations.exported(l, pool)}
+    listed = {b["id"]: (b["languages"], set(ids)) for b in base_bundles() if (ids := demo_ids(b["id"])) is not None}
+    out = {}
+    for l in translations.LOCALES:
+        if not translations.exported(l, pool):
+            continue
+        entries = translations.play_entries(l, pool)
+        for bundle, (langs, want) in listed.items():
+            if l in langs:
+                out[layout.DEMO_POOL(l, bundle)] = pool_text([e for e in entries if e["id"] in want and e["bundle"] == bundle])
+        if listed and layout.DEMO_POOL(l) not in out and any(l in langs for langs, _ in listed.values()):
+            out[layout.DEMO_POOL(l)] = pool_text([])
+    return out
 
 
 def stale_demo(texts):
     """Demo pool files that exist but aren't in texts."""
-    return [p for p in layout.DEMO_DATA.glob("pool*.json") if p not in texts]
+    return [p for p in [*layout.DEMO_DATA.glob("pool*.json"), *layout.DEMO_DATA.glob("bundles/*/pool*.json")] if p not in texts]
 
 
 def stale_packs(texts, locale=None):
@@ -90,5 +101,6 @@ def write(pool):
             atomic.write_text(path, text)
         for p in stale_demo(demo):
             p.unlink()
-        if not demo and layout.DEMO_DATA.is_dir() and not any(layout.DEMO_DATA.iterdir()):
-            layout.DEMO_DATA.rmdir()
+        for d in [*layout.DEMO_DATA.glob("bundles/*"), layout.DEMO_DATA / "bundles", layout.DEMO_DATA]:
+            if d.is_dir() and not any(d.iterdir()):
+                d.rmdir()

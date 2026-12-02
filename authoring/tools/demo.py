@@ -16,13 +16,16 @@ import engine  # authoring/tools/engine.py
 import media  # authoring/tools/media.py: licence_of
 import media_cache  # authoring/tools/media_cache.py: cache_path
 import translations  # authoring/tools/translations.py
-from layout import AUTHORING, BUNDLES, DEMO_LIST, DEMO_WORK, REPO, SOURCE_POOL, SPOT_CHECKS
+from layout import AUTHORING, BUNDLES, REPO, SOURCE_POOL, SPOT_CHECKS, demo_list, demo_work
 
 SCRIPT = AUTHORING / "tools" / "demo.ts"
 MAX_SEATS = 5  # milestone 16: 4 pads + keyboard and mouse
 
-# the demo's locales: those base lists (chinese-base's zh joins with plan 60 part 12)
-LOCALES = next(b["languages"] for b in json.loads(BUNDLES.read_text())["bundles"] if b["id"] == "base")
+
+
+def locales_of(bundle):
+    """The demo's locales of a base bundle: its languages (decision 865: base, chinese-base)."""
+    return next(b["languages"] for b in json.loads(BUNDLES.read_text())["bundles"] if b["id"] == bundle)
 
 
 def load(path, default=None):
@@ -44,20 +47,21 @@ def shippable(q):
             and all(v["verdict"] != "replace" for v in media.licence_of(q).values()))
 
 
-def candidates(pool=None):
+def candidates(pool=None, bundle="base"):
     """([{id, subcategory, category, media, full, difficulty {locale: d}, missing [locales]}], shares) in source order;
-    shares over the approved base pool: per category, audio + video."""
+    shares over the bundle's approved pool: per category, audio + video."""
     pool = pool or load(SOURCE_POOL)["questions"]
-    cat_of = {s: c["slug"] for c in categories.load("base") for s in c["subcategories"]}
-    by_locale = {l: {t["id"]: t for t in translations.load(l)["questions"]} for l in LOCALES}
+    locales = locales_of(bundle)
+    cat_of = {s: c["slug"] for c in categories.load(bundle) for s in c["subcategories"]}
+    by_locale = {l: {t["id"]: t for t in translations.load(l)["questions"]} for l in locales}
     down = turned_down()
-    base = [q for q in pool if (q.get("bundle") or "base") == "base" and q["status"] == "approved"]
+    base = [q for q in pool if (q.get("bundle") or "base") == bundle and q["status"] == "approved"]
     out = []
     for q in base:
         if not translations.translatable(q) or q["id"] in down[None] or not shippable(q):
             continue
         diff, missing = {}, []
-        for l in LOCALES:
+        for l in locales:
             t = by_locale[l].get(q["id"])
             if translations.source_locale(q) == l:
                 diff[l] = q["difficulty"]
@@ -74,24 +78,24 @@ def candidates(pool=None):
     return out, shares
 
 
-def run(cmd, cands, shares, **opts):
-    return engine.node(SCRIPT, {"cmd": cmd, "candidates": cands, "locales": list(LOCALES), "shares": shares,
-                                **opts})
+def run(cmd, cands, shares, bundle="base", **opts):
+    return engine.node(SCRIPT, {"cmd": cmd, "bundle": bundle, "candidates": cands, "locales": list(locales_of(bundle)),
+                                "shares": shares, **opts})
 
 
 def mark(ok):
     return "pass" if ok else "**fail**"
 
 
-def rows_md(rows):
+def rows_md(rows, locales):
     """Configuration × locale: engine check (cards) and with the reserve."""
     by = defaultdict(dict)
     for r in rows:
         by[r["config"]][r["locale"]] = r
-    out = ["| configuration | " + " | ".join(LOCALES) + " |", "|---|" + "---|" * len(LOCALES)]
+    out = ["| configuration | " + " | ".join(locales) + " |", "|---|" + "---|" * len(locales)]
     for config, per in by.items():
         cells = [f"{mark(r['engine'])} / {mark(r['reserve'])}" + (f" ({r['reserve_short']} short)" if r["reserve_short"] else "")
-                 for r in (per[l] for l in LOCALES)]
+                 for r in (per[l] for l in locales)]
         out.append(f"| {config} | " + " | ".join(cells) + " |")
     return out
 
@@ -106,8 +110,8 @@ def sizes_md(rows, cands):
     return out
 
 
-def spread_md(res, shares, cands):
-    """Difficulty (es) vs. the age groups' level_weights, categories vs. the pool's shares, subcategories, media."""
+def spread_md(res, shares, cands, locale):
+    """Difficulty (first locale) vs. the age groups' level_weights, categories vs. the pool's shares, subcategories, media."""
     by_id = {c["id"]: c for c in cands}
     lst = [by_id[i] for i in res["ids"]]
     n = len(lst) or 1
@@ -116,8 +120,8 @@ def spread_md(res, shares, cands):
         total = sum(w.values())
         for d, x in w.items():
             weights[int(d)] += x / total / len(res["groups"])
-    diff = Counter(c["difficulty"]["es"] for c in lst)
-    out = ["### Difficulty (es)", "", "| difficulty | listed | target |", "|---|---|---|"]
+    diff = Counter(c["difficulty"][locale] for c in lst)
+    out = [f"### Difficulty ({locale})", "", "| difficulty | listed | target |", "|---|---|---|"]
     out += [f"| {d} | {diff[d]} | {weights[d] * n:.0f} |" for d in sorted(set(diff) | set(weights))]
     cats = Counter(c["category"] for c in lst)
     out += ["", "### Categories", "", "| category | listed | target |", "|---|---|---|"]
@@ -131,9 +135,11 @@ def spread_md(res, shares, cands):
     return out
 
 
-def propose(seats):
-    cands, shares = candidates()
-    res = run("propose", cands, shares, seats=seats)
+def propose(seats, bundle="base"):
+    cands, shares = candidates(bundle=bundle)
+    res = run("propose", cands, shares, bundle, seats=seats)
+    DEMO_WORK = demo_work(bundle)
+    locales = locales_of(bundle)
     by_id = {c["id"]: c for c in cands}
     DEMO_WORK.mkdir(parents=True, exist_ok=True)
     proposal = {"version": 1, "seats": seats, "ids": res["ids"],
@@ -145,15 +151,15 @@ def propose(seats):
         for l in by_id[i]["missing"]:
             pending[l].append(i)
     rv = res["reserve"]
-    md = [f"# Demo list proposal: {res['size']} questions, up to {seats} seat(s)", "",
+    md = [f"# Demo list proposal ({bundle}): {res['size']} questions, up to {seats} seat(s)", "",
           f"{res['full']} full, {res['pending']} pending (missing translations). Binding configuration: {res['binding'] or '–'}.",
           f"Unmet (not enough candidates): {', '.join(res['unmet']) or 'none'}.", "",
           f"Reserve: {rv['cards']} cards + R = {rv['r']} at one level (jokers, «Cambiar pregunta»); timed: R = 0, "
           f"sudden death {rv['sudden_death_rounds']} rounds of every seat at the last level.", "",
-          "## Configurations", "", "Engine check (cards) / with the reserve, per locale.", "", *rows_md(res["rows"]), "",
+          "## Configurations", "", "Engine check (cards) / with the reserve, per locale.", "", *rows_md(res["rows"], locales), "",
           "## «Bájale»", "", "Listed questions with an easier one of their subcategory in the list: "
           + ", ".join(f"{l} {100 * s:.0f} %" for l, s in res["easier"].items()) + ".", "",
-          "## Spread", "", *spread_md(res, shares, cands), "",
+          "## Spread", "", *spread_md(res, shares, cands, locales[0]), "",
           "## Pending translations", ""]
     md += [f"- {l}: {len(ids)}: {', '.join(ids)}" for l, ids in pending.items()] or ["- none"]
     md += ["", "## Added per configuration", ""] + [f"- {k}: {v}" for k, v in sorted(res["added"].items(), key=lambda x: -x[1])]
@@ -163,14 +169,14 @@ def propose(seats):
     return 0 if not res["unmet"] else 1
 
 
-def problems(doc, pool=None):
+def problems(doc, pool=None, bundle="base"):
     """(errors, warnings, report lines) for a list: ids that aren't candidates (error); pending ones, failing configurations (warnings until the list is complete, decision 394)."""
-    cands, shares = candidates(pool)
+    cands, shares = candidates(pool, bundle)
     known = {c["id"]: c for c in cands}
     gone = [i for i in doc["ids"] if i not in known]
     pending = [i for i in doc["ids"] if i in known and not known[i]["full"]]
     seats = doc.get("seats") or 1
-    res = run("check", cands, shares, seats=seats, ids=doc["ids"])
+    res = run("check", cands, shares, bundle, seats=seats, ids=doc["ids"])
     failing = [r for r in res["rows"] if not r["reserve"]]
     errors, warnings, lines = [], [], [f"{res['size']} listed candidate(s), {len(pending)} pending, up to {seats} seat(s)"]
     if gone:
@@ -182,13 +188,13 @@ def problems(doc, pool=None):
     return errors, warnings, lines
 
 
-def check(path):
+def check(path, bundle="base"):
     """Exit 1 when an id is no candidate any more; failing configurations and pending ids only warn (decision 394)."""
     doc = load(path)
     if doc is None:
         print(f"{path}: no demo list")
         return 1
-    errors, warnings, lines = problems(doc)
+    errors, warnings, lines = problems(doc, None, bundle)
     print(f"{path}: {lines[0]}")
     for m in [*errors, *warnings]:
         print(m)
@@ -196,19 +202,21 @@ def check(path):
     return 1 if errors else 0
 
 
-def replace():
+def replace(bundle="base"):
     """Propose the nearest full candidate for every listed id that is no candidate any more (decision 339): same
     subcategory first, nearest difficulty, same media kind, the check still passing. Writes work/demo/replacement.{json,md};
     the developer approves, then its ids become demo.json's."""
+    DEMO_WORK, DEMO_LIST = demo_work(bundle), demo_list(bundle)
     doc = load(DEMO_LIST)
     if doc is None:
         print(f"{DEMO_LIST}: no demo list")
         return 1
     pool = load(SOURCE_POOL)["questions"]
-    cands, shares = candidates(pool)
+    cands, shares = candidates(pool, bundle)
     known = {c["id"]: c for c in cands}
     src = {q["id"]: q for q in pool}
     seats = doc.get("seats") or 1
+    first = locales_of(bundle)[0]
     ids = list(doc["ids"])
     gone = [i for i in ids if i not in known]
     taken, swaps, left = set(ids), {}, []
@@ -217,11 +225,11 @@ def replace():
         if q is None:
             left.append(old)
             continue
-        key = lambda c: (c["subcategory"] != q["subcategory"], abs(c["difficulty"]["es"] - q["difficulty"]),
+        key = lambda c: (c["subcategory"] != q["subcategory"], abs(c["difficulty"][first] - q["difficulty"]),
                          c["media"] != q["media"].get("type"), c["id"])
         for c in sorted((c for c in cands if c["full"] and c["id"] not in taken), key=key):
             trial = sorted({*ids, c["id"]} - {old})
-            if all(r["reserve"] for r in run("check", cands, shares, seats=seats, ids=trial)["rows"]):
+            if all(r["reserve"] for r in run("check", cands, shares, bundle, seats=seats, ids=trial)["rows"]):
                 swaps[old] = c["id"]
                 taken.add(c["id"])
                 ids = trial
@@ -233,7 +241,7 @@ def replace():
     (DEMO_WORK / "replacement.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     md = [f"# Demo list replacements: {len(swaps)} of {len(gone)}", "",
           *[f"- {o} ({src[o]['subcategory']}, d{src[o]['difficulty']}) → {n} ({known[n]['subcategory']}, "
-            f"d{known[n]['difficulty']['es']}, {known[n]['media'] or 'no media'})" for o, n in swaps.items() if o in src],
+            f"d{known[n]['difficulty'][first]}, {known[n]['media'] or 'no media'})" for o, n in swaps.items() if o in src],
           *[f"- {i}: no replacement" for i in left]]
     (DEMO_WORK / "replacement.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
@@ -241,18 +249,19 @@ def replace():
     return 1 if left else 0
 
 
-def sizes():
-    cands, shares = candidates()
-    rows = run("sizes", cands, shares, max_seats=MAX_SEATS)
+def sizes(bundle="base"):
+    cands, shares = candidates(bundle=bundle)
+    rows = run("sizes", cands, shares, bundle, max_seats=MAX_SEATS)
     print("\n".join(sizes_md(rows, cands)))
     return 0
 
 
 def main(args):
+    bundle = args.bundle
     if args.sizes:
-        sys.exit(sizes())
+        sys.exit(sizes(bundle))
     if args.replace:
-        sys.exit(replace())
+        sys.exit(replace(bundle))
     if args.propose:
-        sys.exit(propose(args.seats))
-    sys.exit(check(Path(args.check) if args.check else DEMO_LIST))
+        sys.exit(propose(args.seats, bundle))
+    sys.exit(check(Path(args.check) if args.check else demo_list(bundle), bundle))

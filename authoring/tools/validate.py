@@ -155,21 +155,26 @@ def copy_problems(questions):
 
 
 def demo_problems(data):
-    """(errors, warnings) for the demo list (decision 339) and its pools; none without a list."""
+    """(errors, warnings) for the demo lists (decisions 339, 865: one per base bundle) and the demo pools; none without a list."""
     texts = pool_export.demo_exports(data)
-    if not layout.DEMO_LIST.exists():
-        return [f"{p.relative_to(ROOT)}: no {layout.DEMO_LIST.relative_to(ROOT)}; delete it" for p in pool_export.stale_demo(texts)], []
-    doc = load_json(layout.DEMO_LIST)
-    rel = layout.DEMO_LIST.relative_to(ROOT)
-    by_id = {q["id"]: q for q in data["questions"]}
-    errors = [f"{rel}: {i} is not in the pool" for i in doc["ids"] if i not in by_id]
-    errors += [f"{rel}: {i} is not a base question" for i in doc["ids"] if i in by_id and (by_id[i].get("bundle") or "base") != "base"]
-    if not errors:
-        e, w, _ = demo.problems(doc, data["questions"])
-        errors += [f"{rel}: {m}" for m in e]
-        warnings = [f"{rel}: {m}" for m in w]
-    else:
-        warnings = []
+    errors, warnings = [], []
+    for bundle in [b["id"] for b in pool_export.base_bundles()]:
+        path = layout.demo_list(bundle)
+        if not path.exists():
+            continue
+        doc = load_json(path)
+        rel = path.relative_to(ROOT)
+        by_id = {q["id"]: q for q in data["questions"]}
+        errs = [f"{rel}: {i} is not in the pool" for i in doc["ids"] if i not in by_id]
+        errs += [f"{rel}: {i} is not a {bundle} question" for i in doc["ids"] if i in by_id and (by_id[i].get("bundle") or "base") != bundle]
+        if not errs:
+            e, w, _ = demo.problems(doc, data["questions"], bundle)
+            errs += [f"{rel}: {m}" for m in e]
+            warnings += [f"{rel}: {m}" for m in w]
+        errors += errs
+    if not texts:
+        errors += [f"{p.relative_to(ROOT)}: no demo list; delete it" for p in pool_export.stale_demo(texts)]
+        return errors, warnings
     for path, text in texts.items():
         if (path.read_text(encoding="utf-8") if path.exists() else None) != text:
             errors.append(f"{path.relative_to(ROOT)} is not the current export of the demo list: run `qgen export`")

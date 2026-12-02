@@ -32,6 +32,8 @@ interface Cand {
 }
 interface Input {
   cmd: "sizes" | "propose" | "check";
+  /** The base bundle listed (decision 865). */
+  bundle: string;
   candidates: Cand[];
   locales: string[];
   /** Approved base pool: share per category, audio + video share. */
@@ -51,13 +53,16 @@ const save = emptySave();
 const byId = (a: { id: string }, b: { id: string }) => a.id.localeCompare(b.id, "en", { numeric: true });
 const isAV = (c: Cand) => c.media === "audio" || c.media === "video";
 
+// Set in main from the input.
+let bundle = "base";
+
 const dataFor = (list: Cand[], locale: string): EngineData =>
   engineData(list.map((c) => ({
-    id: c.id, status: "approved", difficulty: c.difficulty[locale], subcategory: c.subcategory, bundle: "base", media: { type: c.media },
-  }) as unknown as PoolQuestion), [], bundles, groups, "es");
+    id: c.id, status: "approved", difficulty: c.difficulty[locale], subcategory: c.subcategory, bundle, media: { type: c.media },
+  }) as unknown as PoolQuestion), [], bundles, groups, locale);
 
 const choiceOf = (data: EngineData, group: string, media: boolean): Choice =>
-  resolveChoice(data, { age_group: group, bundles: ["base"], video: media, audio: media });
+  resolveChoice(data, { age_group: group, bundles: [bundle], video: media, audio: media });
 
 function name(c: Config): string {
   const what = c.kind === "game" ? `solo / gamemaster / rr-coop, ${c.groups[0]}`
@@ -269,6 +274,7 @@ function summary(p: Picker, seats: number) {
 
 function main(): unknown {
   const input = JSON.parse(readFileSync(0, "utf8")) as Input;
+  bundle = input.bundle;
   const meta = {
     reserve: { cards: selection.PER_LEVEL, r: selection.PER_LEVEL + RESERVE_EXTRA, sudden_death_rounds: LIVES },
     groups: Object.fromEntries(groups.map((g) => [g.id, g.level_weights])),

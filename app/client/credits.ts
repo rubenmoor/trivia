@@ -1,5 +1,5 @@
 // Build-time credits (PUB-5, plan 47): credits.json for the Credits screen, CREDITS.md shipped in dist/.
-import { existsSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, globSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
 import { demo } from "./devserver.ts";
@@ -9,8 +9,10 @@ import type { Credits, CreditKind as Kind, AssetCredit, MediaCredit } from "./sr
 const client = fileURLToPath(new URL(".", import.meta.url));
 const repo = `${client}../../`;
 const dataDir = `${client}../data/`;
-/** Pool files with shipped media (poolFiles.ts); the demo build's the demo's, every locale (it ships their media, decision 342). */
-const pools = (): string[] => demo ? readdirSync(`${dataDir}demo`).filter((f) => /^pool(\.[\w-]+)?\.json$/.test(f)).map((f) => `${dataDir}demo/${f}`) : poolFiles(dataDir);
+/** Pool files with shipped media (poolFiles.ts); the demo build's the demo's, every locale and base bundle (it ships their media, decisions 342, 865). */
+const pools = (): string[] => demo
+  ? globSync("**/pool*.json", { cwd: `${dataDir}demo`, exclude: [] }).filter((f) => /(^|[\\/])pool(\.[\w-]+)?\.json$/.test(f)).sort().map((f) => `${dataDir}demo/${f}`)
+  : poolFiles(dataDir);
 
 const KINDS: Kind[] = ["image", "audio", "video", "background"];
 // Same file rules as authoring/steam/credits_check.mjs.

@@ -21,7 +21,7 @@ export function stageUrls(DATA, demo = false) {
   const baseMedia = new Map(); // base pack id → its shipped names
   if (demo) {
     const dir = path.join(DATA, "demo");
-    for (const f of readdirSync(dir).filter((f) => /^pool(\.[\w-]+)?\.json$/.test(f))) for (const u of read(path.join(dir, f))) urls.add(u);
+    for (const f of readdirSync(dir, { recursive: true }).filter((f) => /(^|[\\/])pool(\.[\w-]+)?\.json$/.test(f))) for (const u of read(path.join(dir, f))) urls.add(u); // demo/ and demo/bundles/<base pack>/ (decision 865)
     return { urls, packMedia, baseMedia, shipsPool };
   }
   const dirs = readdirSync(path.join(DATA, "bundles")).filter((b) => statSync(path.join(DATA, "bundles", b), { throwIfNoEntry: false })?.isDirectory());

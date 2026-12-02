@@ -7,8 +7,8 @@
 // Excerpt questions (decision 644): the build's pools point at `<url>#t=start,end`, one cut file per window; the media is cut to it.
 // Encodes run under nice 19, TRIVIA_MEDIA_JOBS workers (default half the cores) with 2 ffmpeg threads each (task 2284).
 // --check: no encoding; build/media against the pools and media-budget.json, exit 1 on ✗.
-// --demo (or TRIVIA_DEMO=1, as the dist:*:demo scripts set it; decision 342): only app/data/demo/ pools (all locales) → build/media-demo/,
-// no packs, no pack-media.json; budget `demo.content`. Also build/data-demo/: app/data/ without bundles/ and the full pools, with demo/.
+// --demo (or TRIVIA_DEMO=1, as the dist:*:demo scripts set it; decision 342): only app/data/demo/ pools (all locales, both base bundles, decision 865) → build/media-demo/,
+// no packs, no pack-media.json; budget `demo.content`. Also build/data-demo/: app/data/ without the full pools, with demo/ and the base packs' categories and names.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFileSync, cpSync, linkSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -146,7 +146,7 @@ if (check) {
   console.log(`${audioMb > budget.audio ? "✗" : "✓"} audio: ${audio.length} files, ${audioMb.toFixed(1)} MB of ${budget.audio} MB`);
   if (audioMb > budget.audio) fails.push(`audio over budget: ${audioMb.toFixed(1)} > ${budget.audio} MB`);
   const fontDir = path.join(REPO, "app", "client", "public", "fonts");
-  const zhFonts = demo ? [] : readdirSync(fontDir).filter((f) => /^zh-.*\.woff2$/.test(f)); // the demo ships none without a zh pool (credits.ts)
+  const zhFonts = readdirSync(fontDir).filter((f) => /^zh-.*\.woff2$/.test(f));
   const fontMb = zhFonts.reduce((n, f) => n + statSync(path.join(fontDir, f)).size, 0) / MB;
   console.log(`${fontMb > budget.fonts ? "✗" : "✓"} zh fonts: ${zhFonts.length} files, ${fontMb.toFixed(1)} MB of ${budget.fonts} MB`);
   if (fontMb > budget.fonts) fails.push(`zh fonts over budget: ${fontMb.toFixed(1)} > ${budget.fonts} MB`);
@@ -169,7 +169,11 @@ if (demo) {
   mkdirSync(path.join(data, "demo"), { recursive: true });
   for (const f of readdirSync(DATA, { withFileTypes: true }))
     if (f.isFile() && !/^pool(\.[\w-]+)?\.json$/.test(f.name)) copyFileSync(path.join(DATA, f.name), path.join(data, f.name));
-  for (const f of readdirSync(path.join(DATA, "demo"))) copyFileSync(path.join(DATA, "demo", f), path.join(data, "demo", f));
+  cpSync(path.join(DATA, "demo"), path.join(data, "demo"), { recursive: true });
+  // the base bundles' own categories and names (no pools: the demo's are in demo/bundles/<id>/, decision 865)
+  const kinds = JSON.parse(readFileSync(path.join(DATA, "bundles.json"), "utf8")).bundles;
+  for (const b of kinds.filter((b) => b.kind === "base" && b.id !== "base"))
+    cpSync(path.join(DATA, "bundles", b.id), path.join(data, "bundles", b.id), { recursive: true, filter: (src) => !poolLocale(path.basename(src)) });
 }
 if (!demo) {
   // build/data/: app/data/ without the topic pools below the bar (the build's data dir)

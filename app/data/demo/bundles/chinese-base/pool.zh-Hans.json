@@ -1,0 +1,4753 @@
+{
+  "version": 1,
+  "hash": "0883511d",
+  "questions": [
+    {
+      "id": "q-21211",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "celebrations-around-the-world",
+      "bundle": "chinese-base",
+      "description": "整个星球都在坐旋转游乐设施，可谁也没买票。",
+      "question": "地球自己转一整圈，大约需要多长时间？",
+      "answer": "大约24小时",
+      "wrong_answers": [
+        "大约1小时",
+        "大约7天",
+        "大约365天"
+      ],
+      "hints": [
+        "地球转动时，一半是白天，另一半是黑夜。",
+        "转一整圈，你就过完一个早晨和一个夜晚。",
+        "正好是完整的一天那么长。"
+      ],
+      "fun_fact": "在赤道上，地球自转带着你以每小时约1670公里的速度移动，可你一点儿也感觉不到。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Clouds_at_Day-Night_Terminator_-_ISS_-_July_7%2C_2026_%2855400202099%29.jpg/3840px-Clouds_at_Day-Night_Terminator_-_ISS_-_July_7%2C_2026_%2855400202099%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AClouds_at_Day-Night_Terminator_-_ISS_-_July_7%2C_2026_%2855400202099%29.jpg",
+        "credit": "Kevin M. Gill · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Kevin M. Gill",
+        "author_url": "https://www.flickr.com/people/kevinmgill/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21215",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "world-cuisines",
+      "bundle": "chinese-base",
+      "description": "它看起来像黑纸，嚼起来也像纸一样脆，但千万别想着在上面写字。",
+      "question": "很多寿司卷外面裹着一层黑色薄片，日语叫“nori”。它是用什么做的？",
+      "answer": "海藻",
+      "wrong_answers": [
+        "香蕉叶",
+        "糯米纸",
+        "茶叶"
+      ],
+      "hints": [
+        "它来自一个到处是水的地方。",
+        "晒干之前，它是贴在岩石上生长的。",
+        "在沙滩边的浪花里，它会跟着波浪摇来摇去。"
+      ],
+      "fun_fact": "海苔片的做法很像造纸：把海藻切碎，摊成薄薄一层，再晾干。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Homemade_sushi_rolls%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHomemade_sushi_rolls%2C_2009.jpg",
+        "credit": "Stacy · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Stacy",
+        "author_url": "https://flickr.com/people/21001756@N06",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21217",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "countries",
+      "bundle": "chinese-base",
+      "description": "一个小到你打个喷嚏，边境那头都能听见的国家。",
+      "question": "世界上最小的国家是哪个？",
+      "answer": "梵蒂冈",
+      "wrong_answers": [
+        "摩纳哥",
+        "圣马力诺",
+        "列支敦士登"
+      ],
+      "hints": [
+        "它位于一座城市里面。",
+        "教皇住在那里。",
+        "它被罗马团团围住。"
+      ],
+      "fun_fact": "它的面积还不到0.5平方公里，比许多城市公园还小。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Russian_passport_with_stamps.jpg/3840px-Russian_passport_with_stamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARussian_passport_with_stamps.jpg",
+        "credit": "ChelizTolyattida · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "ChelizTolyattida",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:ChelizTolyattida&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21221",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "deserts",
+      "bundle": "chinese-base",
+      "description": "一个大到全世界的猫一起上也用不完的猫砂盆。",
+      "question": "世界上最大的热沙漠是哪一个？",
+      "answer": "撒哈拉沙漠",
+      "wrong_answers": [
+        "阿拉伯沙漠",
+        "卡拉哈里沙漠",
+        "阿塔卡马沙漠"
+      ],
+      "hints": [
+        "它在非洲。",
+        "它覆盖了这个大洲北部的一大片土地。",
+        "它的名字来自阿拉伯语，意思就是“沙漠”。"
+      ],
+      "fun_fact": "撒哈拉沙漠差不多和整个中国一样大；如果把寒冷的沙漠也算上，世界上最大的沙漠其实是南极洲。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Namib-Naukluft_Sand_Dunes_%282011%29.jpg/3840px-Namib-Naukluft_Sand_Dunes_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ANamib-Naukluft_Sand_Dunes_%282011%29.jpg",
+        "credit": "Yathin S Krishnappa · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Yathin S Krishnappa",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Yathin_sk",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21224",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "the-sea",
+      "bundle": "chinese-base",
+      "description": "一位从不巡回演出的歌手，因为她压根没有脚。",
+      "question": "“半人半马”的生物叫半人马，那么上半身是女子、下半身是鱼尾的传说生物叫什么？",
+      "answer": "美人鱼",
+      "wrong_answers": [
+        "小仙女",
+        "宁芙",
+        "美杜莎"
+      ],
+      "hints": [
+        "她住在海里，但她是传说中的生物。",
+        "在故事里，她用美妙的歌声吸引水手。",
+        "迪士尼动画里的爱丽儿就是其中之一。"
+      ],
+      "fun_fact": "哥伦布在加勒比海看到海牛时写道，他见到了美人鱼，只是她们没有画里那么漂亮！",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%C3%89douard_Adam_-_Steam_sailing_ship_Finsbury_in_a_stormy_sea_%281881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%C3%89douard_Adam_-_Steam_sailing_ship_Finsbury_in_a_stormy_sea_%281881%29.jpg",
+        "credit": "Édouard Adam · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Édouard Adam",
+        "author_url": "https://www.wikidata.org/wiki/Q3579712",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21227",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "natural-phenomena",
+      "bundle": "chinese-base",
+      "description": "太阳好像套上了一个大呼啦圈，准备出门去开派对。",
+      "question": "看照片：太阳周围有时会出现这样一圈光环，它叫什么？",
+      "answer": "日晕",
+      "wrong_answers": [
+        "日环食",
+        "南极光",
+        "绿闪"
+      ],
+      "hints": [
+        "天上有很高、很薄的云时，它就会出现。",
+        "它是由无数细小的冰晶折射阳光形成的。",
+        "有句天气老话说：它出现以后，到了三更天就会下雨。"
+      ],
+      "fun_fact": "形成光环的冰晶是六边形的，像一支小小的铅笔，所以这个光圈几乎总是一样大。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2024-03-01_-_Cirrostratus_-_halo_%2822_deg%29_centered_on_sun_-_DSN2151-1.jpg/3840px-2024-03-01_-_Cirrostratus_-_halo_%2822_deg%29_centered_on_sun_-_DSN2151-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2024-03-01_-_Cirrostratus_-_halo_%2822_deg%29_centered_on_sun_-_DSN2151-1.jpg",
+        "credit": "Franz van Duns · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Franz van Duns",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Franz_van_Duns",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21235",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "strange-creatures",
+      "bundle": "chinese-base",
+      "description": "亚马孙渔民打到它，全村的晚饭就都有着落了。",
+      "question": "看照片：这种生活在亚马孙河流里的鱼叫什么？",
+      "answer": "巨骨舌鱼",
+      "wrong_answers": [
+        "孔雀鲈",
+        "红尾鲶",
+        "淡水白鲳"
+      ],
+      "hints": [
+        "它是世界上最大的淡水鱼之一，身长可超过2米。",
+        "它要像游泳的人一样浮到水面换气呼吸。",
+        "在巴西，它被叫作 pirarucu，意思是“红鱼”，因为它的尾巴偏红。"
+      ],
+      "fun_fact": "巨骨舌鱼的舌头又硬又多骨，亚马孙的人曾经拿它当擦菜板用。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Arapaima_gigas_captivity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AArapaima_gigas_captivity.jpg",
+        "credit": "This illustration was made by Citron · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "This illustration was made by Citron\nYou must credit this : Citron / CC-BY-SA-3.0",
+        "author_url": "https://commons.wikimedia.org/wiki/File:Dialog-warning.svg",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21236",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "plants",
+      "bundle": "chinese-base",
+      "description": "亚马孙河上最受欢迎的漂浮舞池，青蛙进场从来不买票。",
+      "question": "看照片：这种生长在亚马孙河流和湖泊里的水生植物叫什么？",
+      "answer": "王莲",
+      "wrong_answers": [
+        "荷花",
+        "水葫芦",
+        "水白菜"
+      ],
+      "hints": [
+        "它圆圆的叶子边缘向上翻起，像一个烤盘。",
+        "叶子背面长满了刺，这样鱼就没法啃它。",
+        "它的学名取自19世纪一位英国君主的名字。"
+      ],
+      "fun_fact": "它的花第一晚开放时是白色的，到第二天晚上就变成了粉红色。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Victoria_amazonica_Leaves_-_Indian_Botanic_Garden_-_Howrah_2012-01-29_1697.JPG/3840px-Victoria_amazonica_Leaves_-_Indian_Botanic_Garden_-_Howrah_2012-01-29_1697.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AVictoria_amazonica_Leaves_-_Indian_Botanic_Garden_-_Howrah_2012-01-29_1697.JPG",
+        "credit": "Biswarup Ganguly · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Biswarup Ganguly",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Gangulybiswarup",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21237",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "mammals",
+      "bundle": "chinese-base",
+      "description": "一只把“多吃蔬菜”当成人生信条的熊。",
+      "question": "大熊猫主要吃什么？",
+      "answer": "竹子",
+      "wrong_answers": [
+        "鲜鱼",
+        "蜂蜜",
+        "香蕉"
+      ],
+      "hints": [
+        "它是一种植物。",
+        "它能长得很高，里面是空心的。",
+        "在亚洲，人们用它的茎搭脚手架，甚至做自行车。"
+      ],
+      "fun_fact": "大熊猫一天能花12个多小时吃东西。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zhangjiajie_%28223137313%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AZhangjiajie_%28223137313%29.jpeg",
+        "credit": "Hanlu Cao · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Hanlu Cao",
+        "author_url": "https://500px.com/hanluus",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21238",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "birds",
+      "bundle": "chinese-base",
+      "description": "这种鸟倒车的本事，比你爸停车时还厉害。",
+      "question": "哪种鸟能向后飞？",
+      "answer": "蜂鸟",
+      "wrong_answers": [
+        "老鹰",
+        "鹦鹉",
+        "猫头鹰"
+      ],
+      "hints": [
+        "它的个头非常小。",
+        "它每秒钟能扇动翅膀几十次。",
+        "它喜欢吸食花蜜。"
+      ],
+      "fun_fact": "蜂鸟的心跳每分钟可以超过1000次。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Heliconia_%28222385345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHeliconia_%28222385345%29.jpg",
+        "credit": "Photo by David J. Stang · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Photo by David J. Stang",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21239",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "reptiles",
+      "bundle": "chinese-base",
+      "description": "一个非常重要的决定，竟然没问过家里任何人。",
+      "question": "海龟宝宝孵出来是公是母，是由什么决定的？",
+      "answer": "沙子的温度",
+      "wrong_answers": [
+        "蛋的大小",
+        "月亮的圆缺",
+        "产蛋的先后"
+      ],
+      "hints": [
+        "跟海龟妈妈没关系：决定的时候，它早就回到海里了。",
+        "这跟蛋埋在哪里有关。",
+        "越暖和，孵出的雌海龟就越多。"
+      ],
+      "fun_fact": "科学家用一句顺口溜来记：暖沙出雌龟，凉沙出雄龟。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Loggerhead_sea_turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALoggerhead_sea_turtle.jpg",
+        "credit": "ukanda · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "ukanda",
+        "author_url": "https://www.flickr.com/people/99613680@N00",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21241",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "fish",
+      "bundle": "chinese-base",
+      "description": "这颗牙的主人需要一把超大的牙刷，外加一整盒备用牙。",
+      "question": "看这颗边缘像锯齿的巨大牙齿化石。它来自哪种动物？",
+      "answer": "鲨鱼",
+      "wrong_answers": [
+        "恐龙",
+        "鳄鱼",
+        "鲸鱼"
+      ],
+      "hints": [
+        "它的主人一辈子都在掉牙，又一直长出新牙。",
+        "它的主人没有硬骨，骨架全是软骨。",
+        "它是长着鳍的巨型海洋猎手，它活着的亲戚至今还在各大洋里捕猎。"
+      ],
+      "fun_fact": "一条鲨鱼一生可以换掉几千颗牙：备用牙一排排往前移，就像在传送带上一样。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Megalodon_shark_tooth_fossil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMegalodon_shark_tooth_fossil.jpg",
+        "credit": "WorldwrestlingfederationVKM · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "WorldwrestlingfederationVKM",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:WorldwrestlingfederationVKM&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21246",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "farm-animals",
+      "bundle": "chinese-base",
+      "description": "竖起耳朵听好：这只动物有一件特别重要的事要告诉你。",
+      "question": "听一听：这是哪种动物的叫声？",
+      "answer": "公鸡",
+      "wrong_answers": [
+        "小狗",
+        "奶牛",
+        "小猫"
+      ],
+      "hints": [
+        "它是一种鸟。",
+        "它住在农场里。",
+        "它每天一大早就放开嗓子大声叫。"
+      ],
+      "fun_fact": "公鸡并不是只在日出时打鸣，一天里什么时候它都可能叫！",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Rooster_crowing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARooster_crowing.ogg",
+        "credit": "Filo gèn' · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Filo gèn'",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Filo_g%C3%A8n%27",
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Derelict_farmhouse_at_Etherley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADerelict_farmhouse_at_Etherley.jpg",
+        "credit": "Riversiderouge · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Riversiderouge",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Riversiderouge&action=edit&redlink=1"
+      }
+    },
+    {
+      "id": "q-21252",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "maths",
+      "bundle": "chinese-base",
+      "description": "有的数喜欢热闹，这些数却出了名地难拆开。",
+      "question": "大于1、只能被1和它本身整除的整数叫什么？",
+      "answer": "质数",
+      "wrong_answers": [
+        "合数",
+        "完全数",
+        "有理数"
+      ],
+      "hints": [
+        "1不能加入这个俱乐部，2却可以。",
+        "7、13和17都是这种数。",
+        "2是这类数里唯一的偶数，其他都是奇数。"
+      ],
+      "fun_fact": "计算机用巨大的这种数来保护密码和秘密信息。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Closeup_of_Soda_Hall_abacus_%282%29.jpg/3840px-Closeup_of_Soda_Hall_abacus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACloseup_of_Soda_Hall_abacus_%282%29.jpg",
+        "credit": "D Coetzee · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "D Coetzee",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21256",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "famous-scientists",
+      "bundle": "chinese-base",
+      "description": "在它出现之前，外科医生穿着上周那件满是污渍的外套做手术。",
+      "question": "约瑟夫·李斯特在1867年推广了一种方法：用石炭酸防止伤口感染。它叫什么？",
+      "answer": "抗菌法",
+      "wrong_answers": [
+        "麻醉法",
+        "疫苗接种",
+        "巴氏灭菌法"
+      ],
+      "hints": [
+        "它和杀灭细菌有关。",
+        "你在伤口上涂酒精和碘伏，做的正是这件事。",
+        "它的英文名来自希腊语，意思是“对抗腐烂”。"
+      ],
+      "fun_fact": "李施德林漱口水就是为纪念约瑟夫·李斯特而命名的。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Antique_surgical_instruments%2C_AM_Epidauros%2C_091145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAntique_surgical_instruments%2C_AM_Epidauros%2C_091145.jpg",
+        "credit": "Zde · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Zde",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Zde",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21258",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "human-body",
+      "bundle": "chinese-base",
+      "description": "这道题闻起来可能很香，也可能很臭，就看刚才是谁脱了鞋。",
+      "question": "你用身体的哪个部位闻气味？",
+      "answer": "鼻子",
+      "wrong_answers": [
+        "耳朵",
+        "眼睛",
+        "手指"
+      ],
+      "hints": [
+        "它长在脸上。",
+        "它在正中间，眼睛和嘴巴之间。",
+        "感冒时它会堵住。"
+      ],
+      "fun_fact": "你的鼻子能分辨成千上万种不同的气味。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/DSC07729_Sommerblumenschau_Pavilion%2C_Flower_Gardens_Hirschstetten%2C_2025-07.jpg/3840px-DSC07729_Sommerblumenschau_Pavilion%2C_Flower_Gardens_Hirschstetten%2C_2025-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADSC07729_Sommerblumenschau_Pavilion%2C_Flower_Gardens_Hirschstetten%2C_2025-07.jpg",
+        "credit": "Aciarium · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Aciarium",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Aciarium",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21263",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "solar-system",
+      "bundle": "chinese-base",
+      "description": "你家最热的地方，在地下室下面几千公里处。",
+      "question": "地球的内核是一个由固态铁和镍组成的球。它大约有多热？",
+      "answer": "约5000摄氏度",
+      "wrong_answers": [
+        "约2000摄氏度",
+        "约500摄氏度",
+        "约5万摄氏度"
+      ],
+      "hints": [
+        "它比任何烤箱或火山熔岩都热得多。",
+        "这个温度足以熔化地表上的任何金属，只是巨大的压力让它保持固态。",
+        "它和太阳表面差不多热。"
+      ],
+      "fun_fact": "内核温度约5000摄氏度，和太阳表面差不多，但由于压力巨大，它仍然是固态的。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Iron-nickel_meteorite_%28GeoDIL_number_-_873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AIron-nickel_meteorite_%28GeoDIL_number_-_873%29.jpg",
+        "credit": "Darla Sondrol · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Darla Sondrol",
+        "author_url": "https://www.wikidata.org/wiki/Q126871368",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21266",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "inventions",
+      "bundle": "chinese-base",
+      "description": "这项发明一出现，蜡烛就开始担心自己要失业了。",
+      "question": "晚上，我们用哪项发明把家里照亮？",
+      "answer": "电灯",
+      "wrong_answers": [
+        "轮子",
+        "钟表",
+        "镜子"
+      ],
+      "hints": [
+        "它要用电。",
+        "它常装在天花板上，书桌上也有它。",
+        "托马斯·爱迪生改进了它，让它能用很久。"
+      ],
+      "fun_fact": "如今我们多用LED灯，它耗的电少得多。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Price_Building_illuminated_at_night_in_Quebec_City.jpg/3840px-Price_Building_illuminated_at_night_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APrice_Building_illuminated_at_night_in_Quebec_City.jpg",
+        "credit": "Wilfredor · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Wilfredor",
+        "author_url": "https://www.wikidata.org/wiki/Q115464159",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21271",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "cars",
+      "bundle": "chinese-base",
+      "description": "一匹从没吃过草，却能跑到每小时300多公里的马。",
+      "question": "看看这个车标：它是哪个汽车品牌？",
+      "answer": "法拉利",
+      "wrong_answers": [
+        "奔驰",
+        "丰田",
+        "雪佛兰"
+      ],
+      "hints": [
+        "这个品牌的跑车通常很红、速度很快。",
+        "它来自意大利，还参加一级方程式（F1）赛车。",
+        "它的创始人名叫恩佐，车标上有一匹黑色小马。"
+      ],
+      "fun_fact": "这匹小马原本画在一位意大利飞行员的飞机上，后来飞行员的母亲建议恩佐·法拉利用它来带来好运。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Alfa_Romeo_156_Ferrari_look_tuning_CARROZZERIA_SCANNALIATO_badge_2009-04-09_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAlfa_Romeo_156_Ferrari_look_tuning_CARROZZERIA_SCANNALIATO_badge_2009-04-09_A.jpg",
+        "credit": "Detectandpreserve · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Detectandpreserve",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21275",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "prehistory",
+      "bundle": "chinese-base",
+      "description": "史前的秘密配方：一种金属加上另一种金属，再用它给整整一个时代命名。",
+      "question": "青铜时代因青铜得名，青铜是铜和另一种金属混合而成的。是哪一种？",
+      "answer": "锡",
+      "wrong_answers": [
+        "铁",
+        "银",
+        "金"
+      ],
+      "hints": [
+        "它不是贵金属，没人用它做昂贵的首饰。",
+        "不会是铁，因为铁后来有了属于自己的时代。",
+        "它是一种柔软的灰色金属，常用来焊接电子线路。"
+      ],
+      "fun_fact": "青铜时代之后是铁器时代，因为冶铁需要比青铜高得多的炉温。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%28Toulouse%29_Mus%C3%A9e_Saint-Raymond_-_%C3%A9p%C3%A9e_en_bronze_inv.30090.jpg/3840px-%28Toulouse%29_Mus%C3%A9e_Saint-Raymond_-_%C3%A9p%C3%A9e_en_bronze_inv.30090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%28Toulouse%29_Mus%C3%A9e_Saint-Raymond_-_%C3%A9p%C3%A9e_en_bronze_inv.30090.jpg",
+        "credit": "Didier Descouens · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Didier Descouens",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Archaeodontosaurus",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21276",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "dinosaurs",
+      "bundle": "chinese-base",
+      "description": "这种动物你的房间装不下，你家装不下，连整个小区都装不下。",
+      "question": "哪种巨大的动物生活在几千万年前，后来消失了？",
+      "answer": "恐龙",
+      "wrong_answers": [
+        "龙",
+        "独角兽",
+        "大象"
+      ],
+      "hints": [
+        "如今我们只能在博物馆里看到它们的骨头。",
+        "其中最有名的一种是霸王龙。",
+        "它们的英文名原意是“可怕的蜥蜴”。"
+      ],
+      "fun_fact": "今天的鸟类就是恐龙的后代。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alsophila_sp._tree_ferns_-_Misamis_Oriental%2C_Philippines_02.jpg/3840px-Alsophila_sp._tree_ferns_-_Misamis_Oriental%2C_Philippines_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAlsophila_sp._tree_ferns_-_Misamis_Oriental%2C_Philippines_02.jpg",
+        "credit": "Obsidian Soul · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Obsidian Soul",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Obsidian_Soul",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21280",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "history",
+      "bundle": "chinese-base",
+      "description": "凉鞋、头盔，外加每天徒步30公里：史上最不轻松的度假计划。",
+      "question": "武士之于日本，正如……之于古罗马军队。",
+      "answer": "军团士兵",
+      "wrong_answers": [
+        "火枪手",
+        "重装步兵",
+        "维京战士"
+      ],
+      "hints": [
+        "他是一名步兵。",
+        "他们手持长方形大盾，排成紧密的队形作战。",
+        "他的称呼来自罗马军队里最大的作战单位，每支约有5000人。"
+      ],
+      "fun_fact": "一名罗马军团士兵要背约30千克的装备，其中还有一把铁锹，每晚扎营时都要用它挖壕沟。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Samurai_room_-_Snowshill_Manor_-_PXL_20250316_134130712.jpg/3840px-Samurai_room_-_Snowshill_Manor_-_PXL_20250316_134130712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASamurai_room_-_Snowshill_Manor_-_PXL_20250316_134130712.jpg",
+        "credit": "Tadeusz Hare · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tadeusz Hare",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Plasmium",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21290",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "disney-films",
+      "bundle": "chinese-base",
+      "description": "一个戴帽子的玩具，谁也别想抢他的位置。",
+      "question": "《玩具总动员》里的牛仔叫什么名字？",
+      "answer": "胡迪",
+      "wrong_answers": [
+        "巴斯光年",
+        "抱抱龙",
+        "安迪"
+      ],
+      "hints": [
+        "他戴着一顶帽子。",
+        "他背上有一根拉绳，一拉就会说话。",
+        "他最好的朋友是一位太空骑警。"
+      ],
+      "fun_fact": "《玩具总动员》（1995年）是第一部完全用电脑制作的长篇电影。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Toys_and_a_laptop_are_placed_on_a_white_shelf_in_a_childs_room.jpg/3840px-Toys_and_a_laptop_are_placed_on_a_white_shelf_in_a_childs_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AToys_and_a_laptop_are_placed_on_a_white_shelf_in_a_childs_room.jpg",
+        "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Shixart1985",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shixart1985",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21291",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "anime",
+      "bundle": "chinese-base",
+      "description": "集齐它们，比集齐一整套卡片还要难。",
+      "question": "在《龙珠》里，要集齐几颗龙珠才能召唤神龙并许愿？",
+      "answer": "7",
+      "wrong_answers": [
+        "5",
+        "9",
+        "3"
+      ],
+      "hints": [
+        "这是一个奇数。",
+        "比一只手的手指数还多。",
+        "和一个星期的天数一样。"
+      ],
+      "fun_fact": "孙悟空这个角色的原型，就是中国古典小说《西游记》里的美猴王孙悟空。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2008-02-19_Chinese_sculpture_of_dragon_in_Tainan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2008-02-19_Chinese_sculpture_of_dragon_in_Tainan.jpg",
+        "credit": "Pascal Terjan · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Pascal Terjan",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21292",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "cartoons",
+      "bundle": "chinese-base",
+      "description": "这只老鼠比全世界所有的猫加起来还要出名。",
+      "question": "世界上最有名的卡通老鼠是谁？",
+      "answer": "米老鼠",
+      "wrong_answers": [
+        "杰瑞",
+        "皮卡丘",
+        "精灵鼠小弟"
+      ],
+      "hints": [
+        "他有一对又大又圆的耳朵。",
+        "他穿着红色短裤。",
+        "他的女朋友头上戴着红色波点蝴蝶结。"
+      ],
+      "fun_fact": "米老鼠第一次登场是在1928年。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fireworks_over_Ponte_Vecchio.JPG/3840px-Fireworks_over_Ponte_Vecchio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AFireworks_over_Ponte_Vecchio.JPG",
+        "credit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Martin Falbisoner",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21295",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "film",
+      "bundle": "chinese-base",
+      "description": "魔法世界里最长寿的宠物，可不是因为吃得健康。",
+      "question": "在《哈利·波特与阿兹卡班的囚徒》里，小矮星彼得变成韦斯莱家的宠物鼠斑斑，躲了多少年？",
+      "answer": "12年",
+      "wrong_answers": [
+        "3年",
+        "7年",
+        "20年"
+      ],
+      "hints": [
+        "普通老鼠大约活3年，斑斑可活得久多了。",
+        "和小天狼星布莱克被关在阿兹卡班的时间一样长。",
+        "比10年多，但不到15年。"
+      ],
+      "fun_fact": "卢平是在活点地图上看到小矮星彼得的名字在移动，才知道他还活着。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fancy_rat_2.JPG/3840px-Fancy_rat_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AFancy_rat_2.JPG",
+        "credit": "Ectopistes666 · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Ectopistes666",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Ectopistes666&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21302",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "video-games",
+      "bundle": "chinese-base",
+      "description": "有家公司看到一个留胡子的水管工，心想：“这家伙要火。”",
+      "question": "马力欧是哪家日本公司创造的？",
+      "answer": "任天堂",
+      "wrong_answers": [
+        "索尼",
+        "世嘉",
+        "微软"
+      ],
+      "hints": [
+        "它的总部在日本京都。",
+        "它1889年起家时是做纸牌的。",
+        "它出了一款叫 Switch 的游戏机。"
+      ],
+      "fun_fact": "在马力欧的第一款游戏《大金刚》（1981年）里，他的名字叫“跳跳人”（Jumpman）。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/3840px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AYasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg",
+        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Basile Morin",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Basile_Morin",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21305",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "football",
+      "bundle": "chinese-base",
+      "description": "球场上唯一一个用手碰球从来不挨骂的人。",
+      "question": "在足球比赛中，哪个球员可以用手触球？",
+      "answer": "守门员",
+      "wrong_answers": [
+        "前锋",
+        "后卫",
+        "裁判"
+      ],
+      "hints": [
+        "他们戴着手套。",
+        "他们站在球门前。",
+        "他们的任务是不让对方进球。"
+      ],
+      "fun_fact": "1992年以前，队友把球回传给守门员时，守门员还可以用手接，现在已经不允许了。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/3840px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAdidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+        "credit": "Peter Glaser baraida · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Peter Glaser baraida",
+        "author_url": "https://unsplash.com/@baraida",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21313",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "summer-olympics",
+      "bundle": "chinese-base",
+      "description": "这些环谁也不会戴在手指上。",
+      "question": "奥林匹克旗上有几个环？",
+      "answer": "5",
+      "wrong_answers": [
+        "4",
+        "6",
+        "7"
+      ],
+      "hints": [
+        "比4个多。",
+        "它们代表各大洲，用体育连在一起。",
+        "和一只手的手指一样多。"
+      ],
+      "fun_fact": "用这几个环的颜色再加上白色的底色，几乎能拼出世界上任何一个国家的国旗。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Olympic_Flame_at_Utsunomiya%2C_Tokyo_2020.jpg/3840px-Olympic_Flame_at_Utsunomiya%2C_Tokyo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOlympic_Flame_at_Utsunomiya%2C_Tokyo_2020.jpg",
+        "credit": "Miyuki Meinaka · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Miyuki Meinaka",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Miyuki_Meinaka",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21314",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "winter-olympics",
+      "bundle": "chinese-base",
+      "description": "这项运动安静得连爷爷穿着拖鞋都能玩，可它照样能拿奥运奖牌。",
+      "question": "看照片：他们在进行哪项冬奥会运动？",
+      "answer": "冰壶",
+      "wrong_answers": [
+        "冰球",
+        "速度滑冰",
+        "花样滑冰"
+      ],
+      "hints": [
+        "这项运动几百年前起源于苏格兰。",
+        "运动员让一块沉重的石头在冰面上滑向由圆圈组成的目标。",
+        "队友在石头前方用刷子快速擦冰，引导它前进。"
+      ],
+      "fun_fact": "几乎所有奥运会比赛用的冰壶，都是用苏格兰一个叫艾尔萨克雷格的小岛上的花岗岩做的。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/12-01-20-yog-674.jpg/3840px-12-01-20-yog-674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A12-01-20-yog-674.jpg",
+        "credit": "Ralf Roletschek · CC BY-SA 3.0 at · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0 at",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "author": "Ralf Roletschek",
+        "author_url": "https://www.wikidata.org/wiki/Q15080600",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21316",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "colours",
+      "bundle": "chinese-base",
+      "description": "这道题专为手指画准备，顺便把沙发也涂得五颜六色。",
+      "question": "哪两种颜色混在一起能调出绿色？",
+      "answer": "蓝色和黄色",
+      "wrong_answers": [
+        "红色和白色",
+        "红色和蓝色",
+        "黑色和红色"
+      ],
+      "hints": [
+        "其中一种是天空的颜色。",
+        "另一种是太阳的颜色。",
+        "把大海的颜色和香蕉的颜色混在一起！"
+      ],
+      "fun_fact": "在电脑和手机屏幕上，红光和绿光混在一起，看起来竟然是黄色。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Art_tools_and_paint_palette_set_up_for_a_creative_session.jpg/3840px-Art_tools_and_paint_palette_set_up_for_a_creative_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AArt_tools_and_paint_palette_set_up_for_a_creative_session.jpg",
+        "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Shixart1985",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shixart1985",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21326",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "magic",
+      "bundle": "chinese-base",
+      "description": "一个难得不会以炒鸡蛋收场的厨房实验。",
+      "question": "往一杯水里加很多很多盐，搅匀后放进一个生鸡蛋，会发生什么？",
+      "answer": "鸡蛋浮在水面上",
+      "wrong_answers": [
+        "鸡蛋沉到杯底",
+        "蛋壳慢慢融化掉",
+        "鸡蛋里面被煮熟"
+      ],
+      "hints": [
+        "盐并没有消失：它让水变得更“重”（密度更大）。",
+        "在一杯不加盐的清水里，新鲜鸡蛋会沉到底……但盐会改变这一切。",
+        "死海里的游泳者也会这样，在那里几乎没人会沉下去。"
+      ],
+      "fun_fact": "死海的水特别咸，人不用费力就能浮起来，甚至可以躺在水面上看书。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Salt_Crystals.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASalt_Crystals.JPG",
+        "credit": "Mark Schellhase · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Mark Schellhase",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Mschel",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21331",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "product-design",
+      "bundle": "chinese-base",
+      "description": "发明登台演出前的一场彩排。",
+      "question": "它是一项发明的第一个试验模型，在批量生产前造出来，用来找出问题。它叫什么？",
+      "answer": "原型",
+      "wrong_answers": [
+        "专利",
+        "目录",
+        "库存"
+      ],
+      "hints": [
+        "新款汽车进展厅之前，都要先造一个。",
+        "莱特兄弟在成功飞上天之前，造过好几个。",
+        "工程师拿它做测试，改掉毛病，常常还要再造一个。"
+      ],
+      "fun_fact": "詹姆斯·戴森说，他做了5127个原型，才把无尘袋吸尘器做成功。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Workbench_and_tools_%28Unsplash%29.jpg/3840px-Workbench_and_tools_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWorkbench_and_tools_%28Unsplash%29.jpg",
+        "credit": "Jeff Sheldon ugmonk · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Jeff Sheldon ugmonk",
+        "author_url": "http://unsplash.com/@ugmonk",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21338",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "economy-and-stock-market",
+      "bundle": "chinese-base",
+      "description": "拥有大公司的一小块，却永远不用去开无聊的会。",
+      "question": "你买了一家著名运动鞋公司的股票，你就成了什么？",
+      "answer": "股东",
+      "wrong_answers": [
+        "放贷人",
+        "承包商",
+        "租客"
+      ],
+      "hints": [
+        "现在你拥有这家公司小小的一部分。",
+        "公司经营得好，你也可能跟着赚钱。",
+        "这个词的第一个字，就来自你买的东西。"
+      ],
+      "fun_fact": "1602年成立的荷兰东印度公司，被认为是第一家向公众发行股票的公司。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/New_York_Stock_Exchange_trading_floor_on_Wall_Street%2C_New_York%2C_New_York_LCCN2011634218.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ANew_York_Stock_Exchange_trading_floor_on_Wall_Street%2C_New_York%2C_New_York_LCCN2011634218.tif",
+        "credit": "Carol M. Highsmith · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Carol M. Highsmith",
+        "author_url": "https://en.wikipedia.org/wiki/en:Carol_M._Highsmith",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21340",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "world-religions",
+      "bundle": "chinese-base",
+      "description": "好几米长的布，却从来不用进衣柜。",
+      "question": "图中这种把长布一圈圈绕在头上做成的服饰叫什么？",
+      "answer": "缠头巾",
+      "wrong_answers": [
+        "印花方巾",
+        "贝雷帽",
+        "连衣帽"
+      ],
+      "hints": [
+        "它是戴在头上的。",
+        "在印度和中东很常见。",
+        "《一千零一夜》里的阿拉丁和许多人物都戴着它。"
+      ],
+      "fun_fact": "锡克教徒的缠头巾要用好几米长的布，而且每天都得重新缠一遍。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Head_of_a_Turkish_man_wearing_a_turban%2C_facing_left%2C_reputed_Wellcome_V0029770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHead_of_a_Turkish_man_wearing_a_turban%2C_facing_left%2C_reputed_Wellcome_V0029770.jpg",
+        "credit": "CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": null,
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21342",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "famous-logos",
+      "bundle": "chinese-base",
+      "description": "这身行头结实得连骑兵都拿它没辙。",
+      "question": "猜一猜：我1873年为加州矿工而生，身上有铜铆钉，标签上有两匹马想把我扯开。我是什么？",
+      "answer": "牛仔裤",
+      "wrong_answers": [
+        "皮靴",
+        "牛仔帽",
+        "皮夹克"
+      ],
+      "hints": [
+        "你把我穿在腿上。",
+        "我几乎总是用一种叫丹宁布的蓝色布料做成的。",
+        "我有口袋、拉链或纽扣，穿上后左右两条腿各进一边。"
+      ],
+      "fun_fact": "李维斯（Levi's）从1886年起就使用双马标志，炫耀它的牛仔裤连两匹马都扯不坏。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gold_panning_on_Jack_Wade_Creek_%2824785190007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGold_panning_on_Jack_Wade_Creek_%2824785190007%29.jpg",
+        "credit": "BLM Alaska · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "BLM Alaska",
+        "author_url": "https://www.flickr.com/people/blmalaska/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21347",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "vegetables",
+      "bundle": "chinese-base",
+      "description": "有一种蔬菜几百年前换了身新衣服，从此再也没换回来。",
+      "question": "一千多年前，亚洲人最早种的胡萝卜并不是橙色的。它们通常是什么颜色？",
+      "answer": "紫色",
+      "wrong_answers": [
+        "蓝色",
+        "绿色",
+        "粉色"
+      ],
+      "hints": [
+        "如今有些市场还会把这种颜色的胡萝卜当稀罕货来卖。",
+        "这是一种深颜色，和茄子皮很像。",
+        "把红色和蓝色的颜料混在一起，就能调出这种颜色。"
+      ],
+      "fun_fact": "橙色胡萝卜流行起来，要归功于大约400年前的荷兰农民。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Vegetable_garden_at_Eisenhower_National_Historic_Site._%28b23c07a7-6122-44cf-941c-34fc8116cbb8%29.jpg/3840px-Vegetable_garden_at_Eisenhower_National_Historic_Site._%28b23c07a7-6122-44cf-941c-34fc8116cbb8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AVegetable_garden_at_Eisenhower_National_Historic_Site._%28b23c07a7-6122-44cf-941c-34fc8116cbb8%29.jpg",
+        "credit": "Mary O'Neill · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Mary O'Neill",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21358",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "mountains",
+      "bundle": "chinese-base",
+      "description": "从阿拉斯加一路到智利南端，只有一座山峰能戴上这顶王冠。",
+      "question": "美洲最高的山是哪一座？",
+      "answer": "阿空加瓜山",
+      "wrong_answers": [
+        "钦博拉索山",
+        "迪纳利山",
+        "瓦斯卡兰山"
+      ],
+      "hints": [
+        "它位于安第斯山脉。",
+        "它在阿根廷境内，离智利边境很近。",
+        "它的中文名以“阿”字开头，海拔将近7000米。"
+      ],
+      "fun_fact": "阿空加瓜山虽然最高，但厄瓜多尔钦博拉索山的山顶才是地球上离地心最远的点，因为地球在赤道附近稍稍鼓了出来。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Condor_des_Andes_m%C3%A2le_adulte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACondor_des_Andes_m%C3%A2le_adulte.jpg",
+        "credit": "Hugo Pedel · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Hugo Pedel",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21377",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "fish",
+      "bundle": "chinese-base",
+      "description": "一条穿着条纹睡衣、日程却排得满满的鱼。",
+      "question": "看看这条带条纹的小观赏鱼。在鱼缸之外，它在全世界以什么出名？",
+      "answer": "用于研究基因和人类疾病",
+      "wrong_answers": [
+        "用于清除池塘里的藻类",
+        "用于制作廉价的鱼子酱",
+        "用作钓金枪鱼的鱼饵"
+      ],
+      "hints": [
+        "它的胚胎是透明的，能直接看到里面一点点发育。",
+        "它的心脏受损后，有一部分能重新长出来。",
+        "全世界成千上万的生物实验室都在养它。"
+      ],
+      "fun_fact": "会发光的观赏鱼 GloFish（荧光鱼），最初就是转入了水母或珊瑚基因的斑马鱼。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Danio_rerio_port.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADanio_rerio_port.jpg",
+        "credit": "Soulkeeper · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Soulkeeper",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Soulkeeper",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21386",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "science",
+      "bundle": "chinese-base",
+      "description": "你每天要做大约2万次，却几乎从来没注意过。",
+      "question": "我们必须吸入哪种气体才能活下去？",
+      "answer": "氧气",
+      "wrong_answers": [
+        "氮气",
+        "氦气",
+        "氢气"
+      ],
+      "hints": [
+        "植物会制造它。",
+        "没有它，火也烧不起来。",
+        "在医院里，呼吸困难的人会通过面罩吸入它。"
+      ],
+      "fun_fact": "你吸入的空气里只有约21%是氧气，大部分其实是氮气。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Scuba_diver_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AScuba_diver_in_silhouette.jpg",
+        "credit": "Clotho · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Clotho",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Clotho",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21395",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "brain-and-mind",
+      "bundle": "chinese-base",
+      "description": "身体里最重要的高速公路：没有红绿灯，只有满满的消息。",
+      "question": "我的名字叫脊髓，住在你的脊柱里，但我不是骨头。我是什么？",
+      "answer": "一束神经",
+      "wrong_answers": [
+        "一条长肌肉",
+        "一根大血管",
+        "一管脂肪"
+      ],
+      "hints": [
+        "我在大脑和身体之间传递消息。",
+        "如果我受伤了，身体的一些部位可能就不能动、没感觉了。",
+        "我和大脑是一个团队，一起指挥全身。"
+      ],
+      "fun_fact": "有些反射，比如碰到烫的东西马上缩手，是脊髓先处理的，那时大脑还不知道呢。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Human_Skeleton_Upper_Body_Posterior_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHuman_Skeleton_Upper_Body_Posterior_View.jpg",
+        "credit": "Andrewmeyerson · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Andrewmeyerson",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Andrewmeyerson",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21413",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "dinosaurs",
+      "bundle": "chinese-base",
+      "description": "整个街区一停电，再凶的恐龙也只能摸黑站着。",
+      "question": "这个剪影是哪种恐龙？",
+      "answer": "棘龙",
+      "wrong_answers": [
+        "异特龙",
+        "食肉牛龙",
+        "霸王龙"
+      ],
+      "hints": [
+        "它吃肉，常常待在水边。",
+        "它爱吃鱼，嘴巴又长又尖，有点像鳄鱼。",
+        "它背上有一面巨大的“帆”，由很长的棘刺撑起来。"
+      ],
+      "fun_fact": "科学家认为，棘龙是少数一生中很多时间都在水里捕鱼的恐龙之一。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Spinosaurus_stork_%282021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASpinosaurus_stork_%282021%29.png",
+        "credit": "Gallimimus wikipedista. · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Gallimimus wikipedista.",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Gallimimus_wikipedista.",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21421",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "musical-instruments",
+      "bundle": "chinese-base",
+      "description": "竖起耳朵仔细听，这声音听起来可高雅了。",
+      "question": "听一听：这是什么乐器在演奏？",
+      "answer": "小提琴",
+      "wrong_answers": [
+        "鼓",
+        "沙锤",
+        "小号"
+      ],
+      "hints": [
+        "它有弦。",
+        "要用弓来拉。",
+        "它架在肩膀上，夹在下巴下面。"
+      ],
+      "fun_fact": "传统的小提琴弓用的是马尾巴上的毛。",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/00_Jazz_Violin_Solo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A00_Jazz_Violin_Solo.ogg",
+        "credit": "VWD · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "VWD",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:VWD&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Metropolitan_Opera_House%2C_a_concert_by_pianist_Josef_Hofmann_-_NARA_541890_-_Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMetropolitan_Opera_House%2C_a_concert_by_pianist_Josef_Hofmann_-_NARA_541890_-_Edit.jpg",
+        "credit": "Unknown or not provided\n\nRetouched by Mmxx · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Unknown or not provided\n\nRetouched by Mmxx",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Mmxx"
+      }
+    },
+    {
+      "id": "q-21429",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "marvel-superheroes",
+      "bundle": "chinese-base",
+      "description": "这位老兄脾气实在太差，光是买衣服就花了一大笔钱。",
+      "question": "这是哪个漫威角色？他是一位科学家，一生气就会变成一个力大无穷的大块头怪物。",
+      "answer": "绿巨人",
+      "wrong_answers": [
+        "雷神",
+        "钢铁侠",
+        "美国队长"
+      ],
+      "hints": [
+        "他是复仇者联盟的一员。",
+        "他变身时上衣会撕得粉碎，裤子却几乎总能保住。",
+        "他平静的时候名叫布鲁斯·班纳。"
+      ],
+      "fun_fact": "在1962年的第一期漫画里，绿巨人其实是灰色的，后来因为印刷厂很难把灰色印好，才改成了绿色。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Equipment_and_glassware.jpg/3840px-Equipment_and_glassware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEquipment_and_glassware.jpg",
+        "credit": "Belikov Maxim · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Belikov Maxim",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:BelikovMaxim&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21434",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "video-games",
+      "bundle": "chinese-base",
+      "description": "一块永远吃不饱、毫无餐桌礼仪的粉色泡泡糖。",
+      "question": "这是哪个游戏角色？任天堂的一个粉色圆球，能把敌人吸进肚子，还能复制它们的能力。",
+      "answer": "卡比",
+      "wrong_answers": [
+        "胖丁",
+        "耀西",
+        "奇诺比奥"
+      ],
+      "hints": [
+        "它的第一款游戏1992年在 Game Boy 上推出。",
+        "除了吞敌人，它还能像气球一样鼓起来飞。",
+        "它住在一颗星星形状的星球——普普星的梦之国。"
+      ],
+      "fun_fact": "卡比第一款游戏在美国发售时，包装盒上的它被画成了白色，因为 Game Boy 显示不了彩色。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Xbox-360-Wireless-Controller-White.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AXbox-360-Wireless-Controller-White.jpg",
+        "credit": "Evan-Amos · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Evan-Amos",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Evan-Amos",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21444",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "swimming",
+      "bundle": "chinese-base",
+      "description": "妈妈刚喊完“别游太远！”，你已经游到泳池中间了。",
+      "question": "奥运会标准游泳池有多少米长？",
+      "answer": "50米",
+      "wrong_answers": [
+        "25米",
+        "100米",
+        "200米"
+      ],
+      "hints": [
+        "速度很快的奥运选手大约21秒就能从一头游到另一头。",
+        "它大约是足球场长度的一半。",
+        "在100米比赛中，选手游到对面再游回来，只要一个来回。"
+      ],
+      "fun_fact": "一个奥运会标准泳池至少能装250万升水，足够装满1万多个浴缸！",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Starting_blocks_in_an_olympic_swimming_pool_with_lanes.jpg/3840px-Starting_blocks_in_an_olympic_swimming_pool_with_lanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AStarting_blocks_in_an_olympic_swimming_pool_with_lanes.jpg",
+        "credit": "KeepActive Australia from Melbourne, VIC, Australia · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KeepActive Australia from Melbourne, VIC, Australia",
+        "author_url": "https://keepactive.com.au/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21454",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "literature",
+      "bundle": "chinese-base",
+      "description": "一撇假胡子加一副粗嗓门：莎翁女主角的生存必备工具包。",
+      "question": "罗瑟琳化名盖尼米德，鲍西娅扮成律师，伊摩琴变成小侍从。莎士比亚时代，谁来演这些角色？",
+      "answer": "少年男演员",
+      "wrong_answers": [
+        "职业女演员",
+        "演员的妻子",
+        "意大利女演员"
+      ],
+      "hints": [
+        "当时英国的公共剧院，规矩和今天很不一样。",
+        "所以“女扮男装”在观众眼里是双重笑料。",
+        "他们是还没变声的年轻演员。"
+      ],
+      "fun_fact": "直到1660年，也就是莎士比亚去世40多年后，女性才能合法登上英国公共剧院的舞台。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Shakespeare%27s_Globe%2C_London%2C_UK_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg/3840px-Shakespeare%27s_Globe%2C_London%2C_UK_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShakespeare%27s_Globe%2C_London%2C_UK_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg",
+        "credit": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ank Kumar",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Ank_gsx",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21461",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "magic",
+      "bundle": "chinese-base",
+      "description": "高温给你开了一张兑现不了的空头支票。",
+      "question": "在很热的公路上或沙漠里，你好像看到远处有水，走近却什么都没有。这叫什么？",
+      "answer": "海市蜃楼",
+      "wrong_answers": [
+        "彩虹",
+        "日食",
+        "极光"
+      ],
+      "hints": [
+        "动画片里，在沙漠中迷路的旅人总会看到它。",
+        "那片“水”其实是天空的光穿过热空气时拐了弯。",
+        "中国古人以为，它是一种大蛤蜊吐出的气变成的。"
+      ],
+      "fun_fact": "海市蜃楼里的“水洼”其实是一小块天空：光在热空气里拐弯，进入你的眼睛时就像是从地面来的。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Dunes%2C_D%C3%A9sert_du_Thar.jpg/3840px-Dunes%2C_D%C3%A9sert_du_Thar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADunes%2C_D%C3%A9sert_du_Thar.jpg",
+        "credit": "Clément Bardot · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Clément Bardot",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Cl%C3%A9ment_Bardot",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21467",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "skyscrapers",
+      "bundle": "chinese-base",
+      "description": "这栋楼瑜伽练得太投入，结果永远拧在那儿了。",
+      "question": "迪拜的卡延塔每层楼都比下一层稍微转一点。从底层到顶层，它一共转了多少度？",
+      "answer": "90度",
+      "wrong_answers": [
+        "15度",
+        "180度",
+        "360度"
+      ],
+      "hints": [
+        "每层楼只比下面一层转了1度多一点。",
+        "它连半圈都没转到。",
+        "这和正方形一个角的角度一样。"
+      ],
+      "fun_fact": "卡延塔共有75层，每层大约转1.2度，造就了它螺旋开瓶器般的外形。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dubai_Marina_Towers_by_night.jpg/3840px-Dubai_Marina_Towers_by_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADubai_Marina_Towers_by_night.jpg",
+        "credit": "Gfilip · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Gfilip",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Gfilip&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21495",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "the-sea",
+      "bundle": "chinese-base",
+      "description": "珊瑚礁一夜之间从五彩斑斓变成一张“白纸”。",
+      "question": "和珊瑚一样，有些海洋动物体内住着微小的藻类，也会白化。下面哪种动物不会白化？",
+      "answer": "海胆",
+      "wrong_answers": [
+        "砗磲",
+        "海葵",
+        "倒立水母"
+      ],
+      "hints": [
+        "白化时，这些动物会把体内的共生藻——虫黄藻——排出去。",
+        "体内有这种藻的动物常常待在阳光下，几乎像植物一样。",
+        "四个里只有它整天在岩石上刮藻类吃，而不是把藻养在身体里。"
+      ],
+      "fun_fact": "白化的珊瑚还没有死：如果海水及时降温，它还能找回藻类和颜色。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bleached_Staghorn_Coral.jpg/3840px-Bleached_Staghorn_Coral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABleached_Staghorn_Coral.jpg",
+        "credit": "Matt Kieffer · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Matt Kieffer",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21501",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "rocks-and-minerals",
+      "bundle": "chinese-base",
+      "description": "在游戏里它是蓝色的方块，在现实里它贵得吓人。",
+      "question": "在《我的世界》里，玩家到处找钻石。现实中的钻石来自哪里？",
+      "answer": "地下深处的岩石",
+      "wrong_answers": [
+        "牡蛎的壳里面",
+        "变硬的树脂",
+        "冻住的海水"
+      ],
+      "hints": [
+        "钻石是地球上最硬的天然物质。",
+        "它们在温度极高、压力极大的地方形成。",
+        "和游戏里一样，得往下挖才能找到。"
+      ],
+      "fun_fact": "大多数天然钻石形成于地下约150至200公里处，很多已有超过10亿年的历史。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Uncut-diamond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AUncut-diamond.jpg",
+        "credit": "Shieldforyoureyes · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Shieldforyoureyes\n\nDave Fischer",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Shieldforyoureyes",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21513",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "strange-creatures",
+      "bundle": "chinese-base",
+      "description": "这道题快得很，眨一下眼你就错过了。",
+      "question": "哪种鸟俯冲时的速度是世界上最快的？",
+      "answer": "游隼",
+      "wrong_answers": [
+        "白头海雕",
+        "家燕",
+        "雕鸮"
+      ],
+      "hints": [
+        "它是一种猛禽，能在半空中抓住别的鸟。",
+        "它把翅膀收起来，从很高的地方往下冲，创下了纪录。",
+        "它的中文名第一个字有“四处漫游”的意思。"
+      ],
+      "fun_fact": "游隼俯冲时速度能超过每小时300公里，差不多是高速公路上汽车速度的三倍！",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cormorants_silhouette_in_La_Jolla_%2870737%29.jpg/3840px-Cormorants_silhouette_in_La_Jolla_%2870737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACormorants_silhouette_in_La_Jolla_%2870737%29.jpg",
+        "credit": "Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Rhododendrites",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Rhododendrites",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21530",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "space",
+      "bundle": "chinese-base",
+      "description": "一颗总像在为什么事害羞、脸红红的行星。",
+      "question": "哪颗行星被称为“红色星球”？",
+      "answer": "火星",
+      "wrong_answers": [
+        "金星",
+        "土星",
+        "海王星"
+      ],
+      "hints": [
+        "它是地球的邻居。",
+        "“毅力号”这样的机器人现在正在上面探索。",
+        "它的英文名来自古罗马的战神。"
+      ],
+      "fun_fact": "它是红色的，因为土壤里含有大量氧化铁：整颗星球都“生锈”了！",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Night_sky_over_the_WIYN_0_9-meter_Telescope_on_Kitt_Peak_National_Observatory_%28noirlab-img-4505%29.jpg/3840px-Night_sky_over_the_WIYN_0_9-meter_Telescope_on_Kitt_Peak_National_Observatory_%28noirlab-img-4505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ANight_sky_over_the_WIYN_0_9-meter_Telescope_on_Kitt_Peak_National_Observatory_%28noirlab-img-4505%29.jpg",
+        "credit": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "author_url": "https://www.nsf.gov/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21563",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "harry-potter",
+      "bundle": "chinese-base",
+      "description": "一份谁都不该签的合同上的小字条款。",
+      "question": "至尊魔戒放进火里加热，上面就会显出铭文。这些铭文是用什么语言写的？",
+      "answer": "魔多的黑语",
+      "wrong_answers": [
+        "精灵的昆雅语",
+        "矮人的库兹都语",
+        "人类的西部语"
+      ],
+      "hints": [
+        "字母看起来像精灵文，但语言不是精灵语。",
+        "索伦为他的仆从创造了这种语言。",
+        "它属于末日火山所在的那片土地。"
+      ],
+      "fun_fact": "甘道夫在埃尔隆德会议上把铭文大声念出来时，在场所有人都打了个寒战。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Post-medieval_finger_ring_%28FindID_940533%29.jpg/3840px-Post-medieval_finger_ring_%28FindID_940533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APost-medieval_finger_ring_%28FindID_940533%29.jpg",
+        "credit": "Derby Museums Trust, Alastair Willis, 2019-04-29 17:07:29 · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Derby Museums Trust, Alastair Willis, 2019-04-29 17:07:29",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21613",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "world-cuisines",
+      "bundle": "chinese-base",
+      "description": "又长又细，吃的时候很难不弄得一团糟。",
+      "question": "这种食物在意大利很有名。它是哪一类食物？",
+      "answer": "面条",
+      "wrong_answers": [
+        "米饭",
+        "浓汤",
+        "沙拉"
+      ],
+      "hints": [
+        "它是用面粉和水做的。",
+        "它常常配着番茄酱汁吃。",
+        "通心粉也是它的一种。"
+      ],
+      "fun_fact": "意大利人传统上用叉子把意大利面卷起来吃，而不是切断。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Spaghetti_carbonara_at_restaurant_Cinnamon_close_up.jpg/3840px-Spaghetti_carbonara_at_restaurant_Cinnamon_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASpaghetti_carbonara_at_restaurant_Cinnamon_close_up.jpg",
+        "credit": "JIP · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "JIP",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:JIP&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21645",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "cats",
+      "bundle": "chinese-base",
+      "description": "这位动物顶着一头朋克发型，不用发胶也能根根竖立。",
+      "question": "刺猬受到惊吓时会怎么做？",
+      "answer": "蜷成一个球",
+      "wrong_answers": [
+        "把刺像箭一样射出去",
+        "改变身体颜色",
+        "躲到水下面"
+      ],
+      "hints": [
+        "它用刺来保护自己，但刺不会掉。",
+        "这样它就能藏起没有刺的软肚皮。",
+        "刺猬索尼克转着圈攻击时，也是差不多的样子。"
+      ],
+      "fun_fact": "一只刺猬身上大约有5000到7000根刺，它们其实是非常硬的毛。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Erinaceus_europaeus_eating_cat_food.jpg/3840px-Erinaceus_europaeus_eating_cat_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AErinaceus_europaeus_eating_cat_food.jpg",
+        "credit": "Trogain · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Trogain",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Trogain&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21658",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "space",
+      "bundle": "chinese-base",
+      "description": "这颗行星把太阳系的甜点全都吃光了。",
+      "question": "太阳系中最大的行星是哪一颗？",
+      "answer": "木星",
+      "wrong_answers": [
+        "土星",
+        "地球",
+        "海王星"
+      ],
+      "hints": [
+        "它是一颗气态巨行星。",
+        "它上面有一场叫“大红斑”的超级风暴。",
+        "它是离太阳第五近的行星。"
+      ],
+      "fun_fact": "木星里能装下1000多个地球。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/M31-Andromede-16-09-2023-Hamois.jpg/3840px-M31-Andromede-16-09-2023-Hamois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AM31-Andromede-16-09-2023-Hamois.jpg",
+        "credit": "Lviatour · CC BY-SA 2.5 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "author": "Lviatour",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Lviatour",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21668",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "cars",
+      "bundle": "chinese-base",
+      "description": "这个声音一个字都不说，却在大喊“快让开！”",
+      "question": "听一听：这是什么发出的声音？",
+      "answer": "汽车喇叭",
+      "wrong_answers": [
+        "自行车铃",
+        "救护车警笛",
+        "火车汽笛"
+      ],
+      "hints": [
+        "你几乎每天都能在街上听到它。",
+        "按一下方向盘上的按钮就能让它响。",
+        "司机用它提醒别人：“小心，我来了！”"
+      ],
+      "fun_fact": "最早的汽车没有电喇叭，只有一个橡胶气囊喇叭，要司机用手捏响。",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Car_Horn.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACar_Horn.wav",
+        "credit": "15HPanska_Ruttner_Jan · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "15HPanska_Ruttner_Jan",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Traffic_waiting_at_the_level_crossing_in_Duke_Street_-_geograph.org.uk_-_5092352.jpg/3840px-Traffic_waiting_at_the_level_crossing_in_Duke_Street_-_geograph.org.uk_-_5092352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATraffic_waiting_at_the_level_crossing_in_Duke_Street_-_geograph.org.uk_-_5092352.jpg",
+        "credit": "Ian Greig · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Ian Greig",
+        "author_url": "https://www.geograph.org.uk/profile/9857"
+      }
+    },
+    {
+      "id": "q-21669",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "ships-and-boats",
+      "bundle": "chinese-base",
+      "description": "这艘船的名字，恰好是它后来最需要的东西。",
+      "question": "沙克尔顿的“坚忍号”是在哪一年起航前往南极的？",
+      "answer": "1914年",
+      "wrong_answers": [
+        "1905年",
+        "1923年",
+        "1931年"
+      ],
+      "hints": [
+        "那是20世纪初。",
+        "同一年，欧洲爆发了一场大战。",
+        "第一次世界大战刚刚开始。"
+      ],
+      "fun_fact": "2022年，人们在约3000米深的海底找到了“坚忍号”的残骸，船身保存得很好，船尾的名字至今还看得清。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Endurance_trapped_in_pack_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEndurance_trapped_in_pack_ice.jpg",
+        "credit": "Frank Hurley · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Frank Hurley",
+        "author_url": "https://en.wikipedia.org/wiki/en:Frank_Hurley",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21674",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "pyramids",
+      "bundle": "chinese-base",
+      "description": "世界上最古老的工作日志，可惜当年没人帮它检查错别字。",
+      "question": "我是埃及现存最古老的有字纸莎草，记录了督察官梅勒的日常工作。他的队伍在运送什么？",
+      "answer": "建造大金字塔的石灰岩块",
+      "wrong_answers": [
+        "卡纳克方尖碑用的花岗岩",
+        "造王家船只的黎巴嫩雪松",
+        "献给法老宝库的努比亚黄金"
+      ],
+      "hints": [
+        "我于2013年在红海边的一座古港口被发现。",
+        "我写于法老胡夫在位的时代。",
+        "我的队伍从图拉采石场出发，渡过尼罗河前往吉萨。"
+      ],
+      "fun_fact": "《梅勒日志》显示，石块是用船沿尼罗河的运河运到吉萨的，并不是一路拖过整片沙漠。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Edwin_Smith_Papyrus_v2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AEdwin_Smith_Papyrus_v2.jpg",
+        "credit": "Jeff Dahl · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Jeff Dahl",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Jeff_Dahl",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21681",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "greek-gods",
+      "bundle": "chinese-base",
+      "description": "这对双胞胎没喝过奶瓶，却有一位毛茸茸的保姆。",
+      "question": "看这尊著名的青铜母狼像，它正在给两个婴儿喂奶。传说中这对双胞胎叫什么名字？",
+      "answer": "罗慕路斯和雷穆斯",
+      "wrong_answers": [
+        "卡斯托耳和波吕克斯",
+        "阿波罗和阿耳忒弥斯",
+        "奥西里斯和塞特"
+      ],
+      "hints": [
+        "他们还是婴儿时被丢进河里，后来一只母狼照顾了他们。",
+        "其中一人的名字成了一座城市的名字。",
+        "其中一个名字的第一个字，和“罗马”的第一个字一样。"
+      ],
+      "fun_fact": "母狼像下面的两个婴儿是很久以后才加上去的，大约在15世纪末。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lupa_Capitolina%2C_Rome.jpg/3840px-Lupa_Capitolina%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALupa_Capitolina%2C_Rome.jpg",
+        "credit": "CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": null,
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21771",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "stars-and-galaxies",
+      "bundle": "chinese-base",
+      "description": "有一种建筑，屋顶能像一只巨大的眼睛那样睁开。",
+      "question": "晴朗的夜晚，你在天文台用大望远镜观测。下面哪个是你看不到的？",
+      "answer": "太阳",
+      "wrong_answers": [
+        "月球上的环形山",
+        "土星的光环",
+        "木星的卫星"
+      ],
+      "hints": [
+        "想一想现在是什么时间。",
+        "到了夜里，你所在的这一面地球正背对着某样东西。",
+        "它就是给我们带来白天的那颗恒星。"
+      ],
+      "fun_fact": "很多天文台都建在高山上，位于云层之上，因为那里空气更清澈，更适合看星星。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Custer_Astronomical_Observatory_-_Southold_New_York_USA_-_Dome_and_Radio_Telescope.jpg/3840px-Custer_Astronomical_Observatory_-_Southold_New_York_USA_-_Dome_and_Radio_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACuster_Astronomical_Observatory_-_Southold_New_York_USA_-_Dome_and_Radio_Telescope.jpg",
+        "credit": "Astroval1 · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Astroval1",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Astroval1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21790",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "musical-instruments",
+      "bundle": "chinese-base",
+      "description": "这道题里的黑白“牙齿”，比咧嘴大笑的斑马还多。",
+      "question": "一台标准的音乐会钢琴有多少个琴键？",
+      "answer": "88个",
+      "wrong_answers": [
+        "64个",
+        "76个",
+        "100个"
+      ],
+      "hints": [
+        "比50多得多。",
+        "但不到100。",
+        "是个两位数，两个数字一模一样。"
+      ],
+      "fun_fact": "钢琴的88个琴键里，有52个白键和36个黑键。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Steinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASteinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png",
+        "credit": "CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Steinway & Sons, 10 Rondenbarg, Hamburg D-22525, Germany, eu.steinway.com.Steinway & Sons, 1 Steinway Place, Long Island City, New York 11105, The United States, www.steinway.com.",
+        "author_url": "http://eu.steinway.com",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21815",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "fairy-tales",
+      "bundle": "chinese-base",
+      "description": "一趟从头玩到尾的旅行，直到最后变成一声“咿——啊”。",
+      "question": "在科洛迪的《木偶奇遇记》里，一个车夫在集市上卖驴。这些驴原来是什么？",
+      "answer": "不想读书的男孩",
+      "wrong_answers": [
+        "被仙女惩罚的小偷",
+        "被巫师施法的马",
+        "特别调皮的猫"
+      ],
+      "hints": [
+        "匹诺曹自己也遇到了同样的事。",
+        "长出长耳朵之前，他们整天只顾着玩。",
+        "车夫把他们带到了一个没有学校、没有老师的地方。"
+      ],
+      "fun_fact": "在迪士尼电影里，那个地方变成了一座岛；而在原书中，孩子们是坐着小驴拉的车到达那里的。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_man_and_his_donkey_on_the_way_back_from_the_field_in_Aswan%2C_Egypt_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AA_man_and_his_donkey_on_the_way_back_from_the_field_in_Aswan%2C_Egypt_%28edited%29.jpg",
+        "credit": "Original:  Mohamed Hozyen · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Original:  Mohamed Hozyen\nDerivative work:  Aristeas",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Hozyen",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21898",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "inventions",
+      "bundle": "chinese-base",
+      "description": "从牛吃草的田野到爷爷的床头柜：一段非常离奇的旅程。",
+      "question": "抗血栓药华法林，是通过研究牛吃过的一种发霉植物发现的。这种植物是什么？",
+      "answer": "草木樨",
+      "wrong_answers": [
+        "苜蓿",
+        "蒲公英",
+        "荨麻"
+      ],
+      "hints": [
+        "它发霉后产生的一种物质会让血液不易凝固。",
+        "相关研究于20世纪30至40年代在美国威斯康星大学进行。",
+        "它的英文名直译过来是“甜三叶草”。"
+      ],
+      "fun_fact": "华法林最初被当作老鼠药出售，它的名字来自威斯康星大学的研究基金会 WARF。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cattle_Eating_Hay_-_49239129937.jpg/3840px-Cattle_Eating_Hay_-_49239129937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACattle_Eating_Hay_-_49239129937.jpg",
+        "credit": "Alabama Extension · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Alabama Extension",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21900",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "artificial-intelligence",
+      "bundle": "chinese-base",
+      "description": "这位机器人太时髦了，快100年过去，大家还在模仿她的造型。",
+      "question": "这个机器人是默片《大都会》（1927年）里的玛丽亚。她的造型启发了另一个电影系列里一个超有名的机器人。是哪个？",
+      "answer": "C-3PO",
+      "wrong_answers": [
+        "R2-D2",
+        "大白",
+        "擎天柱"
+      ],
+      "hints": [
+        "那个机器人和她一样，是人的形状。",
+        "它出现在《星球大战》里。",
+        "它会说的语言多得数不清，身边总跟着一个会“哔哔”叫的矮个子朋友。"
+      ],
+      "fun_fact": "《大都会》是第一部被列入联合国教科文组织《世界记忆名录》的电影。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Maschinenmensch_in_a_scene_from_Metropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMaschinenmensch_in_a_scene_from_Metropolis.jpg",
+        "credit": "Horst von Harbou · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Horst von Harbou",
+        "author_url": "https://www.wikidata.org/wiki/Q94933506",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21920",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "pop-music",
+      "bundle": "chinese-base",
+      "description": "一个小玩意儿，大小跟一副扑克牌差不多，却装得下你所有的音乐。",
+      "question": "2001年，乔布斯发布第一代 iPod 时说，要把“1000首歌装进你的……”哪里？",
+      "answer": "口袋",
+      "wrong_answers": [
+        "手心",
+        "耳朵",
+        "背包"
+      ],
+      "hints": [
+        "乔布斯想让大家看到这台机器有多小。",
+        "平时放硬币也常放在这里。",
+        "牛仔裤上一般有好几个。"
+      ],
+      "fun_fact": "2022年，苹果停售了最后一款 iPod。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Here_One_earbuds_in_white_charging_case.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHere_One_earbuds_in_white_charging_case.jpg",
+        "credit": "Doppler Labs · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Doppler Labs",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21950",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "fairy-tales",
+      "bundle": "chinese-base",
+      "description": "一位数学老师算腻了数字，干脆开始编起了故事。",
+      "question": "巴里之于《彼得·潘》，就像刘易斯·卡罗尔之于……",
+      "answer": "《爱丽丝梦游仙境》",
+      "wrong_answers": [
+        "《绿野仙踪》",
+        "《欢乐满人间》",
+        "《纳尼亚传奇》"
+      ],
+      "hints": [
+        "这本书里满是说话颠三倒四的怪角色。",
+        "书里有一只咧嘴笑的猫，还有一位用火烈鸟打槌球的王后。",
+        "女主角追着一只白兔跑。"
+      ],
+      "fun_fact": "“刘易斯·卡罗尔”是笔名，他的真名叫查尔斯·勒特威奇·道奇森，在牛津大学教数学。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Old_books_on_bookshelf._%28Unsplash%29.jpg/3840px-Old_books_on_bookshelf._%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOld_books_on_bookshelf._%28Unsplash%29.jpg",
+        "credit": "Clem Onojeghuo clemono2 · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Clem Onojeghuo clemono2",
+        "author_url": "http://unsplash.com/@clemono2",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21955",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "languages-of-the-world",
+      "bundle": "chinese-base",
+      "description": "带着巴黎口音的“魔法词”。",
+      "question": "“Thank you”之于英语，就像……之于法语。",
+      "answer": "Merci",
+      "wrong_answers": [
+        "Grazie",
+        "Obrigado",
+        "Gracias"
+      ],
+      "hints": [
+        "这是一个很短、很有礼貌的词。",
+        "在巴黎的面包店里，你可能会听到它。",
+        "它读起来有点像足球明星“梅西”的名字。"
+      ],
+      "fun_fact": "法国人常说“merci beaucoup”，意思是“非常感谢”。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Boulangerie_64_rue_Saint-Dominique_Paris_7e.jpg/3840px-Boulangerie_64_rue_Saint-Dominique_Paris_7e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABoulangerie_64_rue_Saint-Dominique_Paris_7e.jpg",
+        "credit": "Moonik · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Moonik",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Moonik",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21972",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "famous-philosophers",
+      "bundle": "chinese-base",
+      "description": "那个从不知道你存在的暗恋对象，现在还拿了个哲学文凭。",
+      "question": "佛罗伦萨人马尔西利奥·菲奇诺用一位希腊哲学家的名字为它命名，指对理想化之人的爱。它叫什么？",
+      "answer": "柏拉图式爱情",
+      "wrong_answers": [
+        "骑士式爱情",
+        "夏日恋情",
+        "一见钟情"
+      ],
+      "hints": [
+        "它在无数歌曲和电视剧里出现过。",
+        "那位希腊哲学家是苏格拉底的学生。",
+        "那位哲学家写过谈论爱的对话录《会饮篇》。"
+      ],
+      "fun_fact": "在菲奇诺看来，柏拉图式爱情不是得不到回应的爱，而是对美的爱，能让灵魂向神圣升华。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Firenze_-_Florence_-_Galleria_degli_Uffizi_-_Vasari_Corridor_1566_-_Ceiling.jpg/3840px-Firenze_-_Florence_-_Galleria_degli_Uffizi_-_Vasari_Corridor_1566_-_Ceiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AFirenze_-_Florence_-_Galleria_degli_Uffizi_-_Vasari_Corridor_1566_-_Ceiling.jpg",
+        "credit": "Txllxt TxllxT · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Txllxt TxllxT",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Txllxt_TxllxT",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-21974",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "brand-origins",
+      "bundle": "chinese-base",
+      "description": "一支脑袋总在云里的奢侈钢笔。",
+      "question": "我是诞生于汉堡的奢侈钢笔品牌，笔尖刻着4810，标志是一座雪峰。我的名字来自哪座山？",
+      "answer": "勃朗峰",
+      "wrong_answers": [
+        "马特洪峰",
+        "厄尔布鲁士峰",
+        "乞力马扎罗山"
+      ],
+      "hints": [
+        "这个数字就是它的海拔，单位是米。",
+        "它在阿尔卑斯山脉。",
+        "它的名字意思是“白色的山”。"
+      ],
+      "fun_fact": "虽然它以法国和意大利交界处的一座山命名，这个品牌却是1906年在德国诞生的。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fountain_pen_writing_%28literacy%29.jpg/3840px-Fountain_pen_writing_%28literacy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AFountain_pen_writing_%28literacy%29.jpg",
+        "credit": "Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Petar Milošević",
+        "author_url": "https://commons.wikimedia.org/wiki/User:PetarM",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22004",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "environment",
+      "bundle": "chinese-base",
+      "description": "花钱买排放许可：大人版的“我用甜点换你帮我写作业”。",
+      "question": "坐公交车，一张票坐一次。在碳交易市场，一个碳信用额度代表什么？",
+      "answer": "少排放1吨二氧化碳",
+      "wrong_answers": [
+        "少排放1千克二氧化碳",
+        "少排放1升二氧化碳",
+        "少排放100吨二氧化碳"
+      ],
+      "hints": [
+        "它是一种温室气体的量。",
+        "这个单位挺大，厨房秤上可用不到。",
+        "相当于1000千克二氧化碳。"
+      ],
+      "fun_fact": "碳信用额度因《京都议定书》而出名，这份协议1997年在日本通过。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Factory_Chimney_Smoke_%28Unsplash%29.jpg/3840px-Factory_Chimney_Smoke_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AFactory_Chimney_Smoke_%28Unsplash%29.jpg",
+        "credit": "veeterzy veeterzy · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "veeterzy veeterzy",
+        "author_url": "https://unsplash.com/@veeterzy",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22021",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "chemistry",
+      "bundle": "chinese-base",
+      "description": "在泥巴里玩完以后，你的小手最好的朋友。",
+      "question": "它是一块一块的，能搓出很多泡泡，你用它来洗手。它是什么？",
+      "answer": "肥皂",
+      "wrong_answers": [
+        "牙膏",
+        "洗发水",
+        "爽身粉"
+      ],
+      "hints": [
+        "你在卫生间的洗手池旁边能找到它。",
+        "它沾了水以后很滑，容易从手里溜走。",
+        "把它放在湿手里搓出泡沫，再用水冲干净。"
+      ],
+      "fun_fact": "4000多年前，古代美索不达米亚的人就已经会把油脂和草木灰混在一起做肥皂了。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wash_basins%2C_Maximum_Security_Prison%2C_Robben_Island_%2801%29.jpg/3840px-Wash_basins%2C_Maximum_Security_Prison%2C_Robben_Island_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWash_basins%2C_Maximum_Security_Prison%2C_Robben_Island_%2801%29.jpg",
+        "credit": "Moheen Reeyad · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Moheen Reeyad",
+        "author_url": "https://www.wikidata.org/wiki/Q28709819",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22030",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "solar-system",
+      "bundle": "chinese-base",
+      "description": "十二个星座，你还没开口打招呼，它们就说已经看透了你的性格。",
+      "question": "白羊座、金牛座、双子座这些星座，属于哪种号称能决定人性格的说法？",
+      "answer": "占星术",
+      "wrong_answers": [
+        "天文学",
+        "炼金术",
+        "数秘术"
+      ],
+      "hints": [
+        "它和天空有关，但它不是科学。",
+        "杂志上的星座运势就出自它。",
+        "它不研究天体怎么运动，而是拿天体的位置来推算人的性格和运气。"
+      ],
+      "fun_fact": "地球的自转轴在缓慢摆动，所以在星座运势用的那些日期里，太阳早已不在原来的星座里了。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aries_zodiac_sign%2C_Jantar_Mantar%2C_Jaipur%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAries_zodiac_sign%2C_Jantar_Mantar%2C_Jaipur%2C_India.jpg",
+        "credit": "Yann Forget · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Yann Forget",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Yann",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22052",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "greek-gods",
+      "bundle": "chinese-base",
+      "description": "一位希腊神，走得比其他所有神加起来还远。",
+      "question": "它以一位希腊神命名，由土星5号火箭发射，1969年实现了它的重大目标。这个目标是什么？",
+      "answer": "把人送上月球",
+      "wrong_answers": [
+        "把人送上火星",
+        "发射第一颗人造卫星",
+        "近距离拍摄太阳"
+      ],
+      "hints": [
+        "几乎每天晚上都能在天上看到它的目的地。",
+        "宇航员在那里留下了脚印和一面旗子。",
+        "阿姆斯特朗在那里说：“这是个人的一小步……”"
+      ],
+      "fun_fact": "宇航员的脚印至今还留在月球上，因为那里没有风把它们吹走。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Apollo_Saturn_500F_and_VAB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AApollo_Saturn_500F_and_VAB.jpg",
+        "credit": "NASA/unknown photographer · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "NASA/unknown photographer",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22098",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "wonders-of-the-world",
+      "bundle": "chinese-base",
+      "description": "中国皇帝也有自己最爱去“许愿”的地方。",
+      "question": "我是北京一座蓝色屋顶的圆形建筑，皇帝曾在这里祈求五谷丰登。我是哪里？",
+      "answer": "天坛",
+      "wrong_answers": [
+        "故宫",
+        "颐和园",
+        "雍和宫"
+      ],
+      "hints": [
+        "我在中国，已经有500多年的历史了。",
+        "一年中最重要的祭祀仪式，只有皇帝本人才能在这里主持。",
+        "我的名字指的是云彩上面的地方。"
+      ],
+      "fun_fact": "据说天坛的主体建筑祈年殿建造时没用一根钉子。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Shade_marquis_in_Beihai_Park%2C_Beijing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AShade_marquis_in_Beihai_Park%2C_Beijing.jpg",
+        "credit": "CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": null,
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22227",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "board-and-tile-games",
+      "bundle": "chinese-base",
+      "description": "一种棋，顶着假名周游世界已经一百多年了。",
+      "question": "跳棋在英语里叫“中国跳棋”，其实并非源自中国：它由美国一位外科医生发明的哈尔马棋演变而来。哈尔马棋发明于什么时候？",
+      "answer": "19世纪80年代",
+      "wrong_answers": [
+        "17世纪80年代",
+        "18世纪80年代",
+        "20世纪30年代"
+      ],
+      "hints": [
+        "它比你熟悉的六角星棋盘更早：星形版本是几年后才出现的。",
+        "那时中国还处在清朝统治之下。",
+        "当时正值光绪皇帝在位，19世纪后期。"
+      ],
+      "fun_fact": "“Halma”在希腊语中意为“跳跃”；六角星版本于1892年在德国首次出售，名叫“星形哈尔马棋”，后来美国商家才把它改名为“中国跳棋”。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Dames-chinoises-en-bois.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADames-chinoises-en-bois.JPG",
+        "credit": "CC BY 2.5 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "author": "No machine-readable author provided. Mzelle Laure assumed (based on copyright claims).",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Mzelle_Laure",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22232",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "chinese-characters",
+      "bundle": "chinese-base",
+      "description": "早在有人会写字之前，这本日历就已经挂在天上了。",
+      "question": "“月”字既指月亮，也指月份，因为一个月来自月亮的一次圆缺。一个月大约有多少天？",
+      "answer": "大约30天",
+      "wrong_answers": [
+        "大约7天",
+        "大约100天",
+        "大约365天"
+      ],
+      "hints": [
+        "比一个星期长。",
+        "比一年短得多。",
+        "想想日历上一页有多少天。"
+      ],
+      "fun_fact": "从一次满月到下一次满月大约要29.5天，所以农历的月份有的29天，有的30天。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sun_and_moon_2_-_Full_moon_in_the_night_sky.jpg/3840px-Sun_and_moon_2_-_Full_moon_in_the_night_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASun_and_moon_2_-_Full_moon_in_the_night_sky.jpg",
+        "credit": "Annatsach · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Annatsach",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Annatsach",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22234",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "chinese-cities",
+      "bundle": "chinese-base",
+      "description": "史上最长的一次串门，终于以各回各家收场。",
+      "question": "走在澳门街头，会看到葡萄牙文路牌。1999年12月20日澳门回归前，葡萄牙人在那里待了大约多少年？",
+      "answer": "约440年",
+      "wrong_answers": [
+        "约100年",
+        "约250年",
+        "约700年"
+      ],
+      "hints": [
+        "他们比英国人来到香港要早得多。",
+        "那时还是明朝。",
+        "葡萄牙商人在16世纪50年代定居澳门。"
+      ],
+      "fun_fact": "澳门回归时离2000年只差12天，12月20日如今是澳门的公众假期。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Senado_Square_YF_ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASenado_Square_YF_ST.jpg",
+        "credit": "CC BY-SA 2.5 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "author": "No machine-readable author provided. KAMSAND23 assumed (based on copyright claims).",
+        "author_url": "https://commons.wikimedia.org/wiki/User:KAMSAND23",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22250",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "daoism",
+      "bundle": "chinese-base",
+      "description": "道教天庭的主桌，座位可是严格限量的。",
+      "question": "道教地位最高的几位神合为一组，并排供奉在神坛上。这一组共有几位神？",
+      "answer": "3位",
+      "wrong_answers": [
+        "4位",
+        "5位",
+        "8位"
+      ],
+      "hints": [
+        "老子就是其中一位，尊号“道德天尊”。",
+        "他们的合称里有一个“清”字。",
+        "除了道德天尊，另外两位是元始天尊和灵宝天尊。"
+      ],
+      "fun_fact": "江西的三清山就是因这几位神得名，据说它最高的三座山峰像他们并排而坐。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kinesiskt_tempelgarnityr_fr%C3%A5n_1661-1722_i_porslin%2C_best%C3%A5ende_av_r%C3%B6kelsek%C3%A4rl_%28ting%29_-_Hallwylska_museet_-_96154.tif/lossy-page1-3840px-Kinesiskt_tempelgarnityr_fr%C3%A5n_1661-1722_i_porslin%2C_best%C3%A5ende_av_r%C3%B6kelsek%C3%A4rl_%28ting%29_-_Hallwylska_museet_-_96154.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AKinesiskt_tempelgarnityr_fr%C3%A5n_1661-1722_i_porslin%2C_best%C3%A5ende_av_r%C3%B6kelsek%C3%A4rl_%28ting%29_-_Hallwylska_museet_-_96154.tif",
+        "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Unknown authorUnknown author",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22252",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "dynasties-overview",
+      "bundle": "chinese-base",
+      "description": "青铜礼器、礼乐齐鸣、规矩多多：欢迎来到一个把礼仪当大事的王朝。",
+      "question": "西周大约是在哪一年建立的？",
+      "answer": "约公元前1046年",
+      "wrong_answers": [
+        "约公元前2070年",
+        "约公元前1600年",
+        "约公元前221年"
+      ],
+      "hints": [
+        "它紧接在商朝之后。",
+        "周武王在牧野之战获胜后建立了它。",
+        "它在公元前11世纪。"
+      ],
+      "fun_fact": "西周在公元前771年结束，第二年都城东迁洛阳，东周由此开始。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_Zhou_Bronze_Fangyi_Wine_Vessel.jpg/3840px-Western_Zhou_Bronze_Fangyi_Wine_Vessel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWestern_Zhou_Bronze_Fangyi_Wine_Vessel.jpg",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22265",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "china-at-the-olympics",
+      "bundle": "chinese-base",
+      "description": "这支火炬走过的路，比大多数家庭暑假旅行走得还远。",
+      "question": "北京2008年奥运会红银相间的火炬上，盘绕着一种传统吉祥图案，火炬还以它命名。这是什么图案？",
+      "answer": "祥云纹",
+      "wrong_answers": [
+        "龙纹",
+        "回纹",
+        "莲花纹"
+      ],
+      "hints": [
+        "古代宫殿的天花板上常画着它，喜庆的衣服上也常绣着它。",
+        "它和动物、植物都没有关系。",
+        "晴天抬头看看天空，也许能看到“真身”。"
+      ],
+      "fun_fact": "北京2008年奥运会火炬是由中国电脑公司联想的设计团队设计的。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Beijing_National_Stadium_in_November_2016.jpg/3840px-Beijing_National_Stadium_in_November_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABeijing_National_Stadium_in_November_2016.jpg",
+        "credit": "Another Believer · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Another Believer",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Another_Believer",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22272",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "tang-poems",
+      "bundle": "chinese-base",
+      "description": "一首送别诗，可挥手告别的也许只有江水。",
+      "question": "我在蜀地（今四川）长大，年轻时乘船沿长江而下，经过荆门，写下《渡荆门送别》。我是谁？",
+      "answer": "李白",
+      "wrong_answers": [
+        "杜甫",
+        "孟浩然",
+        "王维"
+      ],
+      "hints": [
+        "我生活在唐朝，一生大部分时间都在四处游历。",
+        "离开四川以后，我再也没有回去定居。",
+        "我爱喝酒，也爱月亮，人们称我为“诗仙”。"
+      ],
+      "fun_fact": "清代评论家沈德潜说这首诗里并没有送别的意思，题目中的“送别”二字可以删掉。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Three_gorges_on_the_Yangtze_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_gorges_on_the_Yangtze_river.jpg",
+        "credit": "Jan Kranendonk (https://www.jankranendonk.nl) · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jan Kranendonk (https://www.jankranendonk.nl)",
+        "author_url": "https://www.jankranendonk.nl",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22276",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "spring-festival",
+      "bundle": "chinese-base",
+      "description": "十二种动物排队赛跑，奖品是日历上的一份铁饭碗，一干就是一辈子。",
+      "question": "我会飞，还会降雨。生肖赛跑时，我排在兔后面、蛇前面。谁也没在现实中见过我。我是谁？",
+      "answer": "龙",
+      "wrong_answers": [
+        "虎",
+        "马",
+        "鸡"
+      ],
+      "hints": [
+        "我在十二生肖里排第五。",
+        "过年时，舞者用长杆把我举起来，在大街上舞来舞去。",
+        "中国人常说自己是我的“传人”。"
+      ],
+      "fun_fact": "在不少版本的生肖赛跑故事里，龙本来能拿第一，却停下来给一个村子降雨，或者帮兔子过河。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Happy_Spring_Festival_of_Chinese_New_Year_in_Dalian_%281st_Round_Photography%29_-_Lanterns%27_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHappy_Spring_Festival_of_Chinese_New_Year_in_Dalian_%281st_Round_Photography%29_-_Lanterns%27_Gate.jpg",
+        "credit": "Jason M. C., Han · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jason M. C., Han",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Jason_M._C.,_Han",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22281",
+      "status": "approved",
+      "difficulty": 7,
+      "subcategory": "celebrations-around-the-world",
+      "bundle": "chinese-base",
+      "description": "在这个节日里，锅里的东西煮溢出来不算厨房事故，反而是好运气。",
+      "question": "在丰收节“庞格尔节”上，人们用锅煮米和牛奶，直到溢出来，图个好兆头。这个节日在哪个国家庆祝？",
+      "answer": "印度",
+      "wrong_answers": [
+        "日本",
+        "墨西哥",
+        "埃及"
+      ],
+      "hints": [
+        "它是一个亚洲国家。",
+        "在那里，恒河被视为圣河。",
+        "排灯节（灯节）也在那里庆祝。"
+      ],
+      "fun_fact": "“庞格尔”来自泰米尔语，意思是“煮沸”或“溢出”，正好就是锅里发生的事。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Overflowing_boiling_milk_during_gruhapravesam.jpg/3840px-Overflowing_boiling_milk_during_gruhapravesam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOverflowing_boiling_milk_during_gruhapravesam.jpg",
+        "credit": "Bssasidhar · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Bssasidhar",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Bssasidhar",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22365",
+      "status": "approved",
+      "difficulty": 6,
+      "subcategory": "classical-music",
+      "bundle": "chinese-base",
+      "description": "一封能用十根手指“弹”出来的情书。",
+      "question": "我是《致爱丽丝》，几乎每个学钢琴的人都弹过的一首钢琴小曲。我是谁写的？",
+      "answer": "贝多芬",
+      "wrong_answers": [
+        "莫扎特",
+        "肖邦",
+        "柴可夫斯基"
+      ],
+      "hints": [
+        "他是德国人，生活在1800年前后。",
+        "他还写了著名的《第九交响曲》，里面有《欢乐颂》。",
+        "他失去听力以后还在继续作曲。"
+      ],
+      "fun_fact": "在台湾，很多垃圾车会播放《致爱丽丝》，提醒人们该出来倒垃圾了。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Piano_Uebel-Lechleiter%2C_Heilbronn%2C_Open_Keys.jpg/3840px-Piano_Uebel-Lechleiter%2C_Heilbronn%2C_Open_Keys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3APiano_Uebel-Lechleiter%2C_Heilbronn%2C_Open_Keys.jpg",
+        "credit": "Dokape · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dokape",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Dokape",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22392",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "winter-olympics",
+      "bundle": "chinese-base",
+      "description": "这座城市的雕像用雪堆成，连啤酒都以它的名字命名。",
+      "question": "你在以冰雪节闻名的日本札幌。札幌是哪一年举办冬奥会的？",
+      "answer": "1972年",
+      "wrong_answers": [
+        "1952年",
+        "1988年",
+        "2002年"
+      ],
+      "hints": [
+        "那是亚洲第一次举办冬奥会。",
+        "比长野举办冬奥会早了20多年。",
+        "在20世纪70年代初。"
+      ],
+      "fun_fact": "札幌冰雪节始于1950年，当时一群学生堆了6座雪雕。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sapporo_Snow_Festival_2025_%288848721%29.jpg/3840px-Sapporo_Snow_Festival_2025_%288848721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASapporo_Snow_Festival_2025_%288848721%29.jpg",
+        "credit": "U.S. Navy photo by Petty Officer 2nd Class Matthew Fischer · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "U.S. Navy photo by Petty Officer 2nd Class Matthew Fischer",
+        "author_url": "https://www.dvidshub.net/portfolio/1692155",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22416",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "world-religions",
+      "bundle": "chinese-base",
+      "description": "一块装在银框里的石头，跟奶奶的相框差不多，只不过每年有几百万人来看。",
+      "question": "镶着银框的“黑石”是伊斯兰教最受尊崇的圣物之一。它嵌在哪座建筑上？",
+      "answer": "克尔白",
+      "wrong_answers": [
+        "圆顶清真寺",
+        "先知清真寺",
+        "蓝色清真寺"
+      ],
+      "hints": [
+        "它在沙特阿拉伯。",
+        "朝觐者绕着一座建筑转圈时，会尽量去摸或亲吻这块石头。",
+        "它嵌在一座蒙着黑布的巨大立方体建筑的一角。"
+      ],
+      "fun_fact": "黑石已经碎成好几块，全靠银框把它们固定在一起。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sand_Dunes_sa.jpg/3840px-Sand_Dunes_sa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASand_Dunes_sa.jpg",
+        "credit": "Meshari Alawfi · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Meshari Alawfi",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Meshari_Alawfi",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22482",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "internet",
+      "bundle": "chinese-base",
+      "description": "这张脸看你的眼神，就像你看着一块刚出炉的热披萨。",
+      "question": "眼睛是两颗爱心的笑脸表情，通常表示什么心情？",
+      "answer": "喜爱",
+      "wrong_answers": [
+        "愤怒",
+        "害怕",
+        "无聊"
+      ],
+      "hints": [
+        "你可能会把它发给一个特别的人。",
+        "想一想爱心通常代表什么。",
+        "看到世界上最可爱的小狗时，你就会发它。"
+      ],
+      "fun_fact": "爱心眼表情在2010年正式成为标准表情符号的一员。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/3840px-Black_smartphone_in_hand_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABlack_smartphone_in_hand_%28Unsplash%29.jpg",
+        "credit": "Dennis Cortés cortes · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Dennis Cortés cortes",
+        "author_url": "https://unsplash.com/@cortes",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22499",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "classical-music",
+      "bundle": "chinese-base",
+      "description": "在管弦乐队里喊一声“当当当！”的最响方式。",
+      "question": "图中这对乐器是用什么材料做的？",
+      "answer": "金属",
+      "wrong_answers": [
+        "木头",
+        "玻璃",
+        "塑料"
+      ],
+      "hints": [
+        "它们闪闪发亮，金灿灿的。",
+        "把它们撞在一起，声音会响很久。",
+        "勺子、钥匙和硬币也是用同一类材料做的。"
+      ],
+      "fun_fact": "世界上最有名的镲片制造商之一1623年创立于伊斯坦布尔，至今仍由同一个家族经营。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Aaclashcymbals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAaclashcymbals.jpg",
+        "credit": "CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": null,
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22575",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "weather-and-climate",
+      "bundle": "chinese-base",
+      "description": "天空在发脾气，还带上了“弹药”。",
+      "question": "听一听：从天上落下、砸在这辆车上的是什么？",
+      "answer": "冰雹",
+      "wrong_answers": [
+        "雪花",
+        "沙子",
+        "落叶"
+      ],
+      "hints": [
+        "它来自又大又厚的暴风云。",
+        "它是由冻住的水变成的。",
+        "一颗颗硬硬的小圆球，落地时还会蹦起来。"
+      ],
+      "fun_fact": "冰雹像洋葱一样一层一层长大，因为暴风会把它们在云里上下抛来抛去。",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hail_in_Melbourne_19-June-2023.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHail_in_Melbourne_19-June-2023.ogg",
+        "credit": "Amrithraj · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Amrithraj",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Amrithraj&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dark_storm_clouds_%2815850004423%29.jpg/3840px-Dark_storm_clouds_%2815850004423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADark_storm_clouds_%2815850004423%29.jpg",
+        "credit": "bluesbby from Mountain View, USA · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "bluesbby from Mountain View, USA",
+        "author_url": "https://www.flickr.com/people/17367470@N05"
+      }
+    },
+    {
+      "id": "q-22650",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "consoles-and-game-companies",
+      "bundle": "chinese-base",
+      "description": "一半是手机，一半是游戏机，打电话时还得把它侧过来贴在耳边。",
+      "question": "这部手机同时也是一台游戏机。生产它的公司总部在哪个国家？",
+      "answer": "芬兰",
+      "wrong_answers": [
+        "瑞典",
+        "日本",
+        "韩国"
+      ],
+      "hints": [
+        "这家公司来自北欧。",
+        "它还生产过内置《贪吃蛇》游戏的那些经典手机。",
+        "这个国家的首都是赫尔辛基。"
+      ],
+      "fun_fact": "N-Gage被人们戏称为“塔可手机”，因为打电话时得把它的侧边贴在耳朵上，样子就像在啃塔可饼。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nokia-NGage-LL.jpg/3840px-Nokia-NGage-LL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ANokia-NGage-LL.jpg",
+        "credit": "Evan-Amos · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Evan-Amos",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Evan-Amos",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22673",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "traditional-dress",
+      "bundle": "chinese-base",
+      "description": "一种高贵的布料，从前只有国王才有资格穿。",
+      "question": "照片里这种用窄条织成、色彩鲜艳的非洲布料叫什么？",
+      "answer": "肯特布",
+      "wrong_answers": [
+        "蜡染布",
+        "泥染布",
+        "扎经布"
+      ],
+      "hints": [
+        "它来自西非。",
+        "加纳的阿散蒂国王们在仪式上穿它。",
+        "在加纳，人们在节日和毕业典礼上把它像古罗马长袍一样披裹在身上。"
+      ],
+      "fun_fact": "肯特布上的每种颜色都有含义，比如金色象征财富和王权。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Different_Kente_cloth%2C_Tafi%2C_Volta_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADifferent_Kente_cloth%2C_Tafi%2C_Volta_region.jpg",
+        "credit": "Warmglow · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Warmglow",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Warmglow",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-22684",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "famous-philosophers",
+      "bundle": "chinese-base",
+      "description": "一份人人都爱引用、却几乎没人从头读到尾的文件。",
+      "question": "补全《世界人权宣言》：“人人生而自由，在尊严和权利上一律____。”",
+      "answer": "平等",
+      "wrong_answers": [
+        "聪明",
+        "无辜",
+        "独立"
+      ],
+      "hints": [
+        "这份宣言通过于1948年。",
+        "谁也不比别人更有价值。",
+        "在数学里，它用符号“=”来表示。"
+      ],
+      "fun_fact": "《世界人权宣言》是世界上被翻译得最多的文件之一，已有500多种语言的版本。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/United_Nations_headquarters_3.jpg/3840px-United_Nations_headquarters_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AUnited_Nations_headquarters_3.jpg",
+        "credit": "Horizon206 · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Horizon206",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Horizon206",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23484",
+      "status": "approved",
+      "difficulty": 12,
+      "subcategory": "economy-and-stock-market",
+      "bundle": "chinese-base",
+      "description": "这家中央银行慢悠悠的，过了好多年才又开始收利息。",
+      "question": "这家中央银行成立于1882年，2024年结束了负利率，是全世界最后一个这样做的。它是哪个国家的中央银行？",
+      "answer": "日本",
+      "wrong_answers": [
+        "瑞士",
+        "韩国",
+        "中国"
+      ],
+      "hints": [
+        "它在亚洲。",
+        "它2024年发行的新纸币里，有一张印着一幅巨浪名画。",
+        "这个国家的首都是东京。"
+      ],
+      "fun_fact": "日本2024年发行的新纸币上有3D全息人像，把纸币倾斜一下，人像好像会转头。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cleveland_FRB_Vault_Door_-_brightened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACleveland_FRB_Vault_Door_-_brightened.jpg",
+        "credit": "Spamguy at English Wikipedia · CC BY 2.5 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "author": "Spamguy at English Wikipedia",
+        "author_url": "https://en.wikipedia.org/wiki/User:Spamguy",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23610",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "toys",
+      "bundle": "chinese-base",
+      "description": "它软软的，能拉得老长，最后八成会粘到你头发上。",
+      "question": "看这张特写：这种能拉长、黏糊糊的玩具叫什么？",
+      "answer": "史莱姆",
+      "wrong_answers": [
+        "橡皮泥",
+        "太空沙",
+        "气泡膜"
+      ],
+      "hints": [
+        "很多小朋友会在家里用胶水自己做。",
+        "它会慢慢从你的指缝里流下去。",
+        "大家常往里面加亮片，或者做成夜光的，它常常是绿色的，黏黏的。"
+      ],
+      "fun_fact": "史莱姆是一种奇怪的材料：放着不动时它像液体一样流，可要是猛地一拉，它却会“啪”地断开。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Green_Slime_in_hand.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGreen_Slime_in_hand.JPG",
+        "credit": "Ciphers · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Ciphers",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Ciphers",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23757",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "famous-bridges",
+      "bundle": "chinese-base",
+      "description": "独木桥、铅笔和饭桌，原材料都从这儿来。",
+      "question": "羊毛来自羊，木头来自……",
+      "answer": "大树",
+      "wrong_answers": [
+        "石头",
+        "云朵",
+        "鱼儿"
+      ],
+      "hints": [
+        "它长在森林里。",
+        "它有叶子和枝条。",
+        "松鼠很爱往它身上爬。"
+      ],
+      "fun_fact": "瑞士卢塞恩的卡佩尔廊桥始建于14世纪，是欧洲最古老的木制廊桥之一。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Yarn_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AYarn_ball.jpg",
+        "credit": "Lori from New York, NY, United States · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Lori from New York, NY, United States",
+        "author_url": "https://www.flickr.com/photos/74405061@N00",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23780",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "rivers",
+      "bundle": "chinese-base",
+      "description": "这座瀑布懒得一级一级往下走，干脆直接跳了下去。",
+      "question": "这座雨林瀑布一口气笔直落下约226米，水量比大多数高瀑布大得多。它是哪座瀑布？",
+      "answer": "凯厄图尔瀑布",
+      "wrong_answers": [
+        "安赫尔瀑布",
+        "伊瓜苏瀑布",
+        "戈克塔瀑布"
+      ],
+      "hints": [
+        "它在南美洲北部的热带雨林里。",
+        "它在波塔罗河上。",
+        "它是圭亚那的骄傲。"
+      ],
+      "fun_fact": "凯厄图尔瀑布的高度大约是尼亚加拉瀑布的四倍。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kaieteur_Falls_Guyana_%282%29_2007.jpg/3840px-Kaieteur_Falls_Guyana_%282%29_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AKaieteur_Falls_Guyana_%282%29_2007.jpg",
+        "credit": "Bill Cameron · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Bill Cameron",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23890",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "vegetables",
+      "bundle": "chinese-base",
+      "description": "外婆非让你吃光的那盘配菜，不吃完谁都别想提甜点。",
+      "question": "看视频：锅里正在炖的是什么蔬菜？",
+      "answer": "四季豆",
+      "wrong_answers": [
+        "芦笋",
+        "秋葵",
+        "西兰花"
+      ],
+      "hints": [
+        "它是一种植物的豆荚，趁嫩的时候整根吃。",
+        "同一种植物的种子留着长熟、晒干，就是红腰豆、黑芸豆这些干豆。",
+        "细长、脆嫩的豆荚，川菜里常和辣椒、蒜一起干煸。"
+      ],
+      "fun_fact": "以前四季豆的豆荚接缝处有一根硬“筋”，得用手撕掉，直到19世纪末农民才培育出无筋品种。",
+      "media": {
+        "type": "video",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mediterranean_Braised_Green_Beans_with_Mint_and_Feta%2C_by_America%27s_Test_Kitchen.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMediterranean_Braised_Green_Beans_with_Mint_and_Feta%2C_by_America%27s_Test_Kitchen.webm",
+        "credit": "Le Creuset · CC BY 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 3.0",
+        "license_url": null,
+        "author": "Le Creuset",
+        "author_url": null,
+        "excerpt": {
+          "start": 9,
+          "end": 10.5
+        }
+      },
+      "background": null
+    },
+    {
+      "id": "q-23911",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "plants",
+      "bundle": "chinese-base",
+      "description": "好几天慢悠悠的开花过程，被压缩得比打个喷嚏还快。",
+      "question": "看一看：延时视频里正在开放的是什么花？它常在冬天从一个大鳞茎在室内养出来。",
+      "answer": "朱顶红",
+      "wrong_answers": [
+        "郁金香",
+        "扶桑花",
+        "牡丹花"
+      ],
+      "hints": [
+        "它的几朵大花一起长在一根又高又空心、没有叶子的花茎顶端。",
+        "每朵花像一个张开的大喇叭，有六片花瓣，长长的雄蕊伸在外面。",
+        "它常在春节前后开花，很受欢迎；它的中文名有三个字，拼音以 Z 开头。"
+      ],
+      "fun_fact": "朱顶红常被叫作“孤挺花”，其实它原产南美洲，真正的孤挺花属植物野生在南非。",
+      "media": {
+        "type": "video",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Time-lapse_video_of_a_Hippeastrum_cultivar.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATime-lapse_video_of_a_Hippeastrum_cultivar.ogv",
+        "credit": "Amada44 · CC BY 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 3.0",
+        "license_url": null,
+        "author": "Amada44",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-23935",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "famous-scientists",
+      "bundle": "chinese-base",
+      "description": "宇宙一直在变大，可根本没人要求它这么做。",
+      "question": "2018年，天文学家投票决定给哈勃定律改名，加上这位最先推导出它的神父兼物理学家。他是谁？",
+      "answer": "乔治·勒梅特",
+      "wrong_answers": [
+        "维斯托·斯里弗",
+        "亚历山大·弗里德曼",
+        "弗雷德·霍伊尔"
+      ],
+      "hints": [
+        "20世纪20年代，他曾在剑桥大学和麻省理工学院学习。",
+        "他常被称为“大爆炸理论之父”。",
+        "他是比利时人，母语是法语。"
+      ],
+      "fun_fact": "勒梅特在1927年就发表了宇宙膨胀的观点，比哈勃那篇著名论文早了两年。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Georges_Lema%C3%AEtre_and_Arthur_Eddington_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGeorges_Lema%C3%AEtre_and_Arthur_Eddington_1938.jpg",
+        "credit": "Author unknown · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Author unknown",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-24097",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "legends-and-superstitions",
+      "bundle": "chinese-base",
+      "description": "哥本哈根被拍照最多的“居民”，也是最有耐心的一位。",
+      "question": "这座有名的雕像坐在哥本哈根的海边。它刻画的是哪种传说中的生物？",
+      "answer": "美人鱼",
+      "wrong_answers": [
+        "仙女",
+        "天使",
+        "精灵"
+      ],
+      "hints": [
+        "她属于大海。",
+        "看看她的腿：末端长着很特别的东西。",
+        "她的下半身是一条带鳞片的长尾巴。"
+      ],
+      "fun_fact": "小美人鱼雕像1913年在哥本哈根落成，灵感来自丹麦作家安徒生的童话。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Expo_2010_Denmark_Pavilion-_Little_Mermaid_Statue_from_Copenhagen_Harbor_01.jpg/3840px-Expo_2010_Denmark_Pavilion-_Little_Mermaid_Statue_from_Copenhagen_Harbor_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AExpo_2010_Denmark_Pavilion-_Little_Mermaid_Statue_from_Copenhagen_Harbor_01.jpg",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-24752",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "capital-cities",
+      "bundle": "chinese-base",
+      "description": "这座城市撕掉旧名牌，从此头也不回。",
+      "question": "金沙萨曾以一位比利时国王命名，叫“利奥波德维尔”。它是哪一年改用现名的？",
+      "answer": "1966年",
+      "wrong_answers": [
+        "1908年",
+        "1945年",
+        "1997年"
+      ],
+      "hints": [
+        "新名字来自这座城市发展起来之前当地的一个村庄。",
+        "蒙博托总统把许多地名改掉，去除殖民时代的名字。",
+        "那是20世纪60年代中期。"
+      ],
+      "fun_fact": "金沙萨和布拉柴维尔隔着刚果河相望，除了罗马和梵蒂冈之外，它们是世界上距离最近的两座首都。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/A_view_of_Congo_River_from_Kinshasa%2C_Democratic_Republic_of_the_Congo_%28DRC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AA_view_of_Congo_River_from_Kinshasa%2C_Democratic_Republic_of_the_Congo_%28DRC%29.jpg",
+        "credit": "EdwinAlden.1995 · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "EdwinAlden.1995",
+        "author_url": "https://commons.wikimedia.org/wiki/User:EdwinAlden.1995",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25257",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "traditional-dress",
+      "bundle": "chinese-base",
+      "description": "这套衣服宽大得都该有自己的门牌号了。",
+      "question": "阿格巴达是约鲁巴族男子穿的宽大敞口长袍，是三件套的最外层。另外两件是什么？",
+      "answer": "长衬衫和长裤",
+      "wrong_answers": [
+        "裹裙和腰带",
+        "短夹克和及膝短裤",
+        "披肩和宽腰带"
+      ],
+      "hints": [
+        "阿格巴达来自尼日利亚及其周边国家。",
+        "里面的两件平时也可以单独穿。",
+        "一件穿在上身，另一件把两条腿都盖住。"
+      ],
+      "fun_fact": "阿格巴达的袖子太宽了，人们常常把它们折起来搭在肩上。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/2010_street_Lagos_Nigeria_4577464660.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A2010_street_Lagos_Nigeria_4577464660.jpg",
+        "credit": "satanoid from Austin, TX, USA · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "satanoid from Austin, TX, USA",
+        "author_url": "https://www.flickr.com/people/72476440@N00",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25375",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "famous-landmarks",
+      "bundle": "chinese-base",
+      "description": "高峰时段，从唯一不堵车的地方拍摄：天上。",
+      "question": "看视频：一列通勤列车正驶向市中心的一座超高塔楼。这是哪座城市？",
+      "answer": "多伦多",
+      "wrong_answers": [
+        "温哥华",
+        "蒙特利尔",
+        "西雅图"
+      ],
+      "hints": [
+        "那座高塔靠近顶部有一家餐厅，会慢慢地转一整圈。",
+        "这座城市坐落在北美五大湖之一的湖边。",
+        "它是加拿大最大的城市。"
+      ],
+      "fun_fact": "多伦多的加拿大国家电视塔高约553米，30多年里一直是世界最高的独立式建筑，直到2007年被迪拜的哈利法塔超过。",
+      "media": {
+        "type": "video",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Go_Train_arriving_into_downtown_Toronto.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AGo_Train_arriving_into_downtown_Toronto.webm",
+        "credit": "Lucastphotography · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": null,
+        "author": "Lucastphotography",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25496",
+      "status": "approved",
+      "difficulty": 15,
+      "subcategory": "pop-music",
+      "bundle": "chinese-base",
+      "description": "这场演出最好的座位，全被古罗马人的幽灵占了。",
+      "question": "1971年，一支摇滚乐队在这座古罗马圆形剧场里拍了一场演唱会，现场一个观众都没有。是哪支乐队？",
+      "answer": "平克·弗洛伊德",
+      "wrong_answers": [
+        "齐柏林飞艇",
+        "谁人乐队",
+        "深紫乐队"
+      ],
+      "hints": [
+        "这座圆形剧场所在的古城，在公元79年被火山掩埋。",
+        "这支乐队来自伦敦，以又长又空灵的歌曲和盛大的灯光秀著称。",
+        "这支乐队后来推出了专辑《月之暗面》。"
+      ],
+      "fun_fact": "2016年，吉他手大卫·吉尔摩重返庞贝圆形剧场，这一次台下坐满了真正的观众。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Amphitheatre_%28Pompeii%29_-_Arena_inside.jpg/3840px-Amphitheatre_%28Pompeii%29_-_Arena_inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAmphitheatre_%28Pompeii%29_-_Arena_inside.jpg",
+        "credit": "Commonists · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Commonists",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Commonists",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25517",
+      "status": "approved",
+      "difficulty": 14,
+      "subcategory": "history",
+      "bundle": "chinese-base",
+      "description": "这首曲子在每次颁奖典礼上都昂首挺胸，直到整个国家悄悄离场。",
+      "question": "听一听：这是一个已经不存在的国家的国歌。是哪个国家？",
+      "answer": "东德",
+      "wrong_answers": [
+        "苏联",
+        "南斯拉夫",
+        "捷克斯洛伐克"
+      ],
+      "hints": [
+        "这个国家成立于1949年，正是二战结束后不久，存在了大约40年。",
+        "以这么小的国家来说，它的运动员拿到的奥运奖牌多得惊人。",
+        "一堵著名的墙倒下后不到一年，这个国家就在1990年结束了。"
+      ],
+      "fun_fact": "从20世纪70年代初起，这首国歌通常只奏不唱，因为歌词里的“德国，统一的祖国”已不再符合官方路线。",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Auferstanden_Aus_Ruinen_%28Instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AAuferstanden_Aus_Ruinen_%28Instrumental%29.ogg",
+        "credit": "Hanns Eisler · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": null,
+        "author": "Hanns Eisler",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/DSC_9706_%287024564927%29.jpg/3840px-DSC_9706_%287024564927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADSC_9706_%287024564927%29.jpg",
+        "credit": "The United States Army Band · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "The United States Army Band",
+        "author_url": "https://www.flickr.com/people/23690396@N02"
+      }
+    },
+    {
+      "id": "q-25682",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "ancient-chinese-maths",
+      "bundle": "chinese-base",
+      "description": "一位诗人、一把酒壶和一位数学老师走进了一家酒馆。",
+      "question": "李白提壶打酒，遇店酒加一倍，见花喝一斗。三遇店和花后，酒正好喝光。壶中原有多少酒？",
+      "answer": "7/8斗",
+      "wrong_answers": [
+        "1斗",
+        "3/4斗",
+        "1/2斗"
+      ],
+      "hints": [
+        "从喝光的酒壶往回推。",
+        "最后一次见花前壶里有1斗，所以最后一次遇店前有1/2斗。",
+        "答案比1斗少一点，分母是8。"
+      ],
+      "fun_fact": "“李白打酒”这类题要用“倒推法”来解，中国小学生至今还在练习这种方法。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Small_wine_pot_or_teapot_MET_SLP1713-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASmall_wine_pot_or_teapot_MET_SLP1713-1.jpg",
+        "credit": "Anonymous (Chinese artist)Unknown author · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Anonymous (Chinese artist)Unknown author",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25691",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "ancient-chinese-maths",
+      "bundle": "chinese-base",
+      "description": "梯子、墙和地面一起走进数学课，拼出了一个完美的角落。",
+      "question": "一架10米长的梯子斜靠在墙上，梯脚离墙6米。梯子顶端离地面多高？",
+      "answer": "8米",
+      "wrong_answers": [
+        "4米",
+        "7米",
+        "9米"
+      ],
+      "hints": [
+        "墙和地面互相垂直，成直角。",
+        "用勾股定理：10² = 6² + ?²。",
+        "100 − 36 = 64。"
+      ],
+      "fun_fact": "6、8、10其实就是“勾三股四弦五”的三角形放大到了2倍。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ladder_leaning_against_the_wall%2C_Peabody_Institute%2C_1_E._Mount_Vernon_Place%2C_Baltimore%2C_MD_21202_%2839542915101%29.jpg/3840px-Ladder_leaning_against_the_wall%2C_Peabody_Institute%2C_1_E._Mount_Vernon_Place%2C_Baltimore%2C_MD_21202_%2839542915101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ALadder_leaning_against_the_wall%2C_Peabody_Institute%2C_1_E._Mount_Vernon_Place%2C_Baltimore%2C_MD_21202_%2839542915101%29.jpg",
+        "credit": "Baltimore Heritage from Baltimore, MD, USA · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Baltimore Heritage from Baltimore, MD, USA",
+        "author_url": "https://www.flickr.com/people/44034762@N04",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25693",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "ancient-science-and-engineering",
+      "bundle": "chinese-base",
+      "description": "云南农民的老祖宗修好的这件“工程”，到今天还在给大家端上饭碗。",
+      "question": "我像巨大的台阶，一级一级爬上山坡。在云南元阳，我灌满水后像镜子一样闪亮，农民在我身上种水稻。我是什么？",
+      "answer": "梯田",
+      "wrong_answers": [
+        "盐田",
+        "鱼塘",
+        "绿洲"
+      ],
+      "hints": [
+        "人们花了几百年，一锄一锄把我修出来。",
+        "我平平的台阶能挡住雨水，不让泥土冲下山。",
+        "哈尼族人世世代代在红河两岸的山坡上修我，最多能有几千级。"
+      ],
+      "fun_fact": "云南红河哈尼梯田在2013年被列入联合国教科文组织《世界遗产名录》。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Yunnan_riziere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AYunnan_riziere.jpg",
+        "credit": "Guy Lebègue · CC BY-SA 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Guy Lebègue",
+        "author_url": "https://commons.wikimedia.org/wiki/Category:Photos_by_Guy_Leb%C3%A8gue",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25722",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "bronzes-and-porcelain",
+      "bundle": "chinese-base",
+      "description": "这是唯一一棵从来没有哪个中国小孩被大人催着“吃完它”的白菜。",
+      "question": "台北故宫博物院这棵有名的白菜，叶子上藏着两只小虫。它是用什么雕成的？",
+      "answer": "玉石",
+      "wrong_answers": [
+        "象牙",
+        "玻璃",
+        "陶瓷"
+      ],
+      "hints": [
+        "它是清朝的作品，曾经收藏在北京的紫禁城里。",
+        "雕刻师巧妙地利用材料本身的白色和绿色部分，雕出了菜帮和菜叶。",
+        "几千年来，中国人一直钟爱这种温润的绿色石头。"
+      ],
+      "fun_fact": "藏在叶子上的小虫是一只螽斯和一只蝗虫，很多人认为它们寓意多子多孙。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Jadeite_Cabbage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AJadeite_Cabbage.jpg",
+        "credit": "CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": ".mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}Wikidata has entry The Palace Museum (Q2047427) with data related to this item.",
+        "author_url": "https://commons.wikimedia.org/wiki/File:Wikidata-logo.svg",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25753",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "calligraphy",
+      "bundle": "chinese-base",
+      "description": "一年里只有这个时候，在大门上写字才算懂礼貌。",
+      "question": "过春节时，家家户户会在门两边贴上这样的红纸毛笔字。它们是用来做什么的？",
+      "answer": "祝愿新年好运",
+      "wrong_answers": [
+        "标明门牌号码",
+        "驱赶家里蚊子",
+        "邀请客人参加婚礼"
+      ],
+      "hints": [
+        "它们在新年快到的时候贴上去。",
+        "上面的字写的是幸福、健康和财富。",
+        "它们叫作春联。"
+      ],
+      "fun_fact": "在用红纸之前，人们过年时会在门上挂桃木板，叫作“桃符”。",
+      "media": {
+        "type": "image",
+        "role": "essential",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mayor%27s_Spring_Festival_Couplets.jpg/3840px-Mayor%27s_Spring_Festival_Couplets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMayor%27s_Spring_Festival_Couplets.jpg",
+        "credit": "Laxthree · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Laxthree",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Laxthree&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25767",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "china-at-the-olympics",
+      "bundle": "chinese-base",
+      "description": "一支毛茸茸的欢迎团，还是“全家桶”套装。",
+      "question": "2008年北京奥运会的吉祥物福娃一共有几个？",
+      "answer": "5个",
+      "wrong_answers": [
+        "4个",
+        "6个",
+        "8个"
+      ],
+      "hints": [
+        "其中一个是大熊猫，名叫晶晶。",
+        "每个福娃代表一种不同的动物或象征，比如鱼或奥运圣火。",
+        "数一数一只手有几根手指。"
+      ],
+      "fun_fact": "把贝贝、晶晶、欢欢、迎迎、妮妮名字的第一个字连起来读，谐音就是“北京欢迎你”。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/DSCF0644_A_bustling_night_market_stall_in_Thailand_filled_with_colorful_toys_accessories_and_shoppers_browsing_under_bright_pink_signs_advertising_items_for_20_baht.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADSCF0644_A_bustling_night_market_stall_in_Thailand_filled_with_colorful_toys_accessories_and_shoppers_browsing_under_bright_pink_signs_advertising_items_for_20_baht.jpg",
+        "credit": "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "PattayaPatrol",
+        "author_url": "https://www.flickr.com/people/PattayaPatrol/",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25787",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "chinese-animated-films",
+      "bundle": "chinese-base",
+      "description": "天庭的“送娃快递部”这回好像把件送错了。",
+      "question": "在电影《哪吒之魔童降世》（2019）里，哪吒是魔丸转世。那灵珠转世成了谁？",
+      "answer": "敖丙",
+      "wrong_answers": [
+        "太乙真人",
+        "李靖",
+        "敖光"
+      ],
+      "hints": [
+        "灵珠被申公豹偷走了。",
+        "它被带到了海底的龙宫。",
+        "他是龙王的儿子，后来成了哪吒最好的朋友。"
+      ],
+      "fun_fact": "魔丸和灵珠原本是同一颗混元珠，被一分为二。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sacred_Lotus_in_a_Pond_2.jpg/3840px-Sacred_Lotus_in_a_Pond_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASacred_Lotus_in_a_Pond_2.jpg",
+        "credit": "Daftation · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Daftation",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Daftation",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25791",
+      "status": "approved",
+      "difficulty": 1,
+      "subcategory": "chinese-birds-and-water-life",
+      "bundle": "chinese-base",
+      "description": "十二只动物，一本日历，还有一场谁排第一的大争吵。",
+      "question": "十二生肖里唯一的鸟是哪一个？",
+      "answer": "鸡",
+      "wrong_answers": [
+        "牛",
+        "马",
+        "狗"
+      ],
+      "hints": [
+        "想一想，哪一个身上长着羽毛？",
+        "另外三个都是哺乳动物。",
+        "它会下蛋，头顶上还有红红的冠子。"
+      ],
+      "fun_fact": "中国古书称赞鸡有“五德”，其中一条就是天亮时总是准时打鸣。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg/3840px-Chinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AChinese_New_Year_Celebrations_with_Lanterns_in_Singapore.jpg",
+        "credit": "Dileep Kaluaratchie · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dileep Kaluaratchie",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Dileepdck&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25796",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "chinese-birds-and-water-life",
+      "bundle": "chinese-base",
+      "description": "班级合影里个子最高的那个同学，古代版。",
+      "question": "补全这个形容人出众的成语：鹤立__群。空格里该填哪个字？",
+      "answer": "鸡",
+      "wrong_answers": [
+        "鸭",
+        "鸟",
+        "羊"
+      ],
+      "hints": [
+        "和这种动物站在一起，鹤显得又高又优雅。",
+        "农家院子里常养这种动物。",
+        "它的雄性每天一早打鸣叫人起床。"
+      ],
+      "fun_fact": "这个成语出自《世说新语》，说的是嵇康的儿子嵇绍站在人群中格外出众。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Red-crowned_Crane_at_the_Cincinnati_Zoo.png/3840px-Red-crowned_Crane_at_the_Cincinnati_Zoo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARed-crowned_Crane_at_the_Cincinnati_Zoo.png",
+        "credit": "HAV0Xunderscore · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "HAV0Xunderscore",
+        "author_url": "https://commons.wikimedia.org/wiki/User:HAV0Xunderscore",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25815",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "chinese-cartoons",
+      "bundle": "chinese-base",
+      "description": "世界上最慢的一趟远行，配上世界上最奇怪的一群保镖。",
+      "question": "我是一位善良的和尚，骑着白马去西天取经，一只猴子、一头猪和一个沉默的大个子保护我。我是谁？",
+      "answer": "唐三藏",
+      "wrong_answers": [
+        "孙悟空",
+        "猪八戒",
+        "沙悟净"
+      ],
+      "hints": [
+        "很多妖怪想吃我的肉，好长生不老。",
+        "我的猴子徒弟叫我“师父”。",
+        "猴子徒弟不听话时，我就念紧箍咒，让他头上的金箍越收越紧。"
+      ],
+      "fun_fact": "在小说里，他出发西行之前，唐朝皇帝和他结拜成了兄弟。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Dayan_%22Big_Wild_Goose%22_Pagoda_%289911460955%29.jpg/3840px-Dayan_%22Big_Wild_Goose%22_Pagoda_%289911460955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ADayan_%22Big_Wild_Goose%22_Pagoda_%289911460955%29.jpg",
+        "credit": "Gary Todd from Xinzheng, China · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd from Xinzheng, China",
+        "author_url": "https://www.flickr.com/people/101561334@N08",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25835",
+      "status": "approved",
+      "difficulty": 8,
+      "subcategory": "chinese-cinema",
+      "bundle": "chinese-base",
+      "description": "春节回家：纸面上很简单，现实中是一部喜剧片。",
+      "question": "2010年的公路喜剧《人在囧途》里，徐峥演一位老板。和他同行的那个憨厚善良的打工者是谁演的？",
+      "answer": "王宝强",
+      "wrong_answers": [
+        "黄渤",
+        "沈腾",
+        "葛优"
+      ],
+      "hints": [
+        "他小时候在少林寺学过武术。",
+        "他因电影《天下无贼》成名。",
+        "他在电视剧《士兵突击》里演许三多。"
+      ],
+      "fun_fact": "两人在2012年的《人再囧途之泰囧》里再次搭档，这是第一部票房突破10亿元的国产电影。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Zhengzhou_East_Railway_Station_Concourse_Balcony_View.jpg/3840px-Zhengzhou_East_Railway_Station_Concourse_Balcony_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AZhengzhou_East_Railway_Station_Concourse_Balcony_View.jpg",
+        "credit": "Henrysz · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Henrysz",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Henrysz",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25840",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "chinese-cities",
+      "bundle": "chinese-base",
+      "description": "这座城市的名字出现在菜单上的次数，比它的桥还多。",
+      "question": "世界各地的餐馆都卖一道以扬州命名的菜。请补全它的名字：“扬州……”",
+      "answer": "炒饭",
+      "wrong_answers": [
+        "烤鸭",
+        "火锅",
+        "牛肉面"
+      ],
+      "hints": [
+        "它要在大火上不停翻动着做。",
+        "里面常有鸡蛋、虾仁、火腿和豌豆。",
+        "最好用前一天煮好、放凉的米来做。"
+      ],
+      "fun_fact": "好厨师做扬州炒饭，能让每一粒米都裹上蛋液，而且粒粒分明。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/%E6%89%AC%E5%B7%9E%E7%98%A6%E8%A5%BF%E6%B9%96%2C_2009-01-28_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%89%AC%E5%B7%9E%E7%98%A6%E8%A5%BF%E6%B9%96%2C_2009-01-28_03.jpg",
+        "credit": "江上清风1961 · CC BY 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "author": "江上清风1961",
+        "author_url": "https://web.archive.org/web/20161013111847/http://www.panoramio.com/user/1400530?with_photo_id=18379077",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25878",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "chinese-kitchen",
+      "bundle": "chinese-base",
+      "description": "一颗蛋去参加了一场超长的派对，回来时已经完全变了样。",
+      "question": "你在吃皮蛋豆腐。皮蛋通常是哪种禽类下的蛋？",
+      "answer": "鸭子",
+      "wrong_answers": [
+        "鸡",
+        "鹅",
+        "鸽子"
+      ],
+      "hints": [
+        "这种禽类喜欢待在水边。",
+        "它的脚上有蹼。",
+        "北京有一道名菜，就是烤这种禽类。"
+      ],
+      "fun_fact": "皮蛋的英文名意思是“百年蛋”，其实它只是用黏土、草木灰、石灰和盐裹着腌上几周到几个月。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tofu_with_Century_Egg_01.jpg/3840px-Tofu_with_Century_Egg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATofu_with_Century_Egg_01.jpg",
+        "credit": "Tbatb · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tbatb",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Tbatb&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-25900",
+      "status": "approved",
+      "difficulty": 10,
+      "subcategory": "chinese-mountains",
+      "bundle": "chinese-base",
+      "description": "一座山睡了好长好长的觉，头顶上还放着一大盆洗澡水。",
+      "question": "长白山天池是一座火山的火山口湖。这座火山上一次大喷发是在什么时候？",
+      "answer": "约1000年前",
+      "wrong_answers": [
+        "约100年前",
+        "约10万年前",
+        "约1000万年前"
+      ],
+      "hints": [
+        "这座火山并没有“死”，科学家至今还在密切监测它。",
+        "那次喷发发生时，中国还有皇帝在位。",
+        "科学家把它叫作“千年大喷发”。"
+      ],
+      "fun_fact": "“千年大喷发”发生在公元946年前后，是近2000年来地球上最大的火山喷发之一，火山灰一直飘到了日本。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tianchi_Lake_of_Changbai_20130714.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ATianchi_Lake_of_Changbai_20130714.jpeg",
+        "credit": "颐园新居 · CC BY-SA 3.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "颐园新居",
+        "author_url": "https://commons.wikimedia.org/wiki/User:%E9%A2%90%E5%9B%AD%E6%96%B0%E5%B1%85",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26086",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "dream-of-the-red-chamber",
+      "bundle": "chinese-base",
+      "description": "八条腿、两只钳，外加一下午写不完的诗。",
+      "question": "大观园秋日螃蟹宴后，诗社写了一组咏哪种花的诗？",
+      "answer": "菊花",
+      "wrong_answers": [
+        "海棠",
+        "梅花",
+        "牡丹"
+      ],
+      "hints": [
+        "诗社第一次起社时，咏的是另一种花。",
+        "那天的诗题有“忆×”“访×”“梦×”等。",
+        "它是重阳节的代表花。"
+      ],
+      "fun_fact": "那次诗会上，林黛玉的三首诗包揽了前三名。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hairy_crab_cut_in_half.jpg/3840px-Hairy_crab_cut_in_half.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHairy_crab_cut_in_half.jpg",
+        "credit": "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Fumikas Sagisavas",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Fumikas_Sagisavas",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26101",
+      "status": "approved",
+      "difficulty": 5,
+      "subcategory": "dynasties-overview",
+      "bundle": "chinese-base",
+      "description": "吵了500多年的架，终于有人吵赢了。",
+      "question": "《朝代歌》里，“春秋和战国”唱完了周朝的故事。紧接着唱到的是哪个朝代？",
+      "answer": "秦",
+      "wrong_answers": [
+        "汉",
+        "隋",
+        "晋"
+      ],
+      "hints": [
+        "它结束了诸侯混战的局面。",
+        "它的第一位君主自称“始皇帝”。",
+        "西安附近，它的兵马俑至今还在守护一座陵墓。"
+      ],
+      "fun_fact": "公元前221年，最后一个诸侯国齐国投降，战国时代就此结束。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Warring_States_Bronze_Jian_%28Sword%29_07.jpg/3840px-Warring_States_Bronze_Jian_%28Sword%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AWarring_States_Bronze_Jian_%28Sword%29_07.jpg",
+        "credit": "Gary Todd · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Gary Todd",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26105",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "early-china",
+      "bundle": "chinese-base",
+      "description": "一群古代彩陶罐拍全家福，结果有个不请自来的混进了合影。",
+      "question": "下面哪处新石器时代遗址不属于仰韶文化？",
+      "answer": "良渚遗址",
+      "wrong_answers": [
+        "半坡遗址",
+        "姜寨遗址",
+        "庙底沟遗址"
+      ],
+      "hints": [
+        "仰韶先民住在黄河边，种的是粟。",
+        "这个“外人”属于更晚的一种文化，出名的是玉器，不是彩陶。",
+        "它以玉琮和一座巨大的古城闻名，2019年列入世界遗产。"
+      ],
+      "fun_fact": "半坡出土的人面鱼纹彩陶盆上，画着一张嘴边衔着鱼的人脸，是中国新石器时代最有名的图案之一。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/20241110_Painted_Pottery_Basin%2C_Dahecun_Site%2C_Yangshao_Culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A20241110_Painted_Pottery_Basin%2C_Dahecun_Site%2C_Yangshao_Culture.jpg",
+        "credit": "Windmemories · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Windmemories",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Windmemories",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26232",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "journey-to-the-west",
+      "bundle": "chinese-base",
+      "description": "最“基层”的地方官，就在你脚底下上班。",
+      "question": "农民常在田边修一座小小的土地公庙。他们向土地公祈求什么？",
+      "answer": "庄稼丰收",
+      "wrong_answers": [
+        "金榜题名",
+        "出海平安",
+        "打仗获胜"
+      ],
+      "hints": [
+        "在《西游记》里，孙悟空一喊，他就从地里钻出来。",
+        "农民春天和秋天都要给他上供。",
+        "想想他的小庙旁边，地里长的是什么。"
+      ],
+      "fun_fact": "孙悟空常常把土地公叫出来，打听附近住着什么妖怪，所以土地公就像小说里的本地向导。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rebo_Shrine_%E4%BC%AF%E5%85%AC%E5%BB%9F.jpg/3840px-Rebo_Shrine_%E4%BC%AF%E5%85%AC%E5%BB%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARebo_Shrine_%E4%BC%AF%E5%85%AC%E5%BB%9F.jpg",
+        "credit": "Cun Cun · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Cun Cun",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Cun_Cun",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26289",
+      "status": "approved",
+      "difficulty": 11,
+      "subcategory": "ming-dynasty",
+      "bundle": "chinese-base",
+      "description": "中国哲学史上最长的一场“瞪眼比赛”，最后赢的是那株植物。",
+      "question": "王阳明年轻时，在父亲的庭院里盯着一种植物看了七天，想弄懂其中的道理，结果病倒了。是哪种植物？",
+      "answer": "竹子",
+      "wrong_answers": [
+        "梅花",
+        "松树",
+        "菊花"
+      ],
+      "hints": [
+        "这个故事和王阳明“格物”有关。",
+        "它是中国画里的“四君子”之一。",
+        "大熊猫整天都在吃它。"
+      ],
+      "fun_fact": "王阳明后来提出“知行合一”，认为知道和做到本是一回事。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Heart_of_the_Lake_Pavilion_in_Dunedin_Chinese_Garden_at_night.jpg/3840px-Heart_of_the_Lake_Pavilion_in_Dunedin_Chinese_Garden_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHeart_of_the_Lake_Pavilion_in_Dunedin_Chinese_Garden_at_night.jpg",
+        "credit": "Pseudopanax at English Wikipedia · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Pseudopanax at English Wikipedia",
+        "author_url": "https://en.wikipedia.org/wiki/User:Pseudopanax",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26601",
+      "status": "approved",
+      "difficulty": 3,
+      "subcategory": "modern-chinese-literature",
+      "bundle": "chinese-base",
+      "description": "一个不管在诗里还是生活里都永不过时的主题。",
+      "question": "冰心一次又一次写到我：心中起了风雨，她就像鸟儿归巢一样，躲进一个人的怀里。我是什么？",
+      "answer": "母爱",
+      "wrong_answers": [
+        "友情",
+        "爱国情",
+        "大自然"
+      ],
+      "hints": [
+        "我是你在家里感受到的那种爱。",
+        "在《纸船》里，冰心在远离家乡的船上叠纸船，想把它们送给最思念的人。",
+        "那个人为她做饭、照顾她，还生下了她。"
+      ],
+      "fun_fact": "冰心的《纸船》写于1923年，当时她正乘船前往美国留学。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E6%83%A0%E6%B0%91%E8%B7%AF%E8%8A%B1%E5%9C%92_Wai_Man_Road_Setting_Out_Area_water_pool_paper_boat_in_art_April_2024_R12S_02.jpg/3840px-HK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E6%83%A0%E6%B0%91%E8%B7%AF%E8%8A%B1%E5%9C%92_Wai_Man_Road_Setting_Out_Area_water_pool_paper_boat_in_art_April_2024_R12S_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E6%83%A0%E6%B0%91%E8%B7%AF%E8%8A%B1%E5%9C%92_Wai_Man_Road_Setting_Out_Area_water_pool_paper_boat_in_art_April_2024_R12S_02.jpg",
+        "credit": "Sushma Taoutom 6638 · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Sushma Taoutom 6638",
+        "author_url": "https://commons.wikimedia.org/wiki/User:Sushma_Taoutom_6638",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26625",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "peoples-republic",
+      "bundle": "chinese-base",
+      "description": "这场“长征”走得再远，也用不着一双鞋。",
+      "question": "长征系列火箭从1970年起就开始飞行。它们主要运送什么？",
+      "answer": "卫星和飞船",
+      "wrong_answers": [
+        "大城市的粮食",
+        "信件和包裹",
+        "节日用的烟花"
+      ],
+      "hints": [
+        "它们运的东西会飞得非常非常高。",
+        "它们运的东西常常绕着地球转圈。",
+        "神舟航天员和嫦娥探测器都乘过它。"
+      ],
+      "fun_fact": "1970年，中国第一颗人造卫星东方红一号在太空中播放了乐曲《东方红》。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E7%A5%9E%E8%88%9F%E5%8D%81%E4%B8%83%E5%8F%B7%E8%88%B9%E7%AE%AD%E7%BB%84%E5%90%88%E4%BD%93%E8%BD%AC%E8%BF%90%E8%87%B3%E5%8F%91%E5%B0%84%E5%8C%BA_%E8%AE%A1%E5%88%92%E8%BF%91%E6%97%A5%E6%8B%A9%E6%9C%BA%E5%AE%9E%E6%96%BD%E5%8F%91%E5%B0%841.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%A5%9E%E8%88%9F%E5%8D%81%E4%B8%83%E5%8F%B7%E8%88%B9%E7%AE%AD%E7%BB%84%E5%90%88%E4%BD%93%E8%BD%AC%E8%BF%90%E8%87%B3%E5%8F%91%E5%B0%84%E5%8C%BA_%E8%AE%A1%E5%88%92%E8%BF%91%E6%97%A5%E6%8B%A9%E6%9C%BA%E5%AE%9E%E6%96%BD%E5%8F%91%E5%B0%841.png",
+        "credit": "中国新闻社 · CC BY 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "中国新闻社",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26633",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "qin-and-han",
+      "bundle": "chinese-base",
+      "description": "一份小零食，让一个四岁孩子成了全国小朋友学习的榜样。",
+      "question": "孔融四岁时，把最小的水果留给自己，把大的让给兄弟们。是什么水果？",
+      "answer": "梨",
+      "wrong_answers": [
+        "桃",
+        "苹果",
+        "柿子"
+      ],
+      "hints": [
+        "这个故事写在《三字经》里。",
+        "这种水果多汁、甜，常在秋天吃。",
+        "这种水果的名字和“离”同音，所以人们不愿意把它切开分着吃。"
+      ],
+      "fun_fact": "孔融是孔子的第二十世孙，“融四岁，能让梨”至今仍是中国孩子要背的句子。",
+      "media": {
+        "type": "image",
+        "role": "decorative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Xia_Kui_-_Children_at_Play_-_1915.110_-_Cleveland_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AXia_Kui_-_Children_at_Play_-_1915.110_-_Cleveland_Museum_of_Art.jpg",
+        "credit": "Xia Kui · CC0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Xia Kui",
+        "author_url": null,
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-26667",
+      "status": "approved",
+      "difficulty": 9,
+      "subcategory": "table-tennis-and-badminton",
+      "bundle": "chinese-base",
+      "description": "银色很好看，前提是别总挂在你脖子上。",
+      "question": "马来西亚羽毛球名将李宗伟在中国被称为“万年老二”。他一共获得过几枚奥运银牌？",
+      "answer": "3枚",
+      "wrong_answers": [
+        "1枚",
+        "2枚",
+        "4枚"
+      ],
+      "hints": [
+        "他一共参加过四届奥运会。",
+        "他的头号对手林丹不止一次在奥运决赛中击败他。",
+        "他打进的决赛分别在2008年、2012年和2016年。"
+      ],
+      "fun_fact": "2008年首获奥运银牌后，马来西亚授予李宗伟“拿督”荣誉称号。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
+        "credit": "Vladimir Maftei, http://www.enciclopedie.info/ · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Vladimir Maftei, http://www.enciclopedie.info/",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Vladimir_Maftei&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-27409",
+      "status": "approved",
+      "difficulty": 2,
+      "subcategory": "journey-to-the-west",
+      "bundle": "chinese-base",
+      "description": "孙悟空从来不用问大人：“我是从哪儿来的？”",
+      "question": "孙悟空还没有名字的时候，出生在花果山。他是从什么里面蹦出来的？",
+      "answer": "一块仙石",
+      "wrong_answers": [
+        "一个巨桃",
+        "一朵莲花",
+        "一颗龙蛋"
+      ],
+      "hints": [
+        "他没有爸爸，也没有妈妈。",
+        "它在山顶上待了很久很久。",
+        "那东西又硬又冷，吸收了很多年的天地日月精华。"
+      ],
+      "fun_fact": "石猴敢第一个跳进水帘洞的瀑布，所以被众猴拜为猴王。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rhesus_macaque_%28Macaca_mulatta_mulatta%29%2C_male%2C_Gokarna.jpg/3840px-Rhesus_macaque_%28Macaca_mulatta_mulatta%29%2C_male%2C_Gokarna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARhesus_macaque_%28Macaca_mulatta_mulatta%29%2C_male%2C_Gokarna.jpg",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Charles J. Sharp",
+        "author_url": "https://www.wikidata.org/wiki/Q54800218",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-27506",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "noodles-and-dumplings",
+      "bundle": "chinese-base",
+      "description": "中国每座城市都有一碗面，谁说它不好吃，它就敢拿筷子跟你理论。",
+      "question": "兰州之于牛肉面，就像杭州之于……",
+      "answer": "片儿川",
+      "wrong_answers": [
+        "奥灶面",
+        "阳春面",
+        "刀削面"
+      ],
+      "hints": [
+        "这是杭州人中午最爱的一碗便宜又快的面。",
+        "它的配料有笋和雪菜。",
+        "名字的头一个字，说的就是肉被切成的样子。"
+      ],
+      "fun_fact": "片儿川讲究一个快：肉片和配料炒一下、煮一下就出锅，所以面条特别有嚼劲。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hangzhou_Skyline_against_the_West_Lake.png/3840px-Hangzhou_Skyline_against_the_West_Lake.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AHangzhou_Skyline_against_the_West_Lake.png",
+        "credit": "Y Chen · CC BY-SA 4.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Y Chen",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Unravel17&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-27519",
+      "status": "approved",
+      "difficulty": 13,
+      "subcategory": "other-traditional-festivals",
+      "bundle": "chinese-base",
+      "description": "每个考前熬通宵的人，心里都偷偷拜着这位神仙。",
+      "question": "古代读书人曾在七夕拜他。他单脚站在巨鳌头上，手握毛笔，名字和北斗七星中的几颗星相同。他是谁？",
+      "answer": "魁星",
+      "wrong_answers": [
+        "钟馗",
+        "文昌",
+        "寿星"
+      ],
+      "hints": [
+        "传说科举考试谁中头名，由他来点。",
+        "成语“独占鳌头”说的正是他这个姿势：意思是考第一。",
+        "他名字的第一个字，在“夺_”这个词里就表示拿第一名。"
+      ],
+      "fun_fact": "画家常把魁星画成“魁”字的样子，这个字由“鬼”和“斗”组成。",
+      "media": {
+        "type": "image",
+        "role": "illustrative",
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Big_Dipper_Constellation_Over_Dunes_%2838836718054%29.jpg/3840px-Big_Dipper_Constellation_Over_Dunes_%2838836718054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ABig_Dipper_Constellation_Over_Dunes_%2838836718054%29.jpg",
+        "credit": "Great Sand Dunes National Park and Preserve · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Great Sand Dunes National Park and Preserve",
+        "author_url": "https://www.flickr.com/people/94707653@N06",
+        "excerpt": null
+      },
+      "background": null
+    },
+    {
+      "id": "q-27612",
+      "status": "approved",
+      "difficulty": 4,
+      "subcategory": "chinese-zodiac",
+      "bundle": "chinese-base",
+      "description": "这只宠物没能登上日历，理由倒是很充分。",
+      "question": "听一听：这种动物不在十二生肖里。按照生肖赛跑的传说，这是为什么？",
+      "answer": "它睡过头了，老鼠没叫醒它",
+      "wrong_answers": [
+        "它半路停下来吃鱼去了",
+        "玉皇大帝忘了邀请它",
+        "它太骄傲，不愿和狗比赛"
+      ],
+      "hints": [
+        "这个故事解释了为什么两种动物至今还是冤家。",
+        "比赛前，它拜托一位朋友帮它办一件事。",
+        "比赛开始的时候，它还在做美梦呢。"
+      ],
+      "fun_fact": "人们说，从那次比赛以后，猫就一直追着老鼠不放。",
+      "media": {
+        "type": "audio",
+        "role": "essential",
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Meow_of_a_pleading_cat.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AMeow_of_a_pleading_cat.oga",
+        "credit": "Heismark · Public domain · Wikimedia Commons",
+        "provider": "commons",
+        "license": "Public domain",
+        "license_url": null,
+        "author": "Heismark",
+        "author_url": "https://commons.wikimedia.org/w/index.php?title=User:Heismark&action=edit&redlink=1",
+        "excerpt": null
+      },
+      "background": {
+        "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Red_Chinese_Lanterns_at_Night.jpg/3840px-Red_Chinese_Lanterns_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ARed_Chinese_Lanterns_at_Night.jpg",
+        "credit": "epSos .de · CC BY 2.0 · Wikimedia Commons",
+        "provider": "commons",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "epSos .de",
+        "author_url": "https://www.flickr.com/people/36495803@N05"
+      }
+    }
+  ]
+}

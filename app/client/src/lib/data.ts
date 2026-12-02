@@ -16,8 +16,11 @@ async function get(file: string, optional = false): Promise<unknown> {
   return res.json();
 }
 
-/** base's pool file of a locale: the demo's own list in a demo build (plan 174), no packs there. */
-const basePoolFile = (locale: string): string => (buildInfo().demo ? `demo/${poolFile(locale)}` : poolFile(locale));
+/** A bundle's pool file of a locale: the demo's own list in a demo build (plan 174, decision 865: both base bundles). */
+const bundlePoolFile = (locale: string, bundle = "base"): string => (buildInfo().demo ? `demo/${poolFile(locale, bundle)}` : poolFile(locale, bundle));
+
+/** The bundles of this build: the demo ships the base bundles only (decision 865). */
+const shipped = (bundles: Bundle[]): Bundle[] => bundles.filter((b) => !buildInfo().demo || b.kind === "base");
 
 /** Question locales a pool may exist for (D-78); es always has one. */
 export const LOCALES = ["es", "es-ES", "en", "de", "zh-Hans", "zh-Hant"] as const;
@@ -54,10 +57,9 @@ async function exists(file: string): Promise<boolean> {
 }
 
 /** Locales of LOCALES with a pool file: base's, or the pool of one of our base bundles listing it (zh: chinese-base);
- * the body isn't read. The demo has base's own list only. */
+ * the body isn't read. The demo has the base bundles' own lists only. */
 export async function availableLocales(): Promise<string[]> {
-  const ours = buildInfo().demo ? [] : parseBundles(await get("bundles.json"));
-  return poolLocales(LOCALES, ours, exists, basePoolFile);
+  return poolLocales(LOCALES, shipped(parseBundles(await get("bundles.json"))), exists, bundlePoolFile, bundlePoolFile);
 }
 
 /** A problem with a mod bundle at load, for the mods screen (plan 115). */
@@ -96,9 +98,9 @@ interface Loaded {
  * a broken one is left out like a pack without a file, its issues in modIssues(). Then the mods' data hooks (plan 117). */
 async function load(locale: string): Promise<Loaded> {
   const [bundles, ageGroups, subjectsFile] = await Promise.all(["bundles.json", "age-groups.json", "subjects.json"].map((f) => get(f)));
-  const pool = await readBasePool(parseBundles(bundles), locale, (f) => get(f, true), basePoolFile(locale), buildInfo().demo);
+  const pool = await readBasePool(parseBundles(bundles), locale, (f) => get(f, true), bundlePoolFile(locale), buildInfo().demo);
   const subjects = subjectIds(subjectsFile);
-  const all = parseBundles(bundles).filter((b) => !buildInfo().demo || b.id === "base").map((b) => {
+  const all = shipped(parseBundles(bundles)).map((b) => {
     if (b.source !== "mod") return b;
     const languages = b.languages.filter((l) => (LOCALES as readonly string[]).includes(l));
     issue(b, "bundle_language", b.languages.length - languages.length);
@@ -107,7 +109,7 @@ async function load(locale: string): Promise<Loaded> {
   const ours = all.filter((b) => b.source !== "mod");
   const mods = packsFor(all, locale).filter((b) => b.source === "mod");
   const [packFiles, files, modFiles] = await Promise.all([
-    Promise.all(packsFor(ours, locale).map(async (b) => [b.id, await get(poolFile(locale, b.id), true)] as const)),
+    Promise.all(packsFor(ours, locale).map(async (b) => [b.id, await get(bundlePoolFile(locale, b.id), true)] as const)),
     Promise.all(ours.map((b) => get(bundleFile(b.id, "categories.json"), true))),
     Promise.all(mods.map((b) => Promise.all([modGet(poolFile(locale, b.id)), modGet(bundleFile(b.id, "categories.json"))]))),
   ]);
