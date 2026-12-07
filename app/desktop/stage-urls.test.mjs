@@ -59,3 +59,12 @@ test("without the base pack: today's sets", () => {
   assert.equal(urls.size, 3);
   assert.deepEqual(packMedia.colombia, [shippedName(ONLY_DLC)]);
 });
+
+test("a DLC pack with an en pool only: its media ships and counts as its own", () => {
+  const EN = "https://upload.wikimedia.org/a/ab/Uk.jpg";
+  put("bundles.json", { bundles: [{ id: "base", kind: "base" }, { id: "colombia", kind: "region" }, { id: "uk", kind: "region" }] });
+  put("bundles/uk/pool.en.json", { questions: [q("u1", EN)] });
+  const { urls, packMedia } = stageUrls(tmp);
+  assert.ok(urls.has(EN));
+  assert.deepEqual(packMedia.uk, [shippedName(EN)]);
+});

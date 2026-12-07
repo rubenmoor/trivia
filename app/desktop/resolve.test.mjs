@@ -285,6 +285,18 @@ test("/media: cacheName (raw cache), else shippedName (packaged)", async () => {
   assert.equal((await media(gif)).status, 404);
 });
 
+test("/media: an en-only pack's file is served (uk has no es pool)", async () => {
+  const url = "https://x.org/uk/tower.jpg";
+  put("udata/bundles.json", JSON.stringify({ bundles: [{ id: "base", kind: "base" }, { id: "uk", kind: "region" }] }));
+  put("udata/pool.json", JSON.stringify({ questions: [] }));
+  put("udata/bundles/uk/pool.en.json", JSON.stringify({ questions: [{ media: { file_url: url } }] }));
+  put(`umedia/${cacheName(url)}`, "tower");
+  const resolve = makeResolver({ ...dirs, data: path.join(tmp, "udata"), media: path.join(tmp, "umedia") });
+  const res = await get(resolve, "/media?url=" + encodeURIComponent(url));
+  assert.equal(res.status, 200);
+  assert.equal(res.text, "tower");
+});
+
 test("/media with playable: Theora-like sources get a WebM copy beside them, the original stays", async () => {
   const ogv = "https://x.org/v/clip.ogv";
   const src = path.join(tmp, "pmedia", cacheName(ogv));

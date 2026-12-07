@@ -1,4 +1,4 @@
-// poolFiles (app/client/poolFiles.ts): a base pack's every pool (no es pool needed), a DLC pack's es pool only (decision 753). `npm test`
+// poolFiles (app/client/poolFiles.ts): every pool of every pack (decisions 66, 753). `npm test`
 import assert from "node:assert/strict";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -18,5 +18,5 @@ mkdirSync(join(tmp, "bundles", "stem"));
 
 test("pool files with shipped media", () => {
   const rel = poolFiles(`${tmp}/`).map((f) => f.slice(tmp.length + 1));
-  assert.deepEqual(rel, ["pool.json", "bundles/chinese-base/pool.en.json", "bundles/chinese-base/pool.zh-Hans.json", "bundles/colombia/pool.json"]);
+  assert.deepEqual(rel, ["pool.json", "bundles/chinese-base/pool.en.json", "bundles/chinese-base/pool.zh-Hans.json", "bundles/colombia/pool.en.json", "bundles/colombia/pool.json"]);
 });
