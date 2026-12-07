@@ -4,7 +4,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { poolUrls, shipPool, shippedName } from "./resolve.mjs";
 
-// Topic bundles ship only when all five have TOPIC_BAR questions per locale (decision 520); pool.json = es.
+// Topic bundles ship only when all five have TOPIC_BAR questions per locale (decision 520); pool.json = es; every locale pool of every pack ships (decision 66 predates locale-only packs).
 const TOPIC_BAR = 2000;
 export const poolLocale = (f) => /^pool(?:\.([\w-]+))?\.json$/.exec(f)?.[1] ?? (f === "pool.json" ? "es" : null);
 
@@ -33,7 +33,7 @@ export function stageUrls(DATA, demo = false) {
   }
   const packs = dirs
     .filter((b) => !basePacks.has(b))
-    .map((b) => [b, existsSync(path.join(DATA, "bundles", b, "pool.json")) && shipsPool(b, "pool.json") ? read(path.join(DATA, "bundles", b, "pool.json")) : new Set()]); // no pool yet: a pack without media
+    .map((b) => [b, new Set(readdirSync(path.join(DATA, "bundles", b)).filter((f) => poolLocale(f) && shipsPool(b, f)).flatMap((f) => [...read(path.join(DATA, "bundles", b, f))]))]); // every locale pool; no pool yet: a pack without media
   for (const u of read(path.join(DATA, "pool.json"))) urls.add(u);
   const owners = new Map();
   for (const [b, own] of packs) for (const u of own) owners.set(u, urls.has(u) || owners.has(u) ? null : b);

@@ -197,24 +197,20 @@ export const shipPool = (pool) => ({ ...pool, questions: pool.questions.map((q) 
 export const poolUrls = ({ questions }) =>
   new Set(questions.flatMap((q) => [q.media?.file_url, q.background?.file_url]).filter(Boolean));
 
-// Pool files in data/: es of base, of every installed pack (decision 66) and of the demo (demo/; the demo build has no
-// full pool); every locale's of a `kind: base` pack (zh: chinese-base has no es pool; decisions 753, 865), base's and the
-// demo's too. Same rule as app/client/poolFiles.ts and stage-urls.mjs.
+// Pool files in data/: every locale's of base, of every installed pack (decisions 66, 753: uk, usa, germany, spain have no
+// es pool) and of the demo (demo/; the demo build has no full pool). Same rule as app/client/poolFiles.ts and stage-urls.mjs.
 async function poolFiles(data) {
   const packs = await readdir(path.join(data, "bundles")).catch(() => []);
   const has = (file) => stat(file).then(() => true, () => false);
   const poolsIn = async (dir) => (await readdir(dir).catch(() => [])).filter((f) => /^pool(\.[\w-]+)?\.json$/.test(f)).sort().map((f) => path.join(dir, f));
-  const kinds = await readFile(path.join(data, "bundles.json"), "utf8").then((t) => JSON.parse(t).bundles, () => []);
-  const basePacks = new Set(kinds.filter((b) => b.kind === "base" && b.id !== "base").map((b) => b.id));
   const base = path.join(data, "pool.json");
   const demo = path.join(data, "demo", "pool.json");
   const demoOnly = !(await has(base)) && (await has(demo));
-  const own = async (dir, pack) => (pack ? poolsIn(dir) : [path.join(dir, "pool.json")]);
   const demoPacks = await readdir(path.join(data, "demo", "bundles")).catch(() => []);
   return [
     ...(demoOnly ? [] : [base, ...(await poolsIn(data)).filter((f) => f !== base)]),
     ...(await poolsIn(path.join(data, "demo"))),
-    ...(await Promise.all(packs.map((b) => own(path.join(data, "bundles", b), basePacks.has(b))))).flat(),
+    ...(await Promise.all(packs.map((b) => poolsIn(path.join(data, "bundles", b))))).flat(),
     ...(await Promise.all(demoPacks.map((b) => poolsIn(path.join(data, "demo", "bundles", b))))).flat(),
   ];
 }
