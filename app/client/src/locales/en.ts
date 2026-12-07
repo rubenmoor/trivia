@@ -570,6 +570,7 @@ export const en = {
       claimed: "{name}!",
       correct: "Correct, {name}!",
       timeUp: "Time's up",
+      more: "Press any button to go on",
       /** The claimer's 6 s ran out: no answer marked. */
       ranOut: "{name} ran out of time",
       /** The veil while the clock is paused. */

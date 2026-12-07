@@ -635,6 +635,7 @@ const es = {
       correct: "¡Correcto, {name}!",
       /** Nobody claimed in the 30 s. */
       timeUp: "Se acabó el tiempo",
+      more: "Pulsa cualquier botón para seguir",
       ranOut: "A {name} se le acabó el tiempo",
       /** The veil while the clock is paused. */
       paused: "Pausa",

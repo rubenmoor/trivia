@@ -18,6 +18,7 @@
   import Icon, { type IconName } from "../Icon.svelte";
   import OptionButton from "../OptionButton.svelte";
   import Prompt from "../Prompt.svelte";
+  import { sfx } from "../sound.svelte.ts";
 
   let {
     busy,
@@ -88,8 +89,10 @@
 
   function next() {
     if (busy) return;
-    if (stage === "kind") stage = kind;
-    else onnext(chosen);
+    if (stage === "kind") {
+      sfx("whoosh"); // the other steps get it from Game's transition
+      stage = kind;
+    } else onnext(chosen);
   }
 
   function back() {

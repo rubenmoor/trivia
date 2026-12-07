@@ -569,6 +569,7 @@ export const de = {
       claimed: "{name}!",
       correct: "Richtig, {name}!",
       timeUp: "Zeit abgelaufen",
+      more: "Beliebige Taste zum Weiterspielen",
       ranOut: "{name} ist die Zeit abgelaufen",
       /** The veil while the clock is paused. */
       paused: "Pause",

@@ -557,6 +557,7 @@ export const zhHans = {
       claimed: "{name}！",
       correct: "答对了，{name}！",
       timeUp: "时间到",
+      more: "按任意键继续",
       ranOut: "{name}超时了",
       paused: "暂停",
       suddenDeath: "决胜局",

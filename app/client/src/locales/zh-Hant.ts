@@ -557,6 +557,7 @@ export const zhHant = {
       claimed: "{name}！",
       correct: "答對了，{name}！",
       timeUp: "時間到",
+      more: "按任意鍵繼續",
       ranOut: "{name}超時了",
       paused: "暫停",
       suddenDeath: "決勝局",

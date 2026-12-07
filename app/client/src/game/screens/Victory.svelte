@@ -60,6 +60,7 @@
       <h1 class="title big gold">{t("screen.victory.title")}</h1>
     {/if}
     {#if game.session?.mode === "rr-coop"}<p class="milestone">{t("screen.victory.team", { names: seatNames(game.session, TEAM_NAMES) })}</p>
+    {:else if timed && session && winner >= 0}{#if !standing}<p class="milestone">{t("screen.victory.top", { name: session.seats[winner].player ?? winner + 1 })}</p>{/if}
     {:else if !competitive && game.player}<p class="milestone">{t("screen.victory.top", { name: game.player })}</p>{/if}
     {#if game.last}<AnswerPanel last={game.last} />{/if}
     <RankBars names={!!session} />

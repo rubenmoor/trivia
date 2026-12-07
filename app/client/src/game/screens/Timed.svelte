@@ -11,7 +11,7 @@
   import { t } from "../../lib/i18n.ts";
   import { pushScope, type Action } from "../../lib/input.svelte.ts";
   import type { SessionView } from "../../lib/seats.ts";
-  import { claimInput, seating } from "../../lib/seats.svelte.ts";
+  import { acting, claimInput, seating } from "../../lib/seats.svelte.ts";
   import type { Game } from "../../lib/types.ts";
   import Glyph from "../Glyph.svelte";
   import Hearts from "../Hearts.svelte";
@@ -27,7 +27,7 @@
   import SeatTag from "../SeatTag.svelte";
   import { duck, music, sfx } from "../sound.svelte.ts";
   import { cardFlip, swap } from "../swap.ts";
-  import { FLIP_MS, PRELOAD_MAX_MS, TIMED_RESULT_MS, TIMED_REVEAL_MS, sleep } from "../timing.ts";
+  import { FLIP_MS, PRELOAD_MAX_MS, TIMED_REVEAL_MS, sleep } from "../timing.ts";
 
   type Question = NonNullable<Game["question"]>;
 
@@ -36,6 +36,7 @@
     levels,
     paused = false,
     shown = true,
+    flagId = $bindable(null),
     onupdate,
     onround,
     onend,
@@ -47,6 +48,8 @@
     paused?: boolean;
     /** The fade-in is over: the question may start its clock. */
     shown?: boolean;
+    /** The question on screen, for the flag button. */
+    flagId?: string | null;
     /** Every new game from this screen's actions. */
     onupdate: (game: Game) => void;
     /** The round ended (the game is the next round's); `before`: the seats before its last question, for the hearts lost. */
@@ -81,6 +84,9 @@
   const timed = $derived(session.timed!);
   const claim = $derived(held ? null : timedOf(game).claim);
   const question = $derived(held?.question ?? game.question);
+  $effect(() => {
+    flagId = question?.id ?? null;
+  });
   const view: AnswerView = $derived({ struck: [], locked, snipe: false, target: null, hit: null, revealed, result: held && held.last.chosen === null ? null : (held?.last ?? null) }); // a time-out shows no answer
 
   /** Resolves once the media is ready (Game.svelte waits before the fade-in). */
@@ -235,6 +241,9 @@
     });
   }
 
+  /** Set while the result waits for the last player's press. */
+  let advance = $state<(() => void) | null>(null);
+
   /** An ended question: the reveal beat after a pick, the result, then the next question, round or end. */
   async function reveal(next: Game, before: SessionView) {
     const last = next.last!;
@@ -245,7 +254,8 @@
     if (leaving) return;
     revealed = true;
     sfx(last.correct ? "fanfare" : "whistle-down");
-    await sleep(TIMED_RESULT_MS);
+    await new Promise<void>((r) => (advance = r)); // the last player's button press
+    advance = null;
     if (leaving) return;
     const g = game;
     if (g.result !== null) return void ((leaving = true), onend(g));
@@ -319,6 +329,23 @@
     });
   });
 
+  // The result waits for a press of the seat that answered (anyone after a time-out, or if its device is gone).
+  $effect(() => {
+    if (!advance) return;
+    const who = held?.last.seat;
+    return pushScope({
+      name: "timed-result",
+      shared: true,
+      handle: (a: Action) => {
+        if (a.type === "menu" || a.type === "flag" || a.type === "peek" || a.type === "navigate") return false;
+        const bound = who === undefined ? null : seating.binding[who];
+        if (who !== undefined && bound && acting.seat !== who && !(acting.seat === null && typeof bound === "object" && "key" in bound)) return true;
+        advance?.();
+        return true;
+      },
+    });
+  });
+
   const name = (i: number) => session.seats[i]?.player ?? String(i + 1);
   /** The result line of the reveal. */
   const outcome = $derived.by(() => {
@@ -383,6 +410,7 @@
   {:else if outcome}
     <div class="banner glass-strong result" class:good={outcome.good}>
       <p class="claimed">{outcome.text}</p>
+      {#if advance}<p class="more">{t("screen.timed.more")}</p>{/if}
       {#if held?.last.seat !== undefined}<SeatTag {session} seat={held.last.seat} />{/if}
       {#if held?.last.seat !== undefined}<ScoreCount />{/if}
     </div>
@@ -518,6 +546,11 @@
     font-size: calc(2.6 * var(--u));
     font-weight: 800;
   }
+  .more {
+    margin: 0;
+    font-size: calc(1.2 * var(--u));
+    color: var(--slate-200);
+  }
   .ring {
     width: calc(5.5 * var(--u));
     height: calc(5.5 * var(--u));
@@ -554,7 +587,10 @@
   .seat {
     display: flex;
     align-items: center;
-    gap: calc(0.6 * var(--u));
+    flex-wrap: wrap;
+    min-width: 0;
+    box-sizing: border-box;
+    gap: calc(0.3 * var(--u)) calc(0.6 * var(--u));
     padding: calc(0.3 * var(--u)) calc(0.7 * var(--u));
     border-radius: calc(0.9 * var(--u));
     transition: opacity 0.3s, filter 0.3s;
@@ -586,5 +622,7 @@
     background: none;
     font-size: calc(1 * var(--u));
     color: var(--paper);
+    white-space: nowrap;
+    max-width: 100%;
   }
 </style>

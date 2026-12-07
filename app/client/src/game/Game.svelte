@@ -170,10 +170,13 @@
 
   const running = $derived(game !== null && game.result === null);
   /** The question the flag button acts on: the one on screen, or the one just answered. */
+  let timedFlagId = $state<string | null>(null);
   const flagTarget = $derived.by(() => {
     const id = screen === "question"
       ? (game?.question?.id ?? null)
-      : ["correct", "wrong", "victory", "next", "completed"].includes(screen)
+      : screen === "timed"
+        ? timedFlagId
+        : ["correct", "wrong", "victory", "next", "completed"].includes(screen)
         ? (game?.last?.question_id ?? null)
         : null;
     return flagsOn && id && isOurs(id) ? id : null; // mod questions: no flags, no reports (plan 93)
@@ -899,7 +902,8 @@
         bind:this={timedRef}
         {game}
         {levels}
-        paused={overlayOpen}
+        paused={overlayOpen || flagOpen}
+        bind:flagId={timedFlagId}
         shown={!black && !busy}
         onupdate={(g) => (game = g)}
         onround={toRound}
