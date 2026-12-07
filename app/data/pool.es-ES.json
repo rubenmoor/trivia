@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "10dd0c18",
+  "hash": "7a3a076d",
   "questions": [
     {
       "id": "q-0001",
@@ -132906,41 +132906,6 @@
         "license_url": null,
         "author": "Photo by Jeff Vanuga, USDA Natural Resources Conservation Service.",
         "author_url": null,
-        "excerpt": null
-      },
-      "background": null
-    },
-    {
-      "id": "q-4038",
-      "status": "approved",
-      "difficulty": 3,
-      "subcategory": "vegetables",
-      "bundle": "base",
-      "description": "Los cuentos de hadas tienen un problema serio con las cosas que no paran de crecer.",
-      "question": "Pinocho es a la nariz que crece lo que Jack, el del cuento, es a… ¿qué otra cosa que crece?",
-      "answer": "Planta de judías",
-      "wrong_answers": [
-        "Calabaza",
-        "Girasol",
-        "Trenza"
-      ],
-      "hints": [
-        "Crece en una sola noche, hasta las nubes.",
-        "Jack trepa por ella y arriba encuentra a un gigante.",
-        "Brotó de las semillas mágicas que Jack recibió a cambio de su vaca."
-      ],
-      "fun_fact": "En algunas versiones, Jack se trae del castillo del gigante una gallina que pone huevos de oro.",
-      "media": {
-        "type": "image",
-        "role": "decorative",
-        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/West_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg",
-        "credit": "Mick Garratt · CC BY-SA 2.0 · Wikimedia Commons",
-        "provider": "commons",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "author": "Mick Garratt",
-        "author_url": "https://www.geograph.org.uk/profile/343",
         "excerpt": null
       },
       "background": null

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "ceb410e5",
+  "hash": "b970e3e3",
   "questions": [
     {
       "id": "q-0001",
@@ -132801,41 +132801,6 @@
         "license_url": null,
         "author": "Photo by Jeff Vanuga, USDA Natural Resources Conservation Service.",
         "author_url": null,
-        "excerpt": null
-      },
-      "background": null
-    },
-    {
-      "id": "q-4038",
-      "status": "approved",
-      "difficulty": 3,
-      "subcategory": "vegetables",
-      "bundle": "base",
-      "description": "Märchen haben ein ernstes Problem mit Dingen, die einfach nicht aufhören zu wachsen.",
-      "question": "Bei Pinocchio ist es die Nase, die wächst. Was wächst bei Jack aus dem Märchen?",
-      "answer": "Bohnenranke",
-      "wrong_answers": [
-        "Kürbis",
-        "Sonnenblume",
-        "Haarzopf"
-      ],
-      "hints": [
-        "Über Nacht wächst es bis hinauf zu den Wolken.",
-        "Jack klettert daran hoch und trifft ganz oben auf einen Riesen.",
-        "Alles beginnt mit den Zauberbohnen, die Jack für seine Kuh bekommt."
-      ],
-      "fun_fact": "In manchen Fassungen bringt Jack aus dem Schloss des Riesen eine Henne mit, die goldene Eier legt.",
-      "media": {
-        "type": "image",
-        "role": "decorative",
-        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/West_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg",
-        "credit": "Mick Garratt · CC BY-SA 2.0 · Wikimedia Commons",
-        "provider": "commons",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "author": "Mick Garratt",
-        "author_url": "https://www.geograph.org.uk/profile/343",
         "excerpt": null
       },
       "background": null

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "58378cf7",
+  "hash": "d7f1d5e1",
   "questions": [
     {
       "id": "q-21210",
@@ -52719,41 +52719,6 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0",
         "author": "Kurmanbek",
         "author_url": "https://commons.wikimedia.org/wiki/User:Kurmanbek",
-        "excerpt": null
-      },
-      "background": null
-    },
-    {
-      "id": "q-22811",
-      "status": "approved",
-      "difficulty": 4,
-      "subcategory": "vegetables",
-      "bundle": "chinese-base",
-      "description": "童话里的东西总有个大毛病：一长起来就停不下来。",
-      "question": "匹诺曹对应会变长的鼻子，那么童话里的杰克对应会疯长的什么？",
-      "answer": "魔豆藤",
-      "wrong_answers": [
-        "大南瓜",
-        "向日葵",
-        "长辫子"
-      ],
-      "hints": [
-        "它一夜之间就长到了云端。",
-        "杰克顺着它往上爬，在顶上遇到了一个巨人。",
-        "杰克用家里的奶牛换来几粒神奇的种子，它就是从那里长出来的。"
-      ],
-      "fun_fact": "在有些版本里，杰克从巨人的城堡里带回了一只会下金蛋的母鸡。",
-      "media": {
-        "type": "image",
-        "role": "decorative",
-        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/West_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg",
-        "credit": "Mick Garratt · CC BY-SA 2.0 · Wikimedia Commons",
-        "provider": "commons",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "author": "Mick Garratt",
-        "author_url": "https://www.geograph.org.uk/profile/343",
         "excerpt": null
       },
       "background": null

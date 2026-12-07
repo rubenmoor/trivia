@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "684852f5",
+  "hash": "10f17bb2",
   "questions": [
     {
       "id": "q-21210",
@@ -52719,41 +52719,6 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0",
         "author": "Kurmanbek",
         "author_url": "https://commons.wikimedia.org/wiki/User:Kurmanbek",
-        "excerpt": null
-      },
-      "background": null
-    },
-    {
-      "id": "q-22811",
-      "status": "approved",
-      "difficulty": 4,
-      "subcategory": "vegetables",
-      "bundle": "chinese-base",
-      "description": "童話裡的東西總有個大毛病：一長起來就停不下來。",
-      "question": "匹諾曹對應會變長的鼻子，那麼童話裡的傑克對應會瘋長的什麼？",
-      "answer": "魔豆藤",
-      "wrong_answers": [
-        "大南瓜",
-        "向日葵",
-        "長辮子"
-      ],
-      "hints": [
-        "它一夜之間就長到了雲端。",
-        "傑克順著它往上爬，在頂上遇到了一個巨人。",
-        "傑克用家裡的奶牛換來幾粒神奇的種子，它就是從那裡長出來的。"
-      ],
-      "fun_fact": "在有些版本裡，傑克從巨人的城堡裡帶回了一隻會下金蛋的母雞。",
-      "media": {
-        "type": "image",
-        "role": "decorative",
-        "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/West_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AWest_Lodge%2C_a_whimsical_building_that_looks_like_it%27s_out_of_a_storybook_-_geograph.org.uk_-_7805514.jpg",
-        "credit": "Mick Garratt · CC BY-SA 2.0 · Wikimedia Commons",
-        "provider": "commons",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "author": "Mick Garratt",
-        "author_url": "https://www.geograph.org.uk/profile/343",
         "excerpt": null
       },
       "background": null
