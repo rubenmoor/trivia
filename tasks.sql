@@ -53086,6 +53086,14 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - build check (npm run check or qgen validate, full and demo): for every catalog language, a base bundle with a pool in it; else fail
 - catalogs: also fail on empty strings (satisfies Catalog misses them)
 - rg "decision 156", "decision 864", "falls back to es", plan 126 over code, plans, .md (decision 200)', '2026-12-02T16:47:28Z', '2026-12-02T17:08:10Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2451, NULL, 'improvements of controller input and others', 'exec', 'open', NULL, NULL, 'in timed competitive multiplayer:
+
+* when the claim button is "space", the caption that says `claim space` breaks the layout. fix this for good: no need to have overflowing or cut off text anywhere (right now it flows outside of the surrounding box)
+* both when a question was answered correctly and when it was answered incorrectly: the consequences are shown on the question screen, which is good; but: do not advance from there. wait for a button press instead. otherwise this is too quick to understand and read; only the last active player should have the control to advance pressing any button
+* when a player looses: it says "[other player''s name] made it to the top". that is wrong; find an intelligent solution for this
+* the flag question button is missing
+
+when selecting multiplayer (as opposed to single player): the button doesn''t play the sound that all other buttons play when advancing through the config screens', '2026-12-07T23:18:16Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
