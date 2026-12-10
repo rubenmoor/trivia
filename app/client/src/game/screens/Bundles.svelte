@@ -59,7 +59,7 @@
   /** A session's supply is checked for the whole session: the player count and rr-competitive's group per seat (decision 291). */
   const session = $derived(
     isSession(draft.mode)
-      ? { mode: draft.mode, players: seats.length, ...(draft.mode === "rr-competitive" ? { age_groups: seats.map((s) => s.group) } : {}) }
+      ? { mode: draft.mode, players: seats.length, ...(draft.mode === "rr-competitive" && !draft.endless ? { age_groups: seats.map((s) => s.group) } : {}) }
       : {},
   );
 

@@ -17,7 +17,7 @@
   import Customize from "../Customize.svelte";
   import { presetOf, stepPreset, stepUses, TOKENS } from "../jokers.ts";
   import { clamp, spanOf, stepDifficulty } from "../difficulty.ts";
-  import { defaultDraft, type ChoiceDraft } from "../choiceDraft.ts";
+  import { defaultDraft, hasEndless, type ChoiceDraft } from "../choiceDraft.ts";
   import { seatColor, type SeatDraft } from "../seats.ts";
   import Icon, { type IconName } from "../Icon.svelte";
   import OptionButton from "../OptionButton.svelte";
@@ -152,6 +152,9 @@
   }
 
   const session = $derived(mode !== "solo" && mode !== "gamemaster");
+  /** Endless: the difficulty is the skill, no age group. */
+  const withEndless = $derived(hasEndless(mode));
+  const endlessOn = $derived(withEndless && endless);
   /** «Personalizar partida»: every mode but gamemaster and timed (no jokers). */
   const jokerMode = $derived(mode !== "gamemaster" && mode !== "timed");
   const CUSTOMIZE_KEY = t("customize.openKey").toLowerCase();
@@ -170,7 +173,7 @@
   }
   const keys = $derived<Keys>({
     ...(mode === "timed" ? Object.fromEntries(PACE_OPTIONS.map((o) => [o.key, { type: "letter", key: o.key }])) : {}),
-    ...(mode === "solo" ? { [ENDLESS_KEY]: { type: "letter", key: ENDLESS_KEY } } : {}),
+    ...(withEndless ? { [ENDLESS_KEY]: { type: "letter", key: ENDLESS_KEY } } : {}),
     [VIDEO_KEY]: { type: "letter", key: VIDEO_KEY },
     [AUDIO_KEY]: { type: "letter", key: AUDIO_KEY },
     ...(jokerMode ? { [CUSTOMIZE_KEY]: { type: "letter", key: CUSTOMIZE_KEY } } : {}),
@@ -197,7 +200,7 @@
           if (section) show(section.querySelector<HTMLElement>('[data-focus-id="customize"]'), "choice", section);
           customizing = !busy;
         }
-        else if (a.type === "letter" && mode === "solo" && a.key === ENDLESS_KEY) step("endless", 1);
+        else if (a.type === "letter" && withEndless && a.key === ENDLESS_KEY) step("endless", 1);
         else if (a.type === "letter" && (a.key === VIDEO_KEY || a.key === AUDIO_KEY)) step(a.key === VIDEO_KEY ? "video" : "audio", 1);
         else if (a.type === "letter" && mode === "timed" && PACE_OPTIONS.some((o) => o.key === a.key)) setPace(PACE_OPTIONS.find((o) => o.key === a.key)!.id);
         else if (a.type === "pick" && options && a.n <= options.groups.length) pickGroup(options.groups[a.n - 1].id);
@@ -262,8 +265,8 @@
           {/each}
         </div>
       {/if}
-      {#if !(mode === "solo" && endless)}<p class="label pick-heading">{t("choice.groups")}</p>{/if}
-      {#if mode === "solo" && endless}
+      {#if !endlessOn}<p class="label pick-heading">{t("choice.groups")}</p>{/if}
+      {#if endlessOn}
         <!-- the difficulty is the skill: no age group -->
       {:else if mode === "rr-competitive"}
         <div class="seat-groups" data-nav-scroll>
@@ -294,7 +297,7 @@
       </div>
       {/if}
       <div class="lines switches">
-        {#if mode === "solo"}{@render toggle("endless", t("choice.endless"), endless, "bolt", ENDLESS_KEY)}{/if}
+        {#if withEndless}{@render toggle("endless", t("choice.endless"), endless, "bolt", ENDLESS_KEY)}{/if}
         {@render toggle("video", t("configure.video"), video, "film", VIDEO_KEY)}
         {@render toggle("audio", t("configure.audio"), audio, "speaker", AUDIO_KEY)}
       </div>
