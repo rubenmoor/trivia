@@ -57,6 +57,17 @@ Today's overlay (`Overlay.svelte`) grows into the menu, in two visibly separate 
 - Standard joker set, the same for every age group: 3 × Soplo, 1 × each other joker.
 - Customization possible but discouraged: no configure screen, only a small "Customize game" button on the age group screen; a customized game earns no achievements.
 
+### Endless (`settings.endless`, task 2454)
+Endless is a switch on a mode, not a sixth mode: no levels to clear, no win, no loss; it runs until the players quit. Engine built for solo (`engine/game.ts` `endlessStep`, `engine/endless.test.ts`); the rest follows below as specced, not built.
+- Difficulty: a running skill 1..15 (`state.endless.skill`, fractional); the table is drawn at exactly `round(skill)` (`level` = that, 15 levels of one difficulty each, `settings.difficulty` 1..15). Starts at 1.
+- Right: skill += 0.5 + 0.25 per right answer in a row (cap 1.5). Wrong: skill −= 1 + 0.5 per wrong answer in a row (cap 2.5). Clamped to 1..15; a streak lifts or drops faster, a lone slip costs less than a streak earned.
+- Points: the career's (+d² right, −1 wrong; `career.ts`), from 0 per session; may go below 0. `view().endless` = `{points, difficulty, answered, right_streak}`.
+- No `won` / `lost` / `completed`; the session ends by `abandon`. Jokers as in solo (standard set).
+- Co-op (not built): `rr-coop` with the same flag; one team skill, one team point total, turns rotate, a wrong answer lowers the skill for all, nobody is out.
+- Competitive (not built): `rr-competitive` with the flag; every seat has its own skill and points, turns in join order, nobody is out. The question's difficulty is the average of the seats' skills (rounded); only the answering seat's skill and points change, so a leader pulls the difficulty up for everybody. Ranking by session points after every question; equal points share a rank and are shown as a tie («1, 2, 2, 4»), no tie-breaker; an overtaking animates (the two rows swap places).
+- Setup (not built): the local multiplayer tile splits into «Co-operative» and «Competitive» on the mode screen; each then has one extra switch «Endless» (default off); single player gets the same switch.
+- Rules text: one block per mode in [27-rules.md](27-rules.md), «Endless» extras.
+
 ### Multiplayer modes (D-77)
 Shared by the three: no skip, no undo, no joker changes mid-game; flagging only logs (decision 60); achievements unless customized. Input per `milestone 16: Local multiplayer: game modes and controls` ([14](14-input.md) section 3): each gamepad is one player, keyboard and mouse together one player; keyboard-only sessions: one claim key per player. Built with milestone 16, each mode when its ship task lands.
 

@@ -2,7 +2,7 @@
 // (save, data, io, …) → {save, …}; inside, they mutate a transact() copy like the Python port.
 import type { Choice, Game, GameMode, JokerBudget, JokerEvent, JokerName, JokerState, Jokers, Player, Supply } from "../lib/types.ts";
 import type { ChoiceInput } from "./choice.ts";
-import { JOKERS, LIVES, STANDARD_JOKERS, checkBudget, checkCount, defaultChoice, gameChoice, mediaAllowed, paceMs, rangesFor, resolveChoice } from "./choice.ts";
+import { DIFFICULTY_MAX, JOKERS, LIVES, STANDARD_JOKERS, checkBudget, checkCount, defaultChoice, gameChoice, mediaAllowed, paceMs, rangesFor, resolveChoice } from "./choice.ts";
 import type { LevelRanges, PoolQuestion } from "./pool.ts";
 import { catKey, categoryOf, subKey, subOf } from "./pool.ts";
 import { casefold, pyLen, pySplitJoin, pyTruthy } from "./pycompat.ts";
@@ -15,6 +15,9 @@ export {
   CARDS_MAX, CHOICE_KEYS, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, LEVELS_MAX, QUESTION_MS, CLAIM_MS, STANDARD_JOKERS, defaultChoice,
   gameChoice, rangesFor, resolveChoice,
 } from "./choice.ts";
+
+/** Endless games draw at exactly the skill's difficulty: 15 levels of one difficulty each. */
+const ENDLESS_DIFFICULTY = { start: 1, end: DIFFICULTY_MAX };
 
 export const MODES: readonly GameMode[] = ["gamemaster", "solo", "rr-coop", "rr-competitive", "timed"];
 /** Playable so far (plan 36); the multiplayer modes come with milestone 16. */
@@ -288,6 +291,8 @@ export interface ChoiceArgs extends ChoiceInput {
   jokers?: unknown;
   /** rr-competitive: one age group per player, join order; a missing entry = `age_group`. */
   age_groups?: unknown;
+  /** Endless (task 2454): solo only so far; no levels, difficulty follows the answers. */
+  endless?: unknown;
   /** A session's device kind per player, join order (plan 172); an unknown entry is left out. */
   devices?: unknown;
 }
@@ -348,8 +353,10 @@ export function newGame(
   const name = cleanName(player);
   const locale = data.locale; // the question locale (plan 126): the caller loads its pool
   const { jokers: _, ...rest } = args;
-  const choice = resolveChoice(data, rest);
   const mode = args.mode ?? "gamemaster";
+  const endless = args.endless === true;
+  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (endless && mode !== "solo"))) throw new GameError("endless_invalid");
+  const choice = resolveChoice(data, endless ? { ...rest, age_group: undefined, difficulty: ENDLESS_DIFFICULTY, levels: DIFFICULTY_MAX } : rest);
   if (!(MODES as unknown[]).includes(mode)) throw new GameError("mode_unknown", { mode: String(mode) });
   if (args.answers !== undefined && mode !== "gamemaster") throw new GameError("gamemaster_only", { action: "answers" });
   const overrides = args.jokers === undefined ? {} : checkBudget(args.jokers);
@@ -364,6 +371,11 @@ export function newGame(
       work.players.push({ id: pid, name, created_on: io.now });
     }
     const state = freshState(args, choice, mode as GameMode, overrides);
+    if (endless) {
+      state.endless = { skill: 1, points: 0, right_streak: 0, wrong_streak: 0, answered: 0 };
+      state.settings.endless = true;
+      state.settings.levels = DIFFICULTY_MAX;
+    }
     deal(work, state, data, io);
     work.games.push({
       id: nextId(work.games), started_on: io.now, finished_on: null, result: null, player_id: pid,
@@ -466,6 +478,25 @@ export function pick(save: SaveData, data: EngineData, io: Io, index: number, se
   });
 }
 
+/** Endless (task 2454): a right answer lifts the skill by 0.5 + 0.25 per right answer in a row (at most 1.5), a wrong one lowers
+ * it by 1 + 0.5 per wrong answer in a row (at most 2.5); 1..DIFFICULTY_MAX. Points as the career's: d² right, −1 wrong. */
+function endlessStep(state: GameState, correct: boolean, difficulty: number): void {
+  const e = state.endless!;
+  e.answered += 1;
+  if (correct) {
+    e.points += difficulty ** 2;
+    e.skill += Math.min(0.5 + 0.25 * e.right_streak, 1.5);
+    e.right_streak += 1;
+    e.wrong_streak = 0;
+  } else {
+    e.points -= 1;
+    e.skill -= Math.min(1 + 0.5 * e.wrong_streak, 2.5);
+    e.wrong_streak += 1;
+    e.right_streak = 0;
+  }
+  e.skill = Math.min(DIFFICULTY_MAX, Math.max(1, e.skill));
+}
+
 /** The final answer: check it, record it as seen, move on (next level, won or lost). */
 export function answer(save: SaveData, data: EngineData, io: Io, index: number, seat?: unknown): { save: SaveData; state: GameState } {
   return action(save, (work) => {
@@ -486,7 +517,12 @@ export function answer(save: SaveData, data: EngineData, io: Io, index: number, 
     state.last = { question_id: q.id, chosen: index, correct, correct_index: state.answers.indexOf(q.answer), ...by };
     state.undo = before;
     let result: Result = null;
-    if (!correct) {
+    if (state.endless) {
+      endlessStep(state, correct, q.difficulty);
+      Object.assign(state, { phase: "select", level: Math.round(state.endless.skill) });
+      leaveQuestion(state);
+      deal(work, state, data, io);
+    } else if (!correct) {
       state.phase = result = "lost";
     } else if (state.level >= levelCount(state)) {
       state.phase = result = "won";
@@ -1295,6 +1331,7 @@ export function view(save: SaveData, data: EngineData, io: Io): Game | null {
     history: state.history.filter((h) => h.correct !== undefined).map((h) => ({ level: h.level, correct: h.correct! })),
     can_undo: !t && Boolean(state.undo) && result !== "abandoned" && gameMode(state) === "gamemaster",
     purged: state.purged, repeat: state.repeat, jokers,
+    ...(state.endless ? { endless: { points: state.endless.points, difficulty: state.endless.skill, answered: state.endless.answered, right_streak: state.endless.right_streak } } : {}),
     settings: state.settings, jokers_left: jokersLeft(state), question: null, last: null,
   };
   if (row.seats) {

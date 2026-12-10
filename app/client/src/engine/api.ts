@@ -126,7 +126,7 @@ export function gameAction(save: SaveData, data: EngineData, io: Io, action: str
   const index = () => pyInt("index" in body ? body.index : -1);
   const actions: Record<string, Action> = {
     new: (s) => startable(body.mode, body.dev === true) && "players" in body ? game.newSession(s, data, io, body.players, pick(body, [...game.CHOICE_KEYS, "mode", "age_groups", "devices"]))
-      : game.newGame(s, data, io, body.player, pick(body, [...game.CHOICE_KEYS, "mode"])),
+      : game.newGame(s, data, io, body.player, pick(body, [...game.CHOICE_KEYS, "mode", "endless"])),
     pick: (s) => game.pick(s, data, io, index(), body.seat),
     answer: (s) => game.answer(s, data, io, index(), body.seat),
     claim: (s) => game.claim(s, data, io, body.seat),

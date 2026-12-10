@@ -170,6 +170,15 @@ export interface TimedState {
   repeat: number;
 }
 
+/** Endless mode: `skill` 1..DIFFICULTY_MAX (fractional; `level` = its rounding), `points` as the career counts them (+d² right, −1 wrong). */
+export interface EndlessState {
+  skill: number;
+  points: number;
+  right_streak: number;
+  wrong_streak: number;
+  answered: number;
+}
+
 export interface GameState {
   level: number;
   phase: "select" | "question" | "won" | "lost" | "completed";
@@ -188,12 +197,14 @@ export interface GameState {
   repeat: boolean;
   /** timed only. */
   timed?: TimedState;
+  /** Endless mode only (task 2454): the running skill and session points. */
+  endless?: EndlessState;
   /** age_group / bundles / mode: only when the new game's request carried them (plan 27, plan 36);
    * missing mode = gamemaster. `customized`: outside gamemaster mode only. D-88: `difficulty` (then no
    * age_group), `levels` (missing 12), `cards` (missing 4), `video` / `audio` (only false; missing = allowed); D-105: `answers` (only false; missing = on). */
   settings: {
     jokers: JokerBudget; age_group?: string; bundles?: string[]; mode?: GameMode; customized?: boolean;
-    difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false; pace?: "normal";
+    difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false; pace?: "normal"; endless?: true;
   };
 }
 
@@ -233,6 +244,7 @@ const ERRORS: Record<string, string | ((p: Params) => string)> = {
     "not enough questions: " +
     (p.levels as Params[]).map((l) => `${l.seat === undefined ? "" : `seat ${l.seat} `}level ${l.level} (difficulty ${l.lo}–${l.hi}): ${l.missing} missing`).join(", "),
   no_questions: "no question for this choice",
+  endless_invalid: "endless is a switch for solo mode only",
   no_cards: "no cards on the table",
   card_invalid: (p) => `no card ${p.n}`,
   no_question: "no question to answer",

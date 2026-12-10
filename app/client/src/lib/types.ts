@@ -171,7 +171,11 @@ export interface Game {
     difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false;
     /** timed only; missing = hectic. */
     pace?: "normal";
+    /** Endless mode (task 2454): no levels to win, difficulty follows the answers. */
+    endless?: true;
   };
+  /** Endless mode only: session points and the current difficulty. */
+  endless?: { points: number; difficulty: number; answered: number; right_streak: number };
   /** Uses left in this game per joker, null = unlimited (MD-1). */
   jokers_left: JokerBudget;
   question: {
