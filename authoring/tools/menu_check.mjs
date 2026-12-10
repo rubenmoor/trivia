@@ -130,6 +130,17 @@ async function waitScreen(sel, what) {
   await sleep(700); // transitions ignore input while they run
 }
 
+/** On the Player screen; the Rules screen (once per mode) may come first: confirm it. */
+async function toPlayer(confirm) {
+  await h.waitFor(`${visibleEl("#new-player")} || ${visibleEl(".rules")}`, "player or rules screen", 15000);
+  await sleep(700);
+  if (await onScreen(".rules")) {
+    await confirm();
+    await sleep(900);
+  }
+  await waitScreen("#new-player", "player screen");
+}
+
 /** Start → Mode → Player → Choice → Bundles → the first question, one `go` per screen. */
 async function onlyConfirm(go, label) {
   at(`${label}: start`);
@@ -140,7 +151,7 @@ async function onlyConfirm(go, label) {
     await go();
     await sleep(900);
   }
-  await waitScreen("#new-player", "player screen");
+  await toPlayer(go);
   at(`${label}: player`);
   const name = await h.evaluate(`document.querySelector("#new-player").value`);
   await go();
@@ -183,7 +194,7 @@ async function checkLastChoice(name) {
   if ((await ringId()) !== "mode-gamemaster") throw new Error(`ring on ${await ringId()} after the letter, want mode-gamemaster`);
   if ((await pressed('[data-focus-id="mode-gamemaster"]')) !== "true") throw new Error("the letter didn't pick gamemaster mode");
   await key("Enter"); // «Seguir», whatever has the ring
-  await waitScreen("#new-player", "player screen");
+  await toPlayer(() => key("Enter"));
   await key("Enter"); // the most recent name
   await waitScreen(".choice", "choice screen");
   await key("Enter");
@@ -204,7 +215,7 @@ async function checkLastChoice(name) {
   }
   await h.waitFor(`document.querySelector('[data-focus-id="mode-gamemaster"]')?.getAttribute("aria-checked") === "true"`, "gamemaster preselected", 5000);
   await key("Enter");
-  await waitScreen("#new-player", "player screen");
+  await toPlayer(() => key("Enter"));
   await key("Enter");
   await waitScreen(".choice", "choice screen");
   if (!(await onScreen('[data-focus-id="config-levels"]'))) throw new Error("not the configure screen: gamemaster mode wasn't carried");
@@ -246,7 +257,7 @@ async function checkSpaceAndLetters() {
   if ((await ringId()) !== "mode-solo" || (await pressed('[data-focus-id="mode-solo"]')) !== "true") throw new Error("the standard mode's letter didn't pick it with the ring");
   at("space: Enter with the ring on a tile goes on");
   await key("Enter");
-  await waitScreen("#new-player", "player screen");
+  await toPlayer(() => key("Enter"));
   await key("Enter");
   await waitScreen(".choice", "choice screen");
   await key("Enter");
@@ -284,7 +295,7 @@ async function checkPadX() {
     await padPress(BTN.A);
     await sleep(900);
   }
-  await waitScreen("#new-player", "player screen");
+  await toPlayer(() => padPress(BTN.A));
   await padPress(BTN.A);
   await waitScreen(".choice", "choice screen");
   await padPress(BTN.A);
