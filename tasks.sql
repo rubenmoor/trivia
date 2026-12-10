@@ -53109,6 +53109,15 @@ after game mode selection, we need a uniform way to show the rules for the selec
 before translating the rules, make a suggestion for the content of the rules screen for each game mode. in english.
 
 i will review wording and UI', '2026-12-09T19:35:00Z', '2026-12-09T19:35:44Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2454, NULL, '"endless" game mode', 'exec', 'open', NULL, NULL, 'add an "endless" game mode to single player and local multiplayer
+
+in single player: endless means that there are no 12 questions of increasing difficulty. Rather, the player starts at minimum difficulty and whenever the player answers correctly, the difficulty increases. When the player answers wrong, the difficulty decreases. Think of something more intelligent than increasing/decreasing by 1. Apart from difficulty, the player scores points in an endless session. Ideally those points just correspond to the points scored already from answering questions in any mode. (In endless mode a 0-point-session is started)
+
+Difficulty can''t fall below 0 and can''t increase above the maximum.
+
+in local multiplayer, endless mode exists both: competitively and co-operatively. Think of a good way to structure the game configuration that avoids a lot of buttons explaining. Probably we should split the "local multiplayer" into "competitive" and "co-operative". the rules of co-operative endless mode in local multiplayer should be obvious. The rules for competitive endless mode in local multiplayer require some thinking. Probably, the difficulty should be an average of the players respective difficulty. It''s important to show the session-points and the rank of the players based on their current session-points after each question. Make sure to animate whenever one player takes the spot of another. Tie must be shown as tie, there is no tie-breaker.
+
+make sure to add a rules description, too', '2026-12-10T04:59:33Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
