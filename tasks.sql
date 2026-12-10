@@ -53157,8 +53157,8 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - Every game mode has its rules screen with the English text, and it shows in the game.
 - The project''s checks pass.
 - The task note lists the screens and keys, ready for the developer to review wording and layout.', '2026-12-10T05:05:07Z', '2026-12-10T05:14:56Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
-INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2461, 233, 'create tasks for plan 233: Rules screens: review and finish', 'split', 'open', 1000, NULL, 'Split plan 233 into tasks and identify all decisions that need to be made. If the plan already has tasks,
-bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-10T05:31:59Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2461, 233, 'create tasks for plan 233: Rules screens: review and finish', 'split', 'done', 1000, '2026-12-10, tasks 2462 (kept), 2463, 2464; no files', 'Split plan 233 into tasks and identify all decisions that need to be made. If the plan already has tasks,
+bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-10T05:31:59Z', '2026-12-10T05:32:38Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2462, 233, 'Rules screens: gallery shots for review and a browser check', 'work', 'open', NULL, NULL, '`task 2460` built the rules screen ([Rules.svelte](app/client/src/game/screens/Rules.svelte), keys `rules.*`) but made no pictures and did not check it in the browser.
 
 ## What to do
@@ -53174,6 +53174,33 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 ## Done when
 - The review set exists and every check above passes.
 - The task note gives the link to the set, `/gallery?set=task-<id>`.', '2026-12-10T05:31:59Z', NULL, NULL, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2463, 233, 'Rules screens: the developer''s review of the English text and layout', 'work', 'open', NULL, NULL, '`task 2462: Rules screens: gallery shots for review and a browser check` leaves a review set of the rules screens, English only (link in its note, `/gallery?set=task-2462`). The developer has not yet seen or approved the text and layout of `task 2460: Rules screens: write the English rules text for each game mode and build it into the game`. This task gets that approval, by iterative feedback.
+
+## What to do
+- First run: raise a decision with `pm decision add`: "Rules screens: approve the English text and layout?". Its body links the review set and [plans/27-rules.md](plans/27-rules.md), and shows the shots inline (`pm image add`), one per game mode. Options: approve as shown (first); change (the developer says what). Make this task pending on it (`pm task-pending-decision`) and stop.
+- Each later run, with the developer''s answer:
+  - approved: record the consequences, set the status line of [plans/27-rules.md](plans/27-rules.md) to approved, finish;
+  - changes asked: apply them to the English text (`rulesEn` in [app/client/src/locales/en.ts](app/client/src/locales/en.ts), read [app/client/src/locales/style/en.md](app/client/src/locales/style/en.md) first; the other catalogs keep the same English object) or to [Rules.svelte](app/client/src/game/screens/Rules.svelte), make the review set again (`trivia-gallery --set task-<id> --only <shots>`, English only), raise a new decision with the new shots, make this task pending on it and stop.
+- Numbers stay out of the strings (they come from the engine''s constants). No translations here.
+- A new bad wording pattern the developer names goes into the style guide.
+
+## Done when
+- A decision records the developer''s approval of the English rules text and layout.
+- The project''s checks pass after every change.', '2026-12-10T05:32:35Z', NULL, 2461, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2464, 233, 'Rules screens: translate the approved rules text into every UI language', 'work', 'open', NULL, NULL, 'The rules screens ([Rules.svelte](app/client/src/game/screens/Rules.svelte), keys `rules.*`) are English in every catalog until the developer approves the English. That approval is the result of the task this one requires; the text to translate is `rulesEn` in [app/client/src/locales/en.ts](app/client/src/locales/en.ts) as it stands then.
+
+## What to do
+- Translate `rules.*` in [es.ts](app/client/src/locales/es.ts), [de.ts](app/client/src/locales/de.ts), [zh-Hans.ts](app/client/src/locales/zh-Hans.ts) and [zh-Hant.ts](app/client/src/locales/zh-Hant.ts); in [es-ES.ts](app/client/src/locales/es-ES.ts) only where Spain''s Spanish differs from `es`.
+- Read each locale''s guide in [app/client/src/locales/style/](app/client/src/locales/style/) first: glossary terms (mode names, joker names, gamemaster), form of address (de: no plural address, infinitive style), button conventions. New bad patterns found go into the guide.
+- Keep the placeholders: numbers and joker names come from the engine and `joker.*.name`, never typed into a string.
+- Remove the `rules` exception from `SAME_OK` in [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs) and its comment.
+- Make a review set of the rules shots in every UI language: `trivia-gallery --set task-<id> --only <shots>` (the shots `task 2462: Rules screens: gallery shots for review and a browser check` added); look at each picture for text that overflows or is cut.
+- Update [plans/27-rules.md](plans/27-rules.md): status, "Strings" (no more English copies).
+
+## Done when
+- No catalog holds the English rules object any more; `npm run check` passes without the `rules` exception.
+- The review set exists; the task note gives its link, `/gallery?set=task-<id>`.
+- The project''s checks pass.', '2026-12-10T05:32:35Z', NULL, 2461, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
@@ -64683,6 +64710,7 @@ INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, b
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2920, 2455, '2026-12-10T05:16:27Z', '2026-12-10T05:17:08Z', 'done', NULL, 0, 'a5f51d348dbde46c4112052f96e571937709b0a8', 'app', 'claude-opus-5-5', 'f6a6c254-4e0a-4185-b8fd-4ce79c2314d5', NULL, 9, 16, 3392, 465638, 55338, 0.60373559999999993, 68716, 60, 496962, 'verify', 1, 'opus');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2921, 2455, '2026-12-10T05:17:08Z', '2026-12-10T05:29:50Z', 'done', NULL, 0, 'a5f51d348dbde46c4112052f96e571937709b0a8', 'app', 'claude-opus-5-5', '846e348b-fd04-423e-a37d-9116ceb36220', NULL, 45, 88, 20067, 3841356, 100897, 1.9771391999999997, 113893, 60, 496962, 'work', 2, 'opus');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2922, 2455, '2026-12-10T05:29:51Z', NULL, 'running', NULL, NULL, '6bb249e01da9447d2c3934a9e4603a4c46e1d149', 'app', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 496962, 'verify', 2, 'opus');
+INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2923, 2461, '2026-12-10T05:32:00Z', '2026-12-10T05:32:43Z', 'done', NULL, 0, '3bef9a2afe5945afbaff6e004743a5040b6e09ee', NULL, 'claude-fable-5-2', 'a1513eb8-e272-42fe-9555-8f0132c36963', NULL, 7, 12, 3344, 265823, 58917, 1.1296926000000003, 59336, 60, 496962, 'work', NULL, 'fable');
 
 INSERT INTO task_try (id, task_id, try, note, evidence, created_at, verdict, findings, verify_run, decided_at) VALUES (1, 2402, 1, '2026-11-19, app/client/src/engine/{game,state}.ts, engine/session.test.ts, game/screens/Timed.svelte, authoring/tools/gallery{_saves.mjs,.py}, plans/13-game-modes.md, plans/decisions.md', 'Engine takes a heart from every seat in at an unclaimed time-out (it did not before): new test "timed: an unclaimed time-out takes a life from every seat in, at once (task 2402)" in engine/session.test.ts plus updated round-end / round-12 tests; node --test session.test.ts game.test.ts: 37 pass, 0 fail. Rule recorded as decision 772: Timed mode: an unclaimed time-out costs every player still in a heart (no second heart at that round''s end, so the round-12 repeat of decision 281 stays reachable; all_at_risk = every seat in on its last heart)
 No highlighted answer on an unclaimed time-out: Playwright on the built client (npm run serve via gallery.py''s Server), real 2-seat timed session (gallery save session-2: pad + keyboard/mouse), real clock, nobody claims; DOM at the reveal: all 4 answer tiles plain "answer glass" (no right/wrong/dim), 0 badges, on both questions; screenshots /tmp/t2402/shots/q1-2-during.png, q2-3-after.png read: correct answer not marked
@@ -67301,6 +67329,8 @@ INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2456, 245
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2457, 2456);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2458, 2456);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2459, 2455);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2463, 2462);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2464, 2463);
 
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (33, 38, 'default bundles only: non-base bundles off by default');
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (99, 33, 'jokers field only: presets Estándar / Sin límite / Personalizado are back on the configure screen; Como las cartas dropped');
