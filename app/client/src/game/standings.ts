@@ -1,9 +1,10 @@
 // Endless sessions: the ranks shown after the previous question, so the next screen can animate who moved (task 2458).
-let before: number[] | null = null;
+export type Shown = { ranks: number[]; points: number[] };
+let before: Shown | null = null;
 
-/** The ranks last shown, and remember `now` for next time. */
-export function swapMemory(now: number[]): number[] | null {
-  const was = before && before.length === now.length ? before : null;
+/** The ranks and points last shown, and remember `now` for next time. */
+export function swapMemory(now: Shown): Shown | null {
+  const was = before && before.ranks.length === now.ranks.length ? before : null;
   before = now;
   return was;
 }

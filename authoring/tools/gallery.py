@@ -1122,7 +1122,7 @@ def endless_standings(r):
     """Endless rr-competitive after a question (task 2458): before an overtake, after it, and a tie."""
     for name, seed, frozen in (("endless-rank-before", [2, 3, 1], True), ("endless-rank-change", [2, 3, 1], False)):
         rr_question(r, "endless-q")
-        r.page.evaluate(f"window.__galleryStandingsFrom = {seed}; window.__galleryStandings = {str(frozen).lower()}")
+        r.page.evaluate(f"window.__galleryStandingsFrom = {seed}; window.__galleryStandingsPtsFrom = [2, 0, 5]; window.__galleryStandings = {str(frozen).lower()}")
         r.answer(r.meta["endless-q"]["right"])
         r.wait("main .result", 30000)
         r.settle(3)

@@ -17,10 +17,13 @@
 
   const now = $derived(session.seats.map((s) => s.rank ?? 1));
   const team = $derived(session.mode === "rr-coop");
+  const nowPts = $derived(session.seats.map((s) => s.points ?? 0));
   const tied = $derived((i: number) => { const r = shown.length ? shown : now; return r.filter((x) => x === r[i]).length > 1; });
 
   // `shown` starts at the ranks of the last screen, then jumps to the new ones.
   let shown = $state<number[]>([]);
+  /** Points of the same screen as `shown`: old during the beat, so equal points never sit on different ranks. */
+  let shownPts = $state<number[]>([]);
   /** Seats that climbed since the last question. */
   let up = $state(new Set<number>());
   let timer: ReturnType<typeof setTimeout> | undefined;
@@ -29,15 +32,19 @@
 
   onMount(() => {
     // gallery: `__galleryStandingsFrom` seeds the ranks of the screen before
-    const seed = (window as { __galleryStandingsFrom?: number[] }).__galleryStandingsFrom;
-    const was = team ? null : (seed ?? swapMemory(now));
+    const w = window as { __galleryStandingsFrom?: number[]; __galleryStandingsPtsFrom?: number[] };
+    const seed = w.__galleryStandingsFrom;
+    const mem = swapMemory({ ranks: now, points: nowPts });
+    const was = team ? null : (seed ?? mem?.ranks ?? null);
     shown = was ?? now;
+    shownPts = (seed ? w.__galleryStandingsPtsFrom : mem?.points) ?? nowPts;
     if (!was) return;
     up = new Set(now.flatMap((r, i) => (r < was[i] ? [i] : [])));
     const frozen = (window as { __galleryStandings?: boolean }).__galleryStandings === true; // gallery: before the swap
     if (frozen) return;
-    if (reduced) shown = now;
-    else timer = setTimeout(() => (shown = now), WAIT_MS);
+    const jump = () => { shown = now; shownPts = nowPts; };
+    if (reduced) jump();
+    else timer = setTimeout(jump, WAIT_MS);
   });
   onDestroy(() => clearTimeout(timer));
 </script>
@@ -51,7 +58,7 @@
         <span class="rank">{shown[i] ?? now[i]}</span>
         <SeatTag {session} seat={i} small />
         {#if up.has(i) && shown[i] === now[i]}<span class="up" aria-hidden="true">▲</span>{/if}
-        <b class="pts">{t("hud.points", { n: session.seats[i].points ?? 0 })}</b>
+        <b class="pts">{t("hud.points", { n: shownPts[i] ?? nowPts[i] })}</b>
       </li>
     {/each}
   </ol>
