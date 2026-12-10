@@ -291,7 +291,7 @@ export interface ChoiceArgs extends ChoiceInput {
   jokers?: unknown;
   /** rr-competitive: one age group per player, join order; a missing entry = `age_group`. */
   age_groups?: unknown;
-  /** Endless (task 2454): solo only so far; no levels, difficulty follows the answers. */
+  /** Endless (task 2454): solo, rr-coop, rr-competitive; no levels, difficulty follows the answers. */
   endless?: unknown;
   /** A session's device kind per player, join order (plan 172); an unknown entry is left out. */
   devices?: unknown;
@@ -403,17 +403,20 @@ export function newSession(
   if (names.length < MIN_SEATS) throw new GameError("players_too_few", { min: MIN_SEATS });
   if (!isSession(mode as GameMode)) throw new GameError("mode_single", { mode }); // the line above checked it is a mode
   const timed = mode === "timed";
-  const { jokers: _, age_groups, devices, ...rest } = timed ? { ...args, cards: 0 } : args;
+  const endless = args.endless === true;
+  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (endless && timed))) throw new GameError("endless_invalid");
+  const src = timed ? { ...args, cards: 0 } : endless ? { ...args, age_group: undefined, difficulty: ENDLESS_DIFFICULTY, levels: DIFFICULTY_MAX } : args;
+  const { jokers: _, age_groups, devices, ...rest } = src;
   const choice = resolveChoice(data, rest);
   if (args.answers !== undefined) throw new GameError("gamemaster_only", { action: "answers" });
   if (timed && args.jokers !== undefined) throw new GameError("timed_no_jokers");
   const overrides = args.jokers === undefined ? {} : checkBudget(args.jokers);
   const competitive = mode === "rr-competitive";
   if (age_groups !== undefined && !Array.isArray(age_groups)) throw new GameError("age_group_unknown", { group: String(age_groups) });
-  const groups = (age_groups ?? []) as unknown[];
+  const groups = (endless ? [] : age_groups ?? []) as unknown[];
   const seatArgs = names.map((_, i) => (groups[i] == null ? rest : { ...rest, age_group: groups[i] }));
   const choices = competitive ? seatArgs.map((a) => resolveChoice(data, a)) : [choice];
-  const report = competitive ? seatsSupply(save, data, choices)
+  const report = competitive && !endless ? seatsSupply(save, data, choices)
     : supply(save, data, timed ? { ...choice, cards: names.length } : choice);
   if (!report.ok) throw supplyShort(report);
   return action(save, (work) => {
@@ -430,8 +433,14 @@ export function newSession(
       seats: ids.map((player_id, i) => (competitive
         ? { player_id, ...device(i), state: freshState({ ...seatArgs[i], age_group: choices[i].age_group ?? undefined }, choices[i], mode as GameMode, overrides) }
         : timed ? { player_id, ...device(i), lives: LIVES } : { player_id, ...device(i) })),
-      state: freshState(competitive ? { ...rest, age_group: undefined } : timed ? rest : args, choice, mode as GameMode, overrides),
+      state: freshState(competitive ? { ...rest, age_group: undefined } : timed || endless ? rest : args, choice, mode as GameMode, overrides),
     };
+    if (endless) {
+      // rr-coop: the team's skill in `row.state`; rr-competitive: one per seat
+      for (const s of competitive ? row.seats!.map((x) => x.state!) : [row.state]) s.endless = { skill: 1, points: 0, right_streak: 0, wrong_streak: 0, answered: 0 };
+      row.state.settings.endless = true;
+      for (const seat of row.seats!) if (seat.state) seat.state.settings.endless = true;
+    }
     work.games.push(row);
     if (timed) timedStart(work, row, data, io);
     else if (!competitive) deal(work, row.state, data, io);
@@ -521,7 +530,9 @@ export function answer(save: SaveData, data: EngineData, io: Io, index: number, 
       endlessStep(state, correct, q.difficulty);
       Object.assign(state, { phase: "select", level: Math.round(state.endless.skill) });
       leaveQuestion(state);
-      deal(work, state, data, io);
+      // rr-competitive: the next seat's table is dealt at the average skill, after the turn moves
+      if (row.seats?.[who].state) state.options = [];
+      else deal(work, state, data, io);
     } else if (!correct) {
       state.phase = result = "lost";
     } else if (state.level >= levelCount(state)) {
@@ -534,8 +545,24 @@ export function answer(save: SaveData, data: EngineData, io: Io, index: number, 
     if (row.seats?.[who].state) seatAnswered(row, who, state, io);
     else saveGame(row, state, io, result);
     if (row.seats && row.result === null) row.turn = nextTurn(row.seats, who);
+    if (state.endless && row.seats?.[who].state) retable(work, row, data, io);
     return state;
   });
+}
+
+/** Endless rr-competitive: the seat on turn gets a new table at the rounded average of all seats' skills (decision 867). */
+function retable(work: SaveData, row: GameRow, data: EngineData, io: Io): void {
+  const seats = row.seats!;
+  const avg = seats.reduce((n, s) => n + s.state!.endless!.skill, 0) / seats.length;
+  const seat = seats[row.turn!];
+  const state = withDefaults(structuredClone(seat.state!));
+  const old = new Set(state.options);
+  state.offered = state.offered.filter((id) => !old.has(id));
+  Object.assign(state, { level: Math.round(avg), phase: "select", options: [] });
+  leaveQuestion(state);
+  seat.state = structuredClone(state); // the stale table must not count as taken
+  deal(work, state, data, io);
+  seat.state = structuredClone(state);
 }
 
 /** rr-competitive after a final answer: the seat's game back into its seat, the session's `last` into `row.state`; a wrong
@@ -1335,13 +1362,17 @@ export function view(save: SaveData, data: EngineData, io: Io): Game | null {
     settings: state.settings, jokers_left: jokersLeft(state), question: null, last: null,
   };
   if (row.seats) {
+    // endless: points per seat (rr-coop: the team's), the rank shared on ties: 1, 2, 2, 4
+    const endlessPoints = row.seats.map((_, i) => seatState(row, i).endless?.points ?? NaN);
     out.session = {
       mode: gameMode(state), turn: row.turn ?? 0,
       seats: row.seats.map((seat, i) => {
         const r = seatResult(row, i);
         const status = r === "won" || r === "lost" ? r : seat.out ? ("out" as const) : ("playing" as const);
         const own = seatState(row, i);
-        const base = { player: named(seat.player_id), status, level: own.level, age_group: gameChoice(own, data).age_group ?? null, jokers_left: jokersLeft(own), ...(seat.device ? { device: seat.device } : {}) };
+        const points = own.endless?.points;
+        const base = { player: named(seat.player_id), status, level: own.level, ...(points === undefined ? {} : { points, rank: 1 + endlessPoints.filter((p) => p > points).length }),
+           age_group: gameChoice(own, data).age_group ?? null, jokers_left: jokersLeft(own), ...(seat.device ? { device: seat.device } : {}) };
         if (!t) return base;
         const last_chance = result === null && !seat.out && t.round_done === t.round_size - 1 && !t.round_correct.includes(i);
         return { ...base, lives: seat.lives ?? LIVES, correct_this_round: t.round_correct.includes(i), last_chance };
