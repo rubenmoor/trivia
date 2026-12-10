@@ -2,6 +2,8 @@
 // Players are addressed as «ustedes» (D-6). Leaves: a string, a plural map ({ one, other, … }) or a
 // string[] of variants. `error` holds the engine's refusals by code (plan 22).
 
+import { rulesEn } from "./en.ts";
+
 const es = {
   app: {
     title: "Trivia",
@@ -327,6 +329,8 @@ const es = {
     difficulty: "Dificultad {start}–{end}",
   },
   /** The Mode screens (MD-7, task 1463): «Solo o en grupo» or «Multijugador», then the mode; names English first in code, Spanish per 15a. */
+  /** English until the developer approves it (task 2460). */
+  rules: rulesEn,
   mode: {
     kindTitle: "¿Cómo se juega?",
     title: "Modo de juego",

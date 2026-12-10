@@ -29,6 +29,7 @@
     onseats,
     onnext,
     onback,
+    onrules,
   }: {
     mode: GameMode;
     busy: boolean;
@@ -37,6 +38,7 @@
     onseats: (seats: SeatDraft[]) => void;
     onnext: () => void;
     onback: () => void;
+    onrules: () => void;
   } = $props();
 
   const timed = untrack(() => mode) === "timed";
@@ -272,6 +274,7 @@
 
   <div class="actions">
     <button class="secondary" onclick={onback} disabled={busy} data-focus-id="back"><Icon name="back" /> {t("action.back")} <Prompt action="back" /></button>
+    <button class="secondary" onclick={onrules} disabled={busy} data-focus-id="rules" data-ringed><Icon name="book" /> {t("rules.open")}</button>
     <button class="candy" bind:this={nextButton} onclick={next} disabled={busy || why !== null} data-focus-id="next"><Icon name="next" /> {t("action.next")} <Prompt action="confirm" off={why !== null} /></button>
   </div>
   {#if why}<p class="label">{why}</p>{/if}

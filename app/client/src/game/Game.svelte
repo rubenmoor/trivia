@@ -4,7 +4,7 @@
   // Question → Next → … → Completed; timed, plan 164: Level as round screen → Timed → … → Level → …), with one transition routine and the admin overlay on Esc. The engine
   // keeps the game (engine/, lib/api.ts).
   import { onDestroy, onMount, tick, untrack } from "svelte";
-  import { fetchCareers, fetchFlags, fetchGame, gameAction, noteRunningOut, playJoker, setFlag, type GameActionBody } from "../lib/api.ts";
+  import { fetchCareers, fetchFlags, fetchGame, fetchRulesSeen, markRulesSeen, gameAction, noteRunningOut, playJoker, setFlag, type GameActionBody } from "../lib/api.ts";
   import { isOurs } from "../engine/pool.ts";
   import { GameError } from "../lib/http.ts";
   import { buildInfo } from "../lib/build.ts";
@@ -49,6 +49,7 @@
   import Mods, { fetchModList, heldOff } from "./screens/Mods.svelte";
   import Join from "./screens/Join.svelte";
   import Mode from "./screens/Mode.svelte";
+  import Rules from "./screens/Rules.svelte";
   import Player from "./screens/Player.svelte";
   import Question, { type JokerPlay } from "./screens/Question.svelte";
   import Revealed from "./screens/Revealed.svelte";
@@ -64,7 +65,7 @@
   import { BLOCK_DROP_MS, DROPOUT_END_MS, DROPOUT_HOLD_MS, FADE_MS, FLIP_MS, GREETING_MS, PICK_MS, PRELOAD_MAX_MS, TEAR_MS, TURN_HOLD_MS, sleep } from "./timing.ts";
   import Veil from "./Veil.svelte";
 
-  type Screen = "language" | "consent" | "start" | "player" | "bundles" | "mode" | "choice" | "join" | "level" | "select" | "question" | "timed" | "turn" | "tower" | "dropout" | "correct" | "wrong" | "victory" | "next" | "completed" | "badges";
+  type Screen = "language" | "consent" | "start" | "player" | "bundles" | "mode" | "choice" | "join" | "level" | "select" | "question" | "timed" | "turn" | "tower" | "dropout" | "correct" | "wrong" | "victory" | "next" | "completed" | "badges" | "rules";
 
   const MUSIC: Record<Screen, Track | null> = {
     language: "normal",
@@ -88,6 +89,7 @@
     next: "normal",
     completed: "normal", // no victory music (D-105)
     badges: "normal",
+    rules: "normal",
   };
 
   /** The victory loop is for reaching the top; a competitive end (last one standing) plays none (task 2445). */
@@ -96,7 +98,7 @@
   const victoryCue = (): Cue => (game?.session && game.session.mode !== "rr-coop" ? "applause" : "applause-big");
 
   // Next and Completed: both `Revealed` (answers off, D-105).
-  const OURS = { Start, Language, Player, Bundles, Mode, Choice, Join, Level, Select, Question, Timed, Correct, Wrong, Next: Revealed, Completed: Revealed, Victory, Badges: Career };
+  const OURS = { Start, Language, Player, Bundles, Mode, Choice, Join, Level, Select, Question, Timed, Correct, Wrong, Next: Revealed, Completed: Revealed, Victory, Badges: Career, Rules };
   type Name = keyof typeof OURS;
   /** Each screen: ours or a mod's (plan 117), read once; a failing one falls back to ours. */
   let S = $state.raw(Object.fromEntries(Object.entries(OURS).map(([n, c]) => [n, screenFor(n as Name, c)])) as typeof OURS);
@@ -431,7 +433,29 @@
     if (busy) return;
     if (draft && draft.mode !== mode) draft = null;
     pickedMode = mode;
-    await go(isSession(mode) ? "join" : "player", "whoosh");
+    const next = isSession(mode) ? "join" : "player";
+    if (!(await fetchRulesSeen().catch(() => [mode])).includes(mode)) {
+      rulesFrom = next;
+      rulesFirst = true;
+      return go("rules", "whoosh");
+    }
+    await go(next, "whoosh");
+  }
+
+  /** Where the Rules screen goes on and back: the screen after the Mode screen, or the one that opened it (task 2460). */
+  let rulesFrom = $state<"player" | "join">("player");
+  /** The automatic first showing: Back goes to the Mode screen. */
+  let rulesFirst = false;
+  async function rulesDone() {
+    if (busy || !pickedMode) return;
+    markRulesSeen(pickedMode).catch((e) => console.warn("rules seen:", e));
+    await go(rulesFrom, "whoosh");
+  }
+  async function openRules() {
+    if (busy || !pickedMode) return;
+    rulesFrom = isSession(pickedMode) ? "join" : "player";
+    rulesFirst = false;
+    await go("rules", "whoosh");
   }
 
   /** A name was picked or typed (single player): the Choice screen next. */
@@ -768,7 +792,7 @@
 
   $effect(() => {
     const on = screen;
-    if (on === "language" || on === "consent" || on === "player" || on === "bundles" || on === "mode" || on === "choice" || on === "join" || on === "turn" || on === "dropout" || on === "question" || on === "timed" || on === "badges") return; // they push their own
+    if (on === "language" || on === "consent" || on === "player" || on === "bundles" || on === "mode" || on === "choice" || on === "join" || on === "turn" || on === "dropout" || on === "question" || on === "timed" || on === "badges" || on === "rules") return; // they push their own
     return pushScope({
       name: on,
       keys: on === "start" ? { [NEW_KEY]: { type: "new" }, [LANGUAGE_KEY]: { type: "language" }, [MODS_KEY]: { type: "letter", key: MODS_KEY } } : undefined,
@@ -843,13 +867,16 @@
       <S.Start {game} {running} {levels} {notice} {busy} mods={startMods} onmods={() => (modsOpen = true)} onlanguage={openLanguage} onresume={resume} onnew={newGame} ondismiss={() => (notice = null)} />
     {:else if screen === "player"}
       <Stage />
-      <S.Player {busy} onchoose={choosePlayer} onback={() => go("mode", "whoosh")} ondeleted={refresh} />
+      <S.Player {busy} onchoose={choosePlayer} onrules={openRules} onback={() => go("mode", "whoosh")} ondeleted={refresh} />
     {:else if screen === "mode"}
       <Stage />
       <S.Mode {busy} mode={pickedMode} onnext={modePicked} onback={() => go("start", "whoosh")} />
+    {:else if screen === "rules" && pickedMode}
+      <Stage />
+      <S.Rules mode={pickedMode} {busy} ondone={rulesDone} onback={() => go(rulesFirst ? "mode" : rulesFrom, "whoosh")} />
     {:else if screen === "join" && pickedMode}
       <Stage />
-      <S.Join mode={pickedMode} {busy} {seats} onseats={(s) => (seats = s)} onnext={() => go("choice", "whoosh")} onback={() => go("mode", "whoosh")} />
+      <S.Join mode={pickedMode} {busy} {seats} onseats={(s) => (seats = s)} onrules={openRules} onnext={() => go("choice", "whoosh")} onback={() => go("mode", "whoosh")} />
     {:else if screen === "choice" && pickedMode}
       <Stage />
       <S.Choice mode={pickedMode} player={chosen ?? undefined} {busy} {draft} {seats} onseats={(s) => (seats = s)} onnext={choicePicked} onback={() => go(isSession(pickedMode!) ? "join" : "player", "whoosh")} />

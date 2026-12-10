@@ -41,7 +41,7 @@ A trivia/Q&A party game that runs locally and offline; the code and question poo
 | [`24-career.md`](24-career.md) | Career: 7 subjects, grades, 39 badges, score and rank, Steam live order (milestone 20) | agreed |
 | [`25-sound.md`](25-sound.md) | Sound: inventory of every cue, track and file; the sound brief (milestone 22) | draft |
 | [`26-china.md`](26-china.md) | Chinese variants (zh-Hans, zh-Hant), fonts, translation cost, the Chinese audience: licence, sensitivity, reachability, PIPL (milestone 12) | draft |
-| [`27-rules.md`](27-rules.md) | Rules screens: English content proposal per game mode, when and how they are shown | draft |
+| [`27-rules.md`](27-rules.md) | Rules screens: one full screen per game mode, English text, when and how they are shown | built, English awaits approval |
 | [`project.md`](project.md) | Milestones; all open tasks and questions grouped by milestone | living |
 | [`backlog.md`](backlog.md) | Additional tasks found along the way | living |
 | [`open-questions.md`](open-questions.md) | Questions and answers up to 2026-10-12; new questions are `pm` decisions | frozen |

@@ -1,6 +1,7 @@
 // Traditional Chinese catalog (plans/15a-ui-translation.md): OpenCC s2twp of zh-Hans plus a Taiwan vocabulary pass (decision 762), no native-speaker check yet (plan 141).
 // Style guide: style/zh-Hant.md. Joker names: decision 775 (Set A), final.
 import type { Catalog } from "./es.ts";
+import { rulesEn } from "./en.ts";
 
 export const zhHant = {
   app: {
@@ -284,6 +285,8 @@ export const zhHant = {
     lineBundles: "題包：{bundles}",
     difficulty: "難度{start}–{end}",
   },
+  /** English until the developer approves it (task 2460). */
+  rules: rulesEn,
   mode: {
     kindTitle: "你們怎麼玩？",
     title: "遊戲模式",

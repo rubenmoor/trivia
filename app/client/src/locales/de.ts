@@ -1,6 +1,7 @@
 // German catalog (plans/15a-ui-translation.md, LUI-5): Claude's draft, native-speaker check in the
 // playtest. No plural address, infinitive prompts (style/de.md). Joker names: pm decisions 54–58.
 import type { Catalog } from "./es.ts";
+import { rulesEn } from "./en.ts";
 
 export const de = {
   app: {
@@ -289,6 +290,8 @@ export const de = {
     lineBundles: "Fragenpakete: {bundles}",
     difficulty: "Schwierigkeit {start}–{end}",
   },
+  /** English until the developer approves it (task 2460). */
+  rules: rulesEn,
   mode: {
     kindTitle: "Wie wird gespielt?",
     title: "Spielmodus",

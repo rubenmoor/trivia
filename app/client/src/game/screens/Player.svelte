@@ -19,12 +19,14 @@
     busy,
     onchoose,
     onback,
+    onrules,
     ondeleted,
   }: {
     busy: boolean;
     onchoose: (name: string) => void;
     /** Back to the Mode screen. */
     onback: () => void;
+    onrules: () => void;
     /** A player was deleted (their running game may be gone too). */
     ondeleted: () => void;
   } = $props();
@@ -104,7 +106,10 @@
 
   {#if loaded}<NamePicker {players} {busy} scope="player" suggest {onchoose} ondelete={(p) => (doomed = p)} onbadges={demo ? undefined : (p) => (careerOf = p.name)} />{/if}
 
-  <button class="secondary back" onclick={onback} disabled={busy} data-focus-id="back"><Icon name="back" /> {t("action.back")} <Prompt action="back" /></button>
+  <div class="actions">
+    <button class="secondary back" onclick={onback} disabled={busy} data-focus-id="back"><Icon name="back" /> {t("action.back")} <Prompt action="back" /></button>
+    <button class="secondary" onclick={onrules} disabled={busy} data-focus-id="rules" data-ringed><Icon name="book" /> {t("rules.open")}</button>
+  </div>
 
   {#if careerOf}<Career name={careerOf} onclose={() => (careerOf = null)} />{/if}
 
@@ -140,6 +145,10 @@
     gap: calc(2 * var(--u));
     padding: var(--safe-y) var(--safe-x);
     text-align: center;
+  }
+  .actions {
+    display: flex;
+    gap: calc(1.5 * var(--u));
   }
   .title {
     animation: arrive 0.6s var(--spring) backwards;

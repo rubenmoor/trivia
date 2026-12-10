@@ -1,6 +1,7 @@
 // Simplified Chinese catalog (plans/15a-ui-translation.md): Claude's draft from `en`, no native-speaker check yet (plan 141).
 // Style guide: style/zh-Hans.md. Joker names: decision 775 (Set A), final.
 import type { Catalog } from "./es.ts";
+import { rulesEn } from "./en.ts";
 
 export const zhHans = {
   app: {
@@ -284,6 +285,8 @@ export const zhHans = {
     lineBundles: "题包：{bundles}",
     difficulty: "难度{start}–{end}",
   },
+  /** English until the developer approves it (task 2460). */
+  rules: rulesEn,
   mode: {
     kindTitle: "你们怎么玩？",
     title: "游戏模式",
