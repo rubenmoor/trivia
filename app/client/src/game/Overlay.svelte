@@ -502,7 +502,7 @@
     <Credits onclose={() => (creditsOpen = false)} />
   {/if}
   {#if rulesOpen}
-    <div class="rules-layer"><Rules {mode} busy={false} ondone={() => (rulesOpen = false)} onback={() => (rulesOpen = false)} /></div>
+    <div class="rules-layer"><Rules {mode} modal busy={false} ondone={() => (rulesOpen = false)} onback={() => (rulesOpen = false)} /></div>
   {/if}
   {#if goToOpen}
     <GoToDialog ongo={ongoto} onclose={() => (goToOpen = false)} />

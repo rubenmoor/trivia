@@ -4,13 +4,14 @@
   import { CLAIM_MS, JOKERS, LIVES, paceMs, QUESTION_MS, STANDARD_JOKERS } from "../../engine/choice.ts";
   import { LEVELS, PER_LEVEL } from "../../engine/selection.ts";
   import { t } from "../../lib/i18n.ts";
-  import { pushScope } from "../../lib/input.svelte.ts";
+  import { focusControl, pushScope } from "../../lib/input.svelte.ts";
   import type { TextKey } from "../../locales/es.ts";
   import type { GameMode } from "../../lib/types.ts";
   import Icon, { type IconName } from "../Icon.svelte";
   import Prompt from "../Prompt.svelte";
 
-  let { mode, busy, ondone, onback }: { mode: GameMode; busy: boolean; ondone: () => void; onback: () => void } = $props();
+  /** `modal`: opened over the Esc menu (Overlay), which must not get the keys. */
+  let { mode, busy, ondone, onback, modal = false }: { mode: GameMode; busy: boolean; ondone: () => void; onback: () => void; modal?: boolean } = $props();
 
   const KEY = { solo: "solo", gamemaster: "gamemaster", "rr-coop": "rrCoop", "rr-competitive": "rrCompetitive", timed: "timed" } as const;
   const NAME = { solo: "mode.standard", gamemaster: "mode.gamemaster", "rr-coop": "mode.rrCoop", "rr-competitive": "mode.rrCompetitive", timed: "mode.timed" } as const;
@@ -43,19 +44,23 @@
   const text = (id: string) => t(`rules.${KEY[mode]}.${id}` as TextKey, params);
 
   let section = $state<HTMLElement>();
-  $effect(() =>
-    pushScope({
+  $effect(() => {
+    const pop = pushScope({
       name: "rules",
+      modal,
+      whileBusy: modal,
       root: () => section,
       primary: () => section?.querySelector<HTMLElement>("[data-focus-default]") ?? undefined,
       handle: (a) => {
         if (a.type === "confirm") ondone();
-        else if (a.type === "back") onback();
+        else if (a.type === "back" || (modal && a.type === "menu")) onback();
         else return false;
         return true;
       },
-    }),
-  );
+    });
+    if (modal) focusControl(section?.querySelector<HTMLElement>("[data-focus-default]"));
+    return pop;
+  });
 </script>
 
 <section class="rules" bind:this={section}>

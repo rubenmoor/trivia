@@ -13,19 +13,19 @@ export const rulesEn = {
     title: "With the Endless switch",
     solo: {
       goal: "No levels, no win: play as long as you like.",
-      climb: "Right answers raise the difficulty, faster in a streak. Wrong ones lower it.",
+      climb: "Right answers raise difficulty, faster in a streak; wrong ones lower it.",
       points: "Points as in your career: right = difficulty², wrong = −1.",
       end: "Quit from the menu (Esc) to see your points.",
     },
     coop: {
       goal: "No levels, no win: the team plays on, taking turns.",
-      climb: "One team difficulty: right answers climb, faster in a streak; wrong ones drop.",
+      climb: "Team difficulty: right answers climb, faster in a streak; wrong ones drop.",
       points: "One team score: right = difficulty², wrong = −1.",
       end: "Nobody is out. Quit from the menu (Esc) to see the result.",
     },
     competitive: {
       goal: "No levels, no win: everybody plays on in turn, nobody drops out.",
-      climb: "Each player's difficulty climbs with right answers, drops with wrong ones.",
+      climb: "Per player: right answers climb, faster in a streak; wrong ones drop.",
       points: "Own points: right = difficulty², wrong = −1.",
       ranks: "Questions use everyone's average difficulty. Rank follows points; ties share a rank.",
       end: "Quit from the menu (Esc): the ranking is final.",
