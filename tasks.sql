@@ -53121,14 +53121,14 @@ Difficulty can''t fall below 0 and can''t increase above the maximum.
 in local multiplayer, endless mode exists both: competitively and co-operatively. Think of a good way to structure the game configuration that avoids a lot of buttons explaining. Probably we should split the "local multiplayer" into "competitive" and "co-operative". the rules of co-operative endless mode in local multiplayer should be obvious. The rules for competitive endless mode in local multiplayer require some thinking. Probably, the difficulty should be an average of the players respective difficulty. It''s important to show the session-points and the rank of the players based on their current session-points after each question. Make sure to animate whenever one player takes the spot of another. Tie must be shown as tie, there is no tie-breaker.
 
 make sure to add a rules description, too', '2026-12-10T04:59:33Z', '2026-12-10T05:03:24Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
-INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2455, 166, 'Endless solo: switch on the setup screen, HUD with points and difficulty, texts in every locale', 'work', 'open', NULL, NULL, 'Engine is done (task 2454): `new` with `endless: true` in solo, `view().endless` = `{points, difficulty, answered, right_streak}`, spec in [plans/13-game-modes.md](plans/13-game-modes.md) «Endless».
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2455, 166, 'Endless solo: switch on the setup screen, HUD with points and difficulty, texts in every locale', 'work', 'done', NULL, '2026-12-10, app/client/src/game/{Game.svelte,screens/Wrong.svelte,screens/Start.svelte}, locales/{en,es,de,zh-Hans,zh-Hant}.ts, plans/13-game-modes.md', 'Engine is done (task 2454): `new` with `endless: true` in solo, `view().endless` = `{points, difficulty, answered, right_streak}`, spec in [plans/13-game-modes.md](plans/13-game-modes.md) «Endless».
 
 Do:
 - A switch «Endless» (default off, not a key chip prediction, decision 671) on the single-player setup screen (`Choice.svelte`); sent as `endless` in `new`; the age group row hides while on (difficulty is the skill).
 - During play: session points and current difficulty visible on Level/Select/Question; no Tower of 12 steps (Level screen shows the skill ladder 1..15 instead); a way to end the session (Esc menu «Abandon» exists) with a summary screen of points and answers.
 - Add `error.endless_invalid` and every new UI string to every locale (read `locales/style/<locale>.md` first).
 - Career/achievements: check nothing counts a win for an endless game (it never ends with `won`).
-Done when: a solo endless game plays in the browser dev server end to end; `npm run check`, `npm test` pass.', '2026-12-10T05:03:20Z', NULL, 2454, 0, NULL, 'app', 'verifying', NULL, NULL, NULL, 0, NULL);
+Done when: a solo endless game plays in the browser dev server end to end; `npm run check`, `npm test` pass.', '2026-12-10T05:03:20Z', '2026-12-10T05:41:46Z', 2454, 0, NULL, 'app', 'verifying', NULL, NULL, NULL, 0, NULL);
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2456, 166, 'Endless multiplayer engine: co-op and competitive (rr-coop, rr-competitive with endless)', 'work', 'open', NULL, NULL, 'Spec: [plans/13-game-modes.md](plans/13-game-modes.md) «Endless», Co-op and Competitive bullets. Builds on the solo engine (`endlessStep`, `engine/game.ts`).
 - Co-op: one team skill and points in `row.state`; turns rotate as rr-coop; a wrong answer never ends the game.
 - Competitive: per-seat `endless` state in `seats[].state`; each turn''s table at the average of all seats'' rounded skills, only the answering seat''s skill/points change; nobody out.
@@ -53201,6 +53201,16 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - No catalog holds the English rules object any more; `npm run check` passes without the `rules` exception.
 - The review set exists; the task note gives its link, `/gallery?set=task-<id>`.
 - The project''s checks pass.', '2026-12-10T05:32:35Z', NULL, 2461, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2465, 166, 'merge the trunk and work tree app', 'merge', 'open', 342, NULL, 'The trunk and work tree app (this checkout, branch `pm/wt/app`) conflict: merging one into the other fails. The
+work tree holds the work of `task 2455: Endless solo: switch on the setup screen, HUD with points and difficulty, texts in every locale`, `task 2455: Endless solo: switch on the setup screen, HUD with points and difficulty, texts in every locale`.
+* `git merge --no-commit main` (the trunk''s HEAD), then resolve every conflict so both sides'' intent survives;
+  read the tasks involved (`pm show <id>`) and the commits (`git log -p HEAD...main`) where it isn''t obvious
+* run the checks the project has for the files involved
+* stage the result (`git add`); pm commits the merge and merges this work tree into the trunk. Don''t
+  `git merge --abort`
+Your note on `pm task done`: what conflicted and how you resolved it.
+
+Conflicting files: app/client/src/game/Game.svelte', '2026-12-10T05:41:47Z', NULL, NULL, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
@@ -65762,7 +65772,7 @@ Session end with summary: Esc → «Back to main menu» → confirm → «Sessio
 Start screen after an endless game: subtitle back to «12 questions in a row» (was «15»; Start.svelte uses DEFAULT_LEVELS for endless).
 Career/achievements: an endless game never reaches won (engine only abandons it); save after abandon: result abandoned, finished_on set.
 Strings in every locale incl. error.endless_invalid and new screen.result.endlessDown: en, es (es-ES inherits), de, zh-Hans, zh-Hant.
-Checks: npm run check (All checks passed, svelte-check 0 errors), npm test (pass 280 + 29, fail 0), npm run build ok, qgen validate OK.', '2026-12-10T05:29:40Z', NULL, NULL, NULL, NULL);
+Checks: npm run check (All checks passed, svelte-check 0 errors), npm test (pass 280 + 29, fail 0), npm run build ok, qgen validate OK.', '2026-12-10T05:29:40Z', 'accepted', 'Own headless-Chromium walk (es, built client, temp save): Endless switch S on solo Choice hides age groups, new sends endless (settings.endless, difficulty 1..15); HUD difficulty+points on Level/Select/Question, 15-step ladder; right → Correct, wrong → Wrong with «Ahora en dificultad 1. ¡A seguir!» + Seguir → Level (try-1 finding 1 fixed); «1 punto»/«5 puntos» plurals (finding 2 fixed); Esc abandon → Fin de la sesión summary, row abandoned; next solo game back to age group/12 levels; achievements gated by qualifies (settings.difficulty); strings in all locales, no key clashes; npm run check, npm test (280+29 pass), build ok', 2922, '2026-12-10T05:41:46Z');
 
 INSERT INTO task_decision (task_id, decision_id) VALUES (25, 1);
 INSERT INTO task_decision (task_id, decision_id) VALUES (26, 1);
