@@ -11,6 +11,7 @@
   import Horizon from "../Horizon.svelte";
   import Icon from "../Icon.svelte";
   import Prompt from "../Prompt.svelte";
+  import { DEFAULT_LEVELS } from "../levels.ts";
   import { modeName, seatNameList } from "../seats.ts";
 
   let {
@@ -58,7 +59,7 @@
     </button>
   {/if}
   <h1 class="wordmark"><span class="bang">{t("screen.start.open")}</span>{t("screen.start.name")}<span class="bang">{t("screen.start.close")}</span></h1>
-  <p class="subtitle">{t("screen.start.subtitle", { n: levels })}</p>
+  <p class="subtitle">{t("screen.start.subtitle", { n: game?.endless ? DEFAULT_LEVELS : levels })}</p>
   {#if buildInfo().demo}<p class="demo">{t("screen.start.demo")}</p>{/if}
   <div class="buttons">
     {#if notice}

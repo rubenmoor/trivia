@@ -21,7 +21,7 @@ const es = {
   hud: {
     level: "Nivel {n}",
     difficulty: "Dificultad {n}",
-    points: "{n} puntos",
+    points: { one: "{n} punto", other: "{n} puntos" },
   },
   /** Flag for review (GM-5, decision 60): its dialog and «Preguntas marcadas»; `key` is the shortcut (case-insensitive). */
   flag: {
@@ -620,6 +620,8 @@ const es = {
       correct: "¡Correcto!",
       wrong: "¡Oh no!",
       answerWas: "La respuesta correcta era",
+      /** Endless (task 2455): after a wrong answer: the new difficulty, the game goes on. */
+      endlessDown: "Ahora en dificultad {n}. ¡A seguir!",
       /** Answers off (D-105): after a reveal, and after the last level. */
       next: "Siguiente ronda",
       /** rr-competitive: one seat is out, the others play on. */
@@ -657,7 +659,7 @@ const es = {
       title: "Fin de la sesión",
       points: "Puntos",
       answers: "Respuestas",
-      difficulty: "Dificultad alcanzada",
+      difficulty: "Dificultad final",
     },
     victory: {
       title: "¡Ganaron!",

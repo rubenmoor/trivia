@@ -507,7 +507,8 @@
       if (!next.last?.correct) await go("wrong", wrongTransitionCue(revealSounded), apply);
       else if (next.result === null) await go("correct", "applause", apply);
       else await go("victory", victoryCue(), apply);
-    } else if (next.phase === "won") await go("victory", victoryCue(), apply);
+    } else if (next.endless && !next.last?.correct) await go("wrong", wrongTransitionCue(revealSounded), apply); // endless: play on
+    else if (next.phase === "won") await go("victory", victoryCue(), apply);
     else if (next.phase === "lost") await go("wrong", wrongTransitionCue(revealSounded), apply);
     else if (next.phase === "completed") await go("completed", "whoosh", apply);
     else if (next.last?.revealed) await go("next", "whoosh", apply);
@@ -922,7 +923,7 @@
       <S.Correct last={game.last} {busy} onnext={toLevel} {session} />
     {:else if screen === "wrong" && game?.last}
       <Stage mood="wrong" />
-      <S.Wrong {game} last={game.last} {levels} {blocks} {busy} onhome={toStart} onnext={outGoesOn ? afterOut : undefined} />
+      <S.Wrong {game} last={game.last} {levels} {blocks} {busy} onhome={toStart} onnext={outGoesOn ? afterOut : game.endless ? () => go("level", "whoosh") : undefined} />
     {:else if screen === "next" && game?.last}
       <Stage />
       <S.Next last={game.last} completed={false} {busy} onnext={toLevel} />

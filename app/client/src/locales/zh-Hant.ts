@@ -20,7 +20,7 @@ export const zhHant = {
   hud: {
     level: "第{n}關",
     difficulty: "難度{n}",
-    points: "{n}分",
+    points: { other: "{n}分" },
   },
   flag: {
     key: "M",
@@ -550,6 +550,8 @@ export const zhHant = {
       correct: "答對了！",
       wrong: "哎呀！",
       answerWas: "正確答案是",
+      /** Endless (task 2455): after a wrong answer: the new difficulty, the game goes on. */
+      endlessDown: "現在難度{n}。繼續加油！",
       next: "下一輪",
       out: "{name}出局了！",
       completed: "問答完成",
@@ -575,7 +577,7 @@ export const zhHant = {
       title: "本局結束",
       points: "積分",
       answers: "回答",
-      difficulty: "達到的難度",
+      difficulty: "最終難度",
     },
     victory: {
       title: "你們贏了！",

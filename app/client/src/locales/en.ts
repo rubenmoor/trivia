@@ -20,7 +20,7 @@ export const en = {
   hud: {
     level: "Level {n}",
     difficulty: "Difficulty {n}",
-    points: "{n} points",
+    points: { one: "{n} point", other: "{n} points" },
   },
   flag: {
     key: "M",
@@ -561,6 +561,8 @@ export const en = {
       correct: "Correct!",
       wrong: "Oh no!",
       answerWas: "The right answer was",
+      /** Endless (task 2455): after a wrong answer: the new difficulty, the game goes on. */
+      endlessDown: "Now at difficulty {n}. Keep going!",
       /** Answers off (D-105): after a reveal, and after the last level. */
       next: "Next round",
       /** rr-competitive: one seat is out, the others play on. */
@@ -593,7 +595,7 @@ export const en = {
       title: "Session over",
       points: "Points",
       answers: "Answers",
-      difficulty: "Difficulty reached",
+      difficulty: "Final difficulty",
     },
     victory: {
       title: "You won!",
