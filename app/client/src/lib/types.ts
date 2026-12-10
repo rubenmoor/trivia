@@ -215,6 +215,8 @@ export interface Game {
       player: string | null; status: "playing" | "out" | "won" | "lost"; level: number; age_group: string | null; jokers_left: JokerBudget;
       /** Missing on sessions before plan 172. */
       device?: SeatDevice;
+      /** endless only: session points (rr-coop: the team's, the same on every seat) and the rank by them, ties share it (1, 2, 2, 4). */
+      points?: number; rank?: number;
       /** timed only: lives left, a correct answer this round, the round's last question without one yet. */
       lives?: number; correct_this_round?: boolean; last_chance?: boolean;
     }[];
