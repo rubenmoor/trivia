@@ -8,9 +8,11 @@ test("orders by rank, ties by seat", () => {
   assert.deepEqual(byRank([2, 1, 2, 4]), [1, 0, 2, 3]);
 });
 
-test("remembers the last ranks once", () => {
+test("remembers the last ranks and points once", () => {
   resetStandings();
-  assert.equal(swapMemory([1, 1]), null);
-  assert.deepEqual(swapMemory([2, 1]), [1, 1]);
-  assert.equal(swapMemory([2, 1, 3]), null);
+  const s = (ranks: number[], points = ranks.map(() => 0)) => ({ ranks, points });
+  assert.equal(swapMemory(s([1, 1])), null);
+  assert.deepEqual(swapMemory(s([2, 1], [3, 5])), s([1, 1]));
+  assert.deepEqual(swapMemory(s([2, 1], [4, 5])), s([2, 1], [3, 5]));
+  assert.equal(swapMemory(s([2, 1, 3])), null);
 });
