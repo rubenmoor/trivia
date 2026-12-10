@@ -53138,6 +53138,22 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 Done when: screenshots of rank change and tie reviewed in the gallery set; `npm run check`/`npm test` pass.', '2026-12-10T05:03:21Z', NULL, 2454, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2459, 166, 'Rules screen text for the endless modes', 'work', 'open', NULL, NULL, 'Add «Endless» rules to [plans/27-rules.md](plans/27-rules.md) (a block per kind: solo, co-operative, competitive; goal, how difficulty moves — right answers climb faster in a streak, wrong ones drop — points as in the career (right = difficulty², wrong = −1), how the session ends, ranks and ties) and to the Rules screen once `plan 27`''s screen exists (task 2453: explain rules). ≤ 12 words per bullet. Every locale.
 Done when: the endless rules are reachable from the Rules button of each mode and the Esc menu.', '2026-12-10T05:03:22Z', NULL, 2454, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2460, NULL, 'Rules screens: write the English rules text for each game mode and build it into the game', 'exec', 'open', NULL, NULL, 'Builds on `task 2453: explain rules`. That task left [plans/27-rules.md](plans/27-rules.md): a list of bullet points that also explains how trivia works. Not usable as it stands.
+
+## What to do
+- Write the English rules for each game mode as short prose, the text a player actually reads on the screen. No bullet lists of notes.
+- Treat the basics as common knowledge: you answer questions by picking one of the four given answers. Don''t explain that, and don''t add a shared "basics" block.
+- Explain only what is particular to each mode: who plays and when, how you win or are out, levels or rounds, jokers, timer, lives, what the gamemaster can do. Keep it short, so it can be read from a sofa.
+- Get every fact from the code, not from the plan file: [plans/03-game-flow.md](plans/03-game-flow.md), [plans/13-game-modes.md](plans/13-game-modes.md) and [plans/09-jokers.md](plans/09-jokers.md) are only a guide. Numbers (seconds, hearts, levels) come from the game''s constants, not typed into the text.
+- Put the text into the game as English strings in [app/client/src/locales/en.ts](app/client/src/locales/en.ts), one set of keys per mode.
+- Build the rules screen as task 2453 asked: a full screen, not a pop-up. It shows on a player''s first start of a mode, before the game begins, and can be opened again after choosing a mode. Keep it the same for every mode.
+- No translations yet: they wait until the developer approves the English. Other languages show English for now, or whatever the project already does with an untranslated key.
+- Rewrite [plans/27-rules.md](plans/27-rules.md) so it describes what was built and points to the strings, with no copy of the text.
+
+## Done when
+- Every game mode has its rules screen with the English text, and it shows in the game.
+- The project''s checks pass.
+- The task note lists the screens and keys, ready for the developer to review wording and layout.', '2026-12-10T05:05:07Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
