@@ -20,6 +20,9 @@ const es = {
     level: "Nivel {level} (dificultad {lo}–{hi}): faltan {missing}",
     levelSeat: "{name}: nivel {level} (dificultad {lo}–{hi}): faltan {missing}",
   },
+  standings: {
+    team: "Equipo",
+  },
   hud: {
     level: "Nivel {n}",
     difficulty: "Dificultad {n}",

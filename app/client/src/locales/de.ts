@@ -18,6 +18,9 @@ export const de = {
     level: "Stufe {level} (Schwierigkeit {lo}–{hi}): {missing} fehlen",
     levelSeat: "{name}: Stufe {level} (Schwierigkeit {lo}–{hi}): {missing} fehlen",
   },
+  standings: {
+    team: "Team",
+  },
   hud: {
     level: "Stufe {n}",
     difficulty: "Schwierigkeit {n}",

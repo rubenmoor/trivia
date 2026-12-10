@@ -31,6 +31,7 @@
   import Overlay from "./Overlay.svelte";
   import SeatLost from "./SeatLost.svelte";
   import SeatTag from "./SeatTag.svelte";
+  import { resetStandings } from "./standings.ts";
   import Tower from "./Tower.svelte";
   import { music, sfx, sound, unlock, type Cue, type Track } from "./sound.svelte.ts";
   import { wrongTransitionCue } from "./wrongCue.ts";
@@ -578,10 +579,16 @@
     }
     else await go("victory", victoryCue());
   }
-  const outGoesOn = $derived(session?.mode === "rr-competitive");
+  /** Endless Wrong «Seguir»: nobody is out; the next seat's turn (a solo game: no handover). */
+  async function afterWrongEndless() {
+    await turnHandover();
+    await go("level", "whoosh");
+  }
+  const outGoesOn = $derived(session?.mode === "rr-competitive" && !game?.endless);
 
   /** An end screen or an abandon: each player of the game with new badges gets their page, in seat order, then Start (decision 591). */
   async function toStart() {
+    resetStandings();
     const careers = buildInfo().demo ? {} : await fetchCareers().catch((e: unknown) => (console.error("career:read", e), {}));
     const queue = celebrationQueue(game, careers);
     if (queue.length) await go("badges", "whoosh", () => (celebrating = queue));
@@ -950,7 +957,7 @@
       <S.Correct last={game.last} {busy} onnext={toLevel} {session} />
     {:else if screen === "wrong" && game?.last}
       <Stage mood="wrong" />
-      <S.Wrong {game} last={game.last} {levels} {blocks} {busy} onhome={toStart} onnext={outGoesOn ? afterOut : game.endless ? () => go("level", "whoosh") : undefined} />
+      <S.Wrong {game} last={game.last} {levels} {blocks} {busy} onhome={toStart} onnext={outGoesOn ? afterOut : game.endless ? afterWrongEndless : undefined} />
     {:else if screen === "next" && game?.last}
       <Stage />
       <S.Next last={game.last} completed={false} {busy} onnext={toLevel} />
