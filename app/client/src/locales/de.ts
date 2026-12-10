@@ -748,7 +748,7 @@ export const de = {
     pace_invalid: "Tempo: normal oder hektisch",
     cards_invalid: "Karten pro Stufe: {min} bis {max}",
     switch_invalid: "ungültiger Wert für {field}",
-    endless_invalid: "„Endlos“ gibt es nur bei „Allein oder in der Gruppe“, „Kooperativ“ und „Gegeneinander“",
+    endless_invalid: "„Endlos“ gibt es nur bei „Standard“, „Reihum“ und „Reihum gegeneinander“",
     mode_unknown: "unbekannter Modus: „{mode}“",
     mode_not_built: "diesen Modus kann man noch nicht spielen",
     mode_single: "dieser Modus ist für einen Spieler",

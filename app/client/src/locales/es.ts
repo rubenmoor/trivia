@@ -824,7 +824,7 @@ const es = {
     pace_invalid: "ritmo: normal o frenético",
     cards_invalid: "cartas por nivel: de {min} a {max}",
     switch_invalid: "valor no válido para {field}",
-    endless_invalid: "«sin fin» solo existe en «Solo o en grupo», «Cooperativo» y «Competitivo»",
+    endless_invalid: "«sin fin» solo existe en «Estándar», «Por turnos» y «Por turnos, todos contra todos»",
     mode_unknown: "modo desconocido: '{mode}'",
     mode_not_built: "ese modo todavía no se puede jugar",
     mode_single: "ese modo es para un solo jugador",

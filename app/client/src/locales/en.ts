@@ -809,7 +809,7 @@ export const en = {
     pace_invalid: "pace: normal or hectic",
     cards_invalid: "cards per level: {min} to {max}",
     switch_invalid: "invalid value for {field}",
-    endless_invalid: "endless is only for “Alone or as group”, “Co-operative” and “Competitive”",
+    endless_invalid: "endless is only for “Standard”, “Taking turns” and “Round-robin competitive”",
     mode_unknown: "unknown mode: '{mode}'",
     mode_not_built: "that mode can't be played yet",
     mode_single: "that mode is for one player",
