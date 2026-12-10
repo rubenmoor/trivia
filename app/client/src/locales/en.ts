@@ -2,6 +2,44 @@
 // check yet (LUI-5 playtest). Joker names: pm decisions 40–44.
 import type { Catalog } from "./es.ts";
 
+/** The rules screen's text, one set per mode (plans/27-rules.md, task 2460). `{levels}`, `{cards}`, `{jokers}`, `{lives}`,
+ * `{question}`, `{claim}`, `{hint}` come from the engine's constants. Other catalogs hold this English until it is approved. */
+export const rulesEn = {
+  title: "Rules",
+  open: "Rules",
+  gotIt: "Got it",
+  solo: {
+    goal: "Climb through {levels} levels, alone or as one team around the TV.",
+    play: "On each level you pick one of {cards} question cards.",
+    end: "One wrong answer ends the game. Answer correctly on level {levels} and you win.",
+    jokers: "Jokers for the whole game: {jokers}.",
+  },
+  gamemaster: {
+    goal: "One person, the gamemaster, runs the game while the others try to climb all the levels (normally {levels}).",
+    play: "Before the game, the gamemaster sets the difficulty, question bundles, levels, cards per level and whether answers have to be locked in. The menu (Esc) changes all of this at any time.",
+    end: "A wrong answer ends the game, unless the gamemaster undoes it. The gamemaster can also skip, block or replace a question, and jump to another level.",
+    jokers: "The gamemaster decides how many jokers there are and when the players get them.",
+  },
+  rrCoop: {
+    goal: "Everybody plays together as one team and tries to clear all {levels} levels.",
+    play: "Players take turns in the order they joined, one question each. Everyone may talk it over, but only the player whose turn it is picks and locks in the answer.",
+    end: "One wrong answer ends the game for everybody. A right answer on level {levels} wins it for everybody.",
+    jokers: "The team shares one set of jokers: {jokers}.",
+  },
+  rrCompetitive: {
+    goal: "A race to level {levels}: every player climbs their own ladder.",
+    play: "Players take turns in the order they joined, one question each. Every player has their own level and their own question cards.",
+    end: "A wrong answer puts only that player out; the others play on. The first to answer correctly on level {levels} wins, and so does the last player left.",
+    jokers: "Every player has their own jokers: {jokers}.",
+  },
+  timed: {
+    goal: "Everybody answers the same questions at the same time. Be the last one standing after {levels} rounds.",
+    play: "Round 1 has level 1 questions, round 2 level 2, and so on; each round asks one question per player still in. Press your button first to claim the question, then you have {claim} seconds to answer. Nobody claims it? It ends after {question} seconds, with a new hint every {hint} seconds. On the Chill pace, all times are doubled.",
+    end: "A wrong answer, or running out of time after claiming, puts you out. At the end of a round, everyone who gave no right answer in it loses a heart; you start with {lives}. Round {levels} is sudden death: the first right answer wins, and the question repeats if nobody gets it.",
+    jokers: "There are no jokers.",
+  },
+};
+
 export const en = {
   app: {
     title: "Trivia",
@@ -294,6 +332,7 @@ export const en = {
     lineBundles: "Question bundles: {bundles}",
     difficulty: "Difficulty {start}–{end}",
   },
+  rules: rulesEn,
   mode: {
     kindTitle: "How do you play?",
     title: "Game mode",

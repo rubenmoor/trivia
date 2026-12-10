@@ -25,6 +25,8 @@ export interface SaveData {
   flags: Record<string, FlagEntry>;
   /** UI and question language (plan 126); parseSave fills es, a fresh save gets defaultLanguage(). */
   language?: Language;
+  /** Modes whose rules screen was shown once (task 2460); absent: none. */
+  rules_seen?: GameMode[];
 }
 
 /** The family's language: what a save from before plan 68 plays in. */

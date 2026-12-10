@@ -305,5 +305,13 @@ export async function setLanguage(language: Language): Promise<Language> {
   return (await run((save) => engine.setLanguage(save, { language }, options))).language;
 }
 
+/** The modes whose rules screen was shown (task 2460). */
+export const fetchRulesSeen = (): Promise<GameMode[]> => read((save) => ({ save, status: 200, body: save.rules_seen ?? [] }), "next");
+
+/** Mark a mode's rules as shown. */
+export async function markRulesSeen(mode: GameMode): Promise<void> {
+  await run((save) => ({ save: { ...save, rules_seen: [...new Set([...(save.rules_seen ?? []), mode])] }, status: 200, body: null }));
+}
+
 /** Choice limits and defaults for the configure screen and overlay (engine/choice.ts). */
 export { BUILT_MODES, CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, isSession, LEVELS_MAX, STANDARD_JOKERS } from "../engine/game.ts";

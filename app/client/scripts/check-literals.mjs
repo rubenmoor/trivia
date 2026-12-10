@@ -147,9 +147,9 @@ const SCREENS = {
 };
 /** Screens that show answers `A`–`D`. */
 const ANSWERS = ["question", "timed"];
-/** Leaves that may read as in `es`: names, shortcut keys, symbols. */
+/** Leaves that may read as in `es`: names, shortcut keys, symbols; `rules`: English everywhere until approved (task 2460). */
 SCREENS.timed = SCREENS.question; // Timed binds the Question screen's keys (decision 290)
-const SAME_OK = [/^app\.title$/, /^overlay\.mods$/, /^mods\.(open|title)$/, /^consent\.no$/, /^screen\.start\.(name|close)$/, /^credits\.(audio|video)$/, /\.key$/, /Key$/];
+const SAME_OK = [/^rules\./, /^app\.title$/, /^overlay\.mods$/, /^mods\.(open|title)$/, /^consent\.no$/, /^screen\.start\.(name|close)$/, /^credits\.(audio|video)$/, /\.key$/, /Key$/];
 
 const isLeaf = (v) => typeof v === "string" || Array.isArray(v) || "other" in v;
 const texts = (v) => (typeof v === "string" ? [v] : Object.values(v));
