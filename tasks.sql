@@ -53159,6 +53159,21 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - The task note lists the screens and keys, ready for the developer to review wording and layout.', '2026-12-10T05:05:07Z', '2026-12-10T05:14:56Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2461, 233, 'create tasks for plan 233: Rules screens: review and finish', 'split', 'open', 1000, NULL, 'Split plan 233 into tasks and identify all decisions that need to be made. If the plan already has tasks,
 bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-10T05:31:59Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2462, 233, 'Rules screens: gallery shots for review and a browser check', 'work', 'open', NULL, NULL, '`task 2460` built the rules screen ([Rules.svelte](app/client/src/game/screens/Rules.svelte), keys `rules.*`) but made no pictures and did not check it in the browser.
+
+## What to do
+- Add gallery shots of the rules screen, one per game mode, including the multiplayer modes that only show in dev mode.
+- Make a review set with `trivia-gallery --set task-<id> --only <shots>`, in English only.
+- In the browser, check:
+  - the first start of a mode shows the rules before the game, and "Got it" carries on;
+  - a second start doesn''t show them;
+  - the rules can be opened again from Player, Join and the Esc menu;
+  - keyboard and controller both work.
+- Fix whatever is broken. Wording is the developer''s, so don''t change it.
+
+## Done when
+- The review set exists and every check above passes.
+- The task note gives the link to the set, `/gallery?set=task-<id>`.', '2026-12-10T05:31:59Z', NULL, NULL, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
