@@ -19,6 +19,8 @@ export const zhHans = {
   },
   hud: {
     level: "第{n}关",
+    difficulty: "难度{n}",
+    points: "{n}分",
   },
   flag: {
     key: "M",
@@ -275,6 +277,9 @@ export const zhHans = {
     paceHecticAbout: "时间很紧",
     paceNormalKey: "C",
     paceHecticKey: "H",
+    /** The Endless switch (task 2455). */
+    endless: "无尽",
+    endlessKey: "E",
     groups: "难度",
     groupAbout: { kids: "刚开始玩问答", young_teens: "喜欢挑战", young_adults: "挑战你的极限", adults: "你就爱受虐" },
     on: "开",
@@ -533,6 +538,7 @@ export const zhHans = {
     level: {
       kicker: "关卡",
       of: "共{n}关",
+      endless: "无尽",
       again: "再来一次！刚才那一枪打中了正确答案。",
     },
     select: {
@@ -563,6 +569,13 @@ export const zhHans = {
       suddenDeath: "决胜局",
       again: "再来一轮：{n}",
       nobody: "这次没有赢家",
+    },
+    /** Endless solo, after the session ends (task 2455). */
+    summary: {
+      title: "本局结束",
+      points: "积分",
+      answers: "回答",
+      difficulty: "达到的难度",
     },
     victory: {
       title: "你们赢了！",
@@ -704,6 +717,7 @@ export const zhHans = {
     pace_invalid: "节奏：悠闲或紧张",
     cards_invalid: "每关题卡数：{min}到{max}",
     switch_invalid: "{field}的值无效",
+    endless_invalid: "无尽只适用于“单人或团队”",
     mode_unknown: "未知的模式：“{mode}”",
     mode_not_built: "这个模式暂时还不能玩",
     mode_single: "这个模式只适合一位玩家",

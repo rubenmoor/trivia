@@ -21,13 +21,15 @@ export interface ChoiceDraft {
   answers: boolean;
   /** Timed mode (Choice screen). */
   pace: Pace;
+  /** Solo: the Endless switch. */
+  endless: boolean;
   budget: JokerBudget;
 }
 
 /** A fresh draft for the Mode screen's pick (the mode is never defaulted here, task 2114). */
 export const defaultDraft = (mode: GameMode): ChoiceDraft => ({
   mode, group: DEFAULT_AGE_GROUP, jokers: { ...STANDARD_JOKERS }, custom: false,
-  difficulty: { start: 1, end: DIFFICULTY_MAX }, levels: DEFAULT_LEVELS, cards: CARDS_MAX, video: true, audio: true, answers: true, pace: "normal",
+  difficulty: { start: 1, end: DIFFICULTY_MAX }, levels: DEFAULT_LEVELS, cards: CARDS_MAX, video: true, audio: true, answers: true, pace: "normal", endless: false,
   budget: { ...STANDARD_JOKERS },
 });
 
@@ -39,9 +41,11 @@ export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
       bundles: [...bundles], levels: d.levels, cards: d.cards, video: d.video, audio: d.audio, answers: d.answers, jokers: { ...d.budget },
     };
   }
+  // endless: the difficulty ladder 1..15 instead of an age group
+  const endless = d.mode === "solo" && d.endless;
   const jokers = d.mode !== "timed" && presetOf(d.jokers) !== "standard" ? { jokers: { ...d.jokers } } : {};
   // rr-competitive: every seat picks its own age group on the Join screen
-  return { ...(d.mode === "rr-competitive" ? {} : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
+  return { ...(d.mode === "rr-competitive" ? {} : endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
 }
 
 export const choiceOf = (d: ChoiceDraft, bundles: string[]): ChoiceBody & { mode: GameMode } => ({ mode: d.mode, ...bodyOf(d, bundles) });

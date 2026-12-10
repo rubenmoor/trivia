@@ -19,6 +19,8 @@ export const en = {
   },
   hud: {
     level: "Level {n}",
+    difficulty: "Difficulty {n}",
+    points: "{n} points",
   },
   flag: {
     key: "M",
@@ -280,6 +282,9 @@ export const en = {
     paceHecticAbout: "The clock is tight",
     paceNormalKey: "C",
     paceHecticKey: "H",
+    /** The Endless switch (task 2455). */
+    endless: "Endless",
+    endlessKey: "E",
     groups: "Difficulty",
     groupAbout: { kids: "Getting started with trivia", young_teens: "Enjoying a challenge", young_adults: "Testing your limits", adults: "You like to suffer" },
     on: "on",
@@ -544,6 +549,7 @@ export const en = {
     level: {
       kicker: "Level",
       of: "of {n}",
+      endless: "Endless",
       again: "Again! That shot hit the right one.",
     },
     select: {
@@ -581,6 +587,13 @@ export const en = {
       again: "Another round: {n}",
       /** Everyone is out (decision 280). */
       nobody: "Nobody wins this time",
+    },
+    /** Endless solo, after the session ends (task 2455). */
+    summary: {
+      title: "Session over",
+      points: "Points",
+      answers: "Answers",
+      difficulty: "Difficulty reached",
     },
     victory: {
       title: "You won!",
@@ -729,6 +742,7 @@ export const en = {
     pace_invalid: "pace: normal or hectic",
     cards_invalid: "cards per level: {min} to {max}",
     switch_invalid: "invalid value for {field}",
+    endless_invalid: "endless is only for “Alone or as group”",
     mode_unknown: "unknown mode: '{mode}'",
     mode_not_built: "that mode can't be played yet",
     mode_single: "that mode is for one player",

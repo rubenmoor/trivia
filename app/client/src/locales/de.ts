@@ -19,6 +19,8 @@ export const de = {
   },
   hud: {
     level: "Stufe {n}",
+    difficulty: "Schwierigkeit {n}",
+    points: "{n} Punkte",
   },
   flag: {
     key: "M",
@@ -280,6 +282,9 @@ export const de = {
     paceHecticAbout: "Die Uhr drängt",
     paceNormalKey: "G",
     paceHecticKey: "H",
+    /** The Endless switch (task 2455). */
+    endless: "Endlos",
+    endlessKey: "E",
     groups: "Schwierigkeit",
     groupAbout: { kids: "Einstieg ins Quiz", young_teens: "Gern eine Herausforderung", young_adults: "An der Grenze", adults: "Du leidest gern" },
     on: "an",
@@ -543,6 +548,7 @@ export const de = {
     level: {
       kicker: "Stufe",
       of: "von {n}",
+      endless: "Endlos",
       again: "Nochmal! Die richtige getroffen.",
     },
     select: {
@@ -579,6 +585,13 @@ export const de = {
       again: "Noch eine Runde: {n}",
       /** Everyone is out (decision 280). */
       nobody: "Diesmal gewinnt niemand",
+    },
+    /** Endless solo, after the session ends (task 2455). */
+    summary: {
+      title: "Sitzung beendet",
+      points: "Punkte",
+      answers: "Antworten",
+      difficulty: "Erreichte Schwierigkeit",
     },
     victory: {
       title: "Gewonnen!",
@@ -727,6 +740,7 @@ export const de = {
     pace_invalid: "Tempo: normal oder hektisch",
     cards_invalid: "Karten pro Stufe: {min} bis {max}",
     switch_invalid: "ungültiger Wert für {field}",
+    endless_invalid: "„Endlos“ gibt es nur bei „Allein oder in der Gruppe“",
     mode_unknown: "unbekannter Modus: „{mode}“",
     mode_not_built: "diesen Modus kann man noch nicht spielen",
     mode_single: "dieser Modus ist für einen Spieler",

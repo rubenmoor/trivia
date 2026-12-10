@@ -113,9 +113,11 @@
         <SeatTag {session} seat={session.turn} />
       </div>
     {/if}
-    <p class="kicker">{t("screen.level.kicker")}</p>
+    <p class="kicker">{t(game.endless ? "screen.level.endless" : "screen.level.kicker")}</p>
     <h1 class="title big">{game.level} <span class="of">{t("screen.level.of", { n: levels })}</span></h1>
-    {#if game.repeat}
+    {#if game.endless}
+      <p class="milestone">{t("hud.points", { n: game.endless.points })}</p>
+    {:else if game.repeat}
       <p class="milestone again">{t("screen.level.again")}</p>
     {:else}
       {@const line = milestone(game.level, levels, game.id)}

@@ -57,6 +57,7 @@
   import Start from "./screens/Start.svelte";
   import Dropout from "./screens/Dropout.svelte";
   import Timed from "./screens/Timed.svelte";
+  import Summary from "./screens/Summary.svelte";
   import Turn from "./screens/Turn.svelte";
   import Victory from "./screens/Victory.svelte";
   import Wrong from "./screens/Wrong.svelte";
@@ -64,7 +65,7 @@
   import { BLOCK_DROP_MS, DROPOUT_END_MS, DROPOUT_HOLD_MS, FADE_MS, FLIP_MS, GREETING_MS, PICK_MS, PRELOAD_MAX_MS, TEAR_MS, TURN_HOLD_MS, sleep } from "./timing.ts";
   import Veil from "./Veil.svelte";
 
-  type Screen = "language" | "consent" | "start" | "player" | "bundles" | "mode" | "choice" | "join" | "level" | "select" | "question" | "timed" | "turn" | "tower" | "dropout" | "correct" | "wrong" | "victory" | "next" | "completed" | "badges";
+  type Screen = "language" | "consent" | "start" | "player" | "bundles" | "mode" | "choice" | "join" | "level" | "select" | "question" | "timed" | "turn" | "tower" | "dropout" | "correct" | "wrong" | "victory" | "next" | "completed" | "badges" | "summary";
 
   const MUSIC: Record<Screen, Track | null> = {
     language: "normal",
@@ -88,6 +89,7 @@
     next: "normal",
     completed: "normal", // no victory music (D-105)
     badges: "normal",
+    summary: "normal",
   };
 
   /** The victory loop is for reaching the top; a competitive end (last one standing) plays none (task 2445). */
@@ -138,6 +140,8 @@
   let pickedMode = $state<GameMode | null>(null);
   /** The Choice screen's picks, kept for Back from Bundles; null: a fresh visit (plan 151). */
   let draft = $state<ChoiceDraft | null>(null);
+  /** Endless solo: the abandoned game's points for the Summary screen. */
+  let summary = $state<Game["endless"] | null>(null);
   /** The Join screen's seats (plan 162), kept across Mode ↔ Join ↔ Choice ↔ Bundles. */
   let seats = $state<SeatDraft[]>([]);
   /** The Bundles screen's pick; null until its preset loads. */
@@ -192,6 +196,7 @@
       const answered = (screen === "correct" || screen === "wrong") && game?.last?.seat !== undefined;
       return seatBlocks(session, answered ? game!.last!.seat! : session.turn, levels);
     }
+    if (game?.endless) return Math.round(game.endless.difficulty) - 1; // the skill ladder
     return game?.settings.answers === false ? game.level - 1 : (game?.history.filter((h) => h.correct).length ?? 0);
   });
 
@@ -703,7 +708,9 @@
   async function restart() {
     leaveOverlay();
     if (screen === "badges") return home(); // the game is over; the rest keep their badges for the next time
+    const endless = game?.endless;
     if (!(await act("abandon"))) return;
+    if (endless) return void (await go("summary", "whoosh", () => (summary = endless)));
     await toStart();
   }
 
@@ -859,7 +866,7 @@
     {:else if screen === "level" && game}
       <Stage />
       {#if !session?.timed}
-        <div class="corner-hud" class:multi={!!session}><Hud level={null} player={game.player} {session} /></div>
+        <div class="corner-hud" class:multi={!!session}><Hud level={null} player={game.player} {session} endless={game.endless} /></div>
         {#if session?.mode !== "rr-competitive"}{@render tray(game)}{/if}
       {/if}
       <S.Level {game} {levels} {blocks} drop={previous === "correct" || previous === "next"} {busy} before={roundBefore} paused={overlayOpen} onnext={() => go(table(game), "paper")} />
@@ -874,7 +881,7 @@
       <Dropout {session} recent={dropRecent} final={dropFinal} seed={dropSeed} />
     {:else if screen === "select" && game}
       <Stage />
-      <div class="corner-hud" class:multi={!!session}><Hud level={game.level} {levels} player={game.player} {session} /></div>
+      <div class="corner-hud" class:multi={!!session}><Hud level={game.level} {levels} player={game.player} {session} endless={game.endless} /></div>
       {@render tray(game)}
       <S.Select {game} {picked} {fresh} {busy} onpick={pick} />
     {:else if screen === "question" && game?.question}
@@ -892,6 +899,7 @@
           {swappedBy}
           answersOff={game.settings.answers === false}
           {session}
+          endless={game.endless}
           play={playJokerAction}
           onplayed={jokerPlayed}
           onanswered={answered}
@@ -924,6 +932,9 @@
     {:else if screen === "victory" && game}
       <Stage mood="victory" />
       <S.Victory {game} {levels} {busy} onhome={toStart} />
+    {:else if screen === "summary" && summary}
+      <Stage />
+      <Summary endless={summary} player={game?.player ?? null} {busy} onhome={toStart} />
     {:else if screen === "badges" && celebrating.length}
       {#key celebrating[0]}<S.Badges name={celebrating[0]} after {busy} onclose={nextBadges} />{/key}
     {:else}
