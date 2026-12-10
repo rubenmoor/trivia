@@ -21,7 +21,7 @@ export interface ChoiceDraft {
   answers: boolean;
   /** Timed mode (Choice screen). */
   pace: Pace;
-  /** Solo: the Endless switch. */
+  /** The Endless switch (solo, rr-coop, rr-competitive). */
   endless: boolean;
   budget: JokerBudget;
 }
@@ -33,6 +33,9 @@ export const defaultDraft = (mode: GameMode): ChoiceDraft => ({
   budget: { ...STANDARD_JOKERS },
 });
 
+/** The modes with the Endless switch (task 2457): not gamemaster, not timed. */
+export const hasEndless = (mode: GameMode): boolean => mode === "solo" || mode === "rr-coop" || mode === "rr-competitive";
+
 /** The choice's body with the picked bundles (video and audio in every mode, decision 645); the jokers go only when they differ from the standard set (never in timed). */
 export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
   if (d.mode === "gamemaster") {
@@ -42,10 +45,10 @@ export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
     };
   }
   // endless: the difficulty ladder 1..15 instead of an age group
-  const endless = d.mode === "solo" && d.endless;
+  const endless = hasEndless(d.mode) && d.endless;
   const jokers = d.mode !== "timed" && presetOf(d.jokers) !== "standard" ? { jokers: { ...d.jokers } } : {};
   // rr-competitive: every seat picks its own age group on the Join screen
-  return { ...(d.mode === "rr-competitive" ? {} : endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
+  return { ...(endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : d.mode === "rr-competitive" ? {} : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
 }
 
 export const choiceOf = (d: ChoiceDraft, bundles: string[]): ChoiceBody & { mode: GameMode } => ({ mode: d.mode, ...bodyOf(d, bundles) });
