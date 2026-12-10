@@ -31,3 +31,8 @@ Every game mode has one full rules screen, the same layout for all. The text say
 ## Open
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.
+
+## Review set (task 2462)
+- Gallery shots `rules-solo`, `rules-gamemaster`, `rules-rr-coop`, `rules-rr-competitive`, `rules-timed` (step `rules` in `authoring/tools/gallery.py`); set `task-2462`, English only: `/gallery?set=task-2462`.
+- Gallery saves have every mode's rules seen (other shots walk past the screen); save `rules` has none.
+- Browser check passed (keyboard, pad, mouse): first start shows rules and «Got it» goes on, second start skips, reopen from Player, Join and the Esc menu.

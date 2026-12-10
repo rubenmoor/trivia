@@ -22,7 +22,9 @@ function best(ids) {
   return ids.reduce((b, id) => (score(id) > score(b) ? id : b));
 }
 
-const base = () => baseSave(ui, "es");
+// Every mode's rules seen: the other shots walk past the Rules screen (task 2460); `saves.rules` has none seen.
+const MODES = ["solo", "gamemaster", "rr-coop", "rr-competitive", "timed"];
+const base = () => ({ ...baseSave(ui, "es"), rules_seen: MODES });
 
 /** `player` plays to `level` (the levels below won); `onQuestion`: its best card picked, every joker playable first. */
 function play(save, player, level, opts, onQuestion) {
@@ -59,6 +61,7 @@ const saves = {};
 const meta = {};
 const done = history();
 saves.base = done;
+saves.rules = { ...structuredClone(done), rules_seen: [] };
 
 // Gamemaster mode on a question at level 4: Esc cheats, jokers, flag dialog.
 saves.question = play(structuredClone(done), PLAYERS[0], 4, { mode: "gamemaster" }, true);
