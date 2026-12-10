@@ -62,6 +62,7 @@
   let audio = $state(start.audio);
   let answers = $state(start.answers);
   let pace = $state(start.pace);
+  let endless = $state(start.endless);
   let budget = $state(start.budget);
   let error = $state<string | null>(null);
   let section = $state<HTMLElement>();
@@ -117,6 +118,7 @@
     else if (id === "video") video = !video;
     else if (id === "audio") audio = !audio;
     else if (id === "answers") answers = !answers;
+    else if (id === "endless") endless = !endless;
     else if (id === "preset") return void (budget = stepPreset(budget, by));
     else if (id.startsWith("joker-")) return stepJoker(id.slice(6) as JokerName, by);
   }
@@ -146,7 +148,7 @@
   /** «Seguir»: the Join screen (a multiplayer mode) or the Bundles screen, with these picks kept. */
   function next() {
     if (busy || !options) return;
-    onnext({ mode, group, jokers, custom, difficulty, levels, cards, video, audio, answers, pace, budget });
+    onnext({ mode, group, jokers, custom, difficulty, levels, cards, video, audio, answers, pace, endless, budget });
   }
 
   const session = $derived(mode !== "solo" && mode !== "gamemaster");
@@ -154,6 +156,7 @@
   const jokerMode = $derived(mode !== "gamemaster" && mode !== "timed");
   const CUSTOMIZE_KEY = t("customize.openKey").toLowerCase();
   const GROUP_ICONS: Record<string, IconName> = { kids: "balloon", young_teens: "skateboard", young_adults: "book", adults: "mug" };
+  const ENDLESS_KEY = t("choice.endlessKey").toLowerCase();
   const VIDEO_KEY = t("configure.videoKey").toLowerCase();
   const AUDIO_KEY = t("configure.audioKey").toLowerCase();
   const PACE_OPTIONS: { id: "normal" | "hectic"; icon: IconName; key: string; name: string; about: string }[] = [
@@ -167,6 +170,7 @@
   }
   const keys = $derived<Keys>({
     ...(mode === "timed" ? Object.fromEntries(PACE_OPTIONS.map((o) => [o.key, { type: "letter", key: o.key }])) : {}),
+    ...(mode === "solo" ? { [ENDLESS_KEY]: { type: "letter", key: ENDLESS_KEY } } : {}),
     [VIDEO_KEY]: { type: "letter", key: VIDEO_KEY },
     [AUDIO_KEY]: { type: "letter", key: AUDIO_KEY },
     ...(jokerMode ? { [CUSTOMIZE_KEY]: { type: "letter", key: CUSTOMIZE_KEY } } : {}),
@@ -193,6 +197,7 @@
           if (section) show(section.querySelector<HTMLElement>('[data-focus-id="customize"]'), "choice", section);
           customizing = !busy;
         }
+        else if (a.type === "letter" && mode === "solo" && a.key === ENDLESS_KEY) step("endless", 1);
         else if (a.type === "letter" && (a.key === VIDEO_KEY || a.key === AUDIO_KEY)) step(a.key === VIDEO_KEY ? "video" : "audio", 1);
         else if (a.type === "letter" && mode === "timed" && PACE_OPTIONS.some((o) => o.key === a.key)) setPace(PACE_OPTIONS.find((o) => o.key === a.key)!.id);
         else if (a.type === "pick" && options && a.n <= options.groups.length) pickGroup(options.groups[a.n - 1].id);
@@ -257,8 +262,10 @@
           {/each}
         </div>
       {/if}
-      <p class="label pick-heading">{t("choice.groups")}</p>
-      {#if mode === "rr-competitive"}
+      {#if !(mode === "solo" && endless)}<p class="label pick-heading">{t("choice.groups")}</p>{/if}
+      {#if mode === "solo" && endless}
+        <!-- the difficulty is the skill: no age group -->
+      {:else if mode === "rr-competitive"}
         <div class="seat-groups" data-nav-scroll>
           {#each seats as s, i (i)}
             {@const g = options.groups.find((x) => x.id === s.group)}
@@ -287,6 +294,7 @@
       </div>
       {/if}
       <div class="lines switches">
+        {#if mode === "solo"}{@render toggle("endless", t("choice.endless"), endless, "bolt", ENDLESS_KEY)}{/if}
         {@render toggle("video", t("configure.video"), video, "film", VIDEO_KEY)}
         {@render toggle("audio", t("configure.audio"), audio, "speaker", AUDIO_KEY)}
       </div>

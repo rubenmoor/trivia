@@ -60,6 +60,7 @@
     swappedBy = null,
     answersOff = false,
     session = null,
+    endless = null,
     play,
     onplayed,
     onanswered,
@@ -84,6 +85,8 @@
     answersOff?: boolean;
     /** The multiplayer session: the HUD shows the turn seat's tag (plan 163). */
     session?: SessionView | null;
+    /** Endless solo: the HUD's points and difficulty. */
+    endless?: Game["endless"] | null;
     /** Sends a joker to the engine (Game.svelte shows errors); null if it was refused. */
     play: (body: JokerPlay) => Promise<{ game: Game; event: JokerEvent } | null>;
     /** The joker is done on screen: Game.svelte takes the new game (and changes screen if needed). */
@@ -429,7 +432,7 @@
   style:--sweep="{SWEEP_MS}ms"
 >
   <div class="top" class:multi={!!session}>
-    <Hud {level} {levels} player={playerName} {session} />
+    <Hud {level} {levels} player={playerName} {session} {endless} />
     {#if hasPeek}
       <button
         class="peek glass"

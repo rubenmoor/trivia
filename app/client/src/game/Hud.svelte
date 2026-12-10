@@ -12,11 +12,24 @@
     levels = DEFAULT_LEVELS,
     player,
     session = null,
-  }: { level: number | null; levels?: number; player: string | null; session?: SessionView | null } = $props();
+    endless = null,
+  }: {
+    level: number | null;
+    levels?: number;
+    player: string | null;
+    session?: SessionView | null;
+    /** Endless solo (task 2455): session points and difficulty instead of the level and its ticks. */
+    endless?: { points: number; difficulty: number } | null;
+  } = $props();
 </script>
 
 <div class="hud" class:multi={!!session}>
-  {#if level !== null}
+  {#if endless}
+    <div class="chip glass">
+      <span class="level">{t("hud.difficulty", { n: Math.round(endless.difficulty) })}</span>
+      <span class="points">{t("hud.points", { n: endless.points })}</span>
+    </div>
+  {:else if level !== null}
     <div class="chip glass">
       <span class="level">{t("hud.level", { n: level })}</span>
       <span class="ticks" aria-hidden="true">
@@ -51,6 +64,9 @@
   }
   .level {
     color: var(--amber);
+  }
+  .points {
+    color: var(--mint);
   }
   .ticks {
     display: flex;

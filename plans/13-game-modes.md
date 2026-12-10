@@ -65,7 +65,7 @@ Endless is a switch on a mode, not a sixth mode: no levels to clear, no win, no 
 - No `won` / `lost` / `completed`; the session ends by `abandon`. Jokers as in solo (standard set).
 - Co-op (not built): `rr-coop` with the same flag; one team skill, one team point total, turns rotate, a wrong answer lowers the skill for all, nobody is out.
 - Competitive (not built): `rr-competitive` with the flag; every seat has its own skill and points, turns in join order, nobody is out. The question's difficulty is the average of the seats' skills (rounded); only the answering seat's skill and points change, so a leader pulls the difficulty up for everybody. Ranking by session points after every question; equal points share a rank and are shown as a tie («1, 2, 2, 4»), no tie-breaker; an overtaking animates (the two rows swap places).
-- Setup (not built): the local multiplayer tile splits into «Co-operative» and «Competitive» on the mode screen; each then has one extra switch «Endless» (default off); single player gets the same switch.
+- Setup (not built): the local multiplayer tile splits into «Co-operative» and «Competitive» on the mode screen; each then has one extra switch «Endless» (default off); single player has the switch (task 2455: `Choice.svelte`, hides the age group row; Level screen: the 15-step skill ladder; HUD: difficulty and points; abandon → `Summary.svelte`, points, answers and the final difficulty; a wrong answer: `Wrong.svelte` with «Seguir», the ladder not crumbling).
 - Rules text: one block per mode in [27-rules.md](27-rules.md), «Endless» extras.
 
 ### Multiplayer modes (D-77)

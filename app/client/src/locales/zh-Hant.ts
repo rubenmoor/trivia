@@ -20,6 +20,8 @@ export const zhHant = {
   },
   hud: {
     level: "第{n}關",
+    difficulty: "難度{n}",
+    points: { other: "{n}分" },
   },
   flag: {
     key: "M",
@@ -276,6 +278,9 @@ export const zhHant = {
     paceHecticAbout: "時間很緊",
     paceNormalKey: "C",
     paceHecticKey: "H",
+    /** The Endless switch (task 2455). */
+    endless: "無盡",
+    endlessKey: "E",
     groups: "難度",
     groupAbout: { kids: "剛開始玩問答", young_teens: "喜歡挑戰", young_adults: "挑戰你的極限", adults: "你就愛受虐" },
     on: "開",
@@ -536,6 +541,7 @@ export const zhHant = {
     level: {
       kicker: "關卡",
       of: "共{n}關",
+      endless: "無盡",
       again: "再來一次！剛才那一槍打中了正確答案。",
     },
     select: {
@@ -547,6 +553,8 @@ export const zhHant = {
       correct: "答對了！",
       wrong: "哎呀！",
       answerWas: "正確答案是",
+      /** Endless (task 2455): after a wrong answer: the new difficulty, the game goes on. */
+      endlessDown: "現在難度{n}。繼續加油！",
       next: "下一輪",
       out: "{name}出局了！",
       completed: "問答完成",
@@ -566,6 +574,13 @@ export const zhHant = {
       suddenDeath: "決勝局",
       again: "再來一輪：{n}",
       nobody: "這次沒有贏家",
+    },
+    /** Endless solo, after the session ends (task 2455). */
+    summary: {
+      title: "本局結束",
+      points: "積分",
+      answers: "回答",
+      difficulty: "最終難度",
     },
     victory: {
       title: "你們贏了！",
@@ -707,6 +722,7 @@ export const zhHant = {
     pace_invalid: "節奏：悠閒或緊張",
     cards_invalid: "每關題卡數：{min}到{max}",
     switch_invalid: "{field}的值無效",
+    endless_invalid: "無盡只適用於「單人或團隊」",
     mode_unknown: "未知的模式：「{mode}」",
     mode_not_built: "這個模式暫時還不能玩",
     mode_single: "這個模式只適合一位玩家",

@@ -1,6 +1,6 @@
 <script lang="ts">
   // «¡Oh no!»: the tower crumbles, the right answer, a consolation line; back to Start. In a session the
-  // answerer's tag; with `onnext` (rr-competitive, one seat out, decision 279) «Seguir» instead of Start.
+  // answerer's tag; with `onnext` (rr-competitive, one seat out, decision 279; endless) «Seguir» instead of Start.
   import { seatDevice } from "../../lib/gamepad.svelte.ts";
   import { t } from "../../lib/i18n.ts";
   import type { Game } from "../../lib/types.ts";
@@ -35,11 +35,13 @@
   /** Timed: everyone is out at one round end (decision 280). */
   const nobody = $derived(game.session?.mode === "timed");
   const knockout = $derived(game.session?.mode === "rr-competitive" && last.seat !== undefined);
+  /** Endless (task 2455): the ladder only steps down, the game goes on. */
+  const endless = $derived(!!game.endless);
 </script>
 
 <section class="screen result wrong" class:many={(game.session?.seats.length ?? 0) > MANY_SEATS}>
   <div class="columns">
-    <Tower filled={blocks} {levels} small crumble />
+    <Tower filled={blocks} {levels} small crumble={!endless} />
     <div class="stack">
       {#if nobody}
         <h1 class="title bad">{t("screen.timed.nobody")}</h1>
@@ -55,7 +57,8 @@
       {/if}
       {#if !nobody}<ScoreCount />{/if}
       <AnswerPanel {last} label={t("screen.result.answerWas")} />
-      {#if !knockout && !nobody}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}
+      {#if endless}<p class="consolation">{t("screen.result.endlessDown", { n: game.level })}</p>
+      {:else if !knockout && !nobody}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}
       {#if game.result !== null && !onnext}<RankBars names={!!game.session} />{/if}
     </div>
   </div>

@@ -22,6 +22,8 @@ const es = {
   },
   hud: {
     level: "Nivel {n}",
+    difficulty: "Dificultad {n}",
+    points: { one: "{n} punto", other: "{n} puntos" },
   },
   /** Flag for review (GM-5, decision 60): its dialog and «Preguntas marcadas»; `key` is the shortcut (case-insensitive). */
   flag: {
@@ -309,6 +311,9 @@ const es = {
     titleClose: "?",
     /** Title in the multiplayer modes: no single name. */
     titleMany: "¿Cómo juegan?",
+    /** The Endless switch (task 2455). */
+    endless: "Sin fin",
+    endlessKey: "S",
     groups: "Dificultad",
     /** Timed mode: the clocks, normal = double hectic. */
     pace: "Ritmo",
@@ -607,6 +612,7 @@ const es = {
     level: {
       kicker: "Nivel",
       of: "de {n}",
+      endless: "Sin fin",
       again: "¡Otra vez! Le dieron a la correcta.",
     },
     select: {
@@ -618,6 +624,8 @@ const es = {
       correct: "¡Correcto!",
       wrong: "¡Oh no!",
       answerWas: "La respuesta correcta era",
+      /** Endless (task 2455): after a wrong answer: the new difficulty, the game goes on. */
+      endlessDown: "Ahora en dificultad {n}. ¡A seguir!",
       /** Answers off (D-105): after a reveal, and after the last level. */
       next: "Siguiente ronda",
       /** rr-competitive: one seat is out, the others play on. */
@@ -649,6 +657,13 @@ const es = {
       again: "Otra ronda más: {n}",
       /** Everyone is out (decision 280). */
       nobody: "Nadie gana esta vez",
+    },
+    /** Endless solo, after the session ends (task 2455). */
+    summary: {
+      title: "Fin de la sesión",
+      points: "Puntos",
+      answers: "Respuestas",
+      difficulty: "Dificultad final",
     },
     victory: {
       title: "¡Ganaron!",
@@ -806,6 +821,7 @@ const es = {
     pace_invalid: "ritmo: normal o frenético",
     cards_invalid: "cartas por nivel: de {min} a {max}",
     switch_invalid: "valor no válido para {field}",
+    endless_invalid: "«sin fin» solo existe en «Solo o en grupo»",
     mode_unknown: "modo desconocido: '{mode}'",
     mode_not_built: "ese modo todavía no se puede jugar",
     mode_single: "ese modo es para un solo jugador",
