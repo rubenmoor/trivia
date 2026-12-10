@@ -17,10 +17,17 @@ Every game mode has one full rules screen, the same layout for all. The text say
 
 ## Strings
 - English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
-- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
+- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`, endless block included) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
 - Mode names on the screen reuse `mode.*`.
 
+## Endless (task 2459)
+- Switch of solo, co-op and competitive (decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points); never timed or Gamemaster.
+- One extra block «With the Endless switch» under the four blocks of those modes, always shown: the switch is set after the Rules button's screens, so the text can't depend on it. `rules.endless.{solo,coop,competitive}`, ≤ 12 words per bullet.
+- Solo: no levels or win; right answers raise the difficulty, faster in a streak, wrong ones lower it; points as the career (right = difficulty², wrong = −1); ends when quitting from the Esc menu, then points shown.
+- Co-operative: the same with one team difficulty and one team score; nobody is out.
+- Competitive: own difficulty and points per player; questions use the average difficulty; rank by points, ties share a rank; nobody drops out.
+- Reachable from: Rules button (Player, Join) and a «Rules» row in the Esc menu (`game/Overlay.svelte`, any mode, over the menu like Credits).
+
 ## Open
-- Endless (decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points) has no screen or switch in the UI yet; its rules text comes with that switch.
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.

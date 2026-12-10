@@ -21,6 +21,14 @@
     { id: "jokers", icon: "puzzle" },
   ];
 
+  const ENDLESS = {
+    solo: ["goal", "climb", "points", "end"],
+    "rr-coop": ["goal", "climb", "points", "end"],
+    "rr-competitive": ["goal", "climb", "points", "ranks", "end"],
+  } as const;
+  const ENDLESS_KEY = { solo: "solo", "rr-coop": "coop", "rr-competitive": "competitive" } as const;
+  const endless = $derived(mode in ENDLESS ? (mode as keyof typeof ENDLESS) : null);
+
   const seconds = (ms: number) => ms / 1000;
   const pace = paceMs("hectic");
   const params = $derived({
@@ -57,6 +65,16 @@
       <p class="block glass-light" class:lead={i === 0} style="--i:{i}"><Icon name={b.icon} /> <span>{text(b.id)}</span></p>
     {/each}
   </div>
+  {#if endless}
+    <div class="endless glass-light">
+      <h2>{t("rules.endless.title")}</h2>
+      <ul>
+        {#each ENDLESS[endless] as id (id)}
+          <li>{t(`rules.endless.${ENDLESS_KEY[endless]}.${id}` as TextKey)}</li>
+        {/each}
+      </ul>
+    </div>
+  {/if}
   <div class="actions">
     <button class="secondary" onclick={onback} disabled={busy} data-focus-id="back"><Icon name="back" /> {t("action.back")} <Prompt action="back" /></button>
     <button class="candy" onclick={ondone} disabled={busy} data-focus-default data-focus-id="done"><Icon name="check" /> {t("rules.gotIt")} <Prompt action="confirm" /></button>
@@ -100,6 +118,22 @@
     font-family: var(--font-display);
     font-size: calc(2.1 * var(--u));
     font-weight: 800;
+  }
+  .endless {
+    max-width: calc(72 * var(--u));
+    padding: calc(0.8 * var(--u)) calc(1.6 * var(--u));
+    border: 1px solid var(--slate-600);
+    border-radius: calc(1.2 * var(--u));
+    font-size: calc(1.5 * var(--u));
+    line-height: 1.3;
+  }
+  .endless h2 {
+    margin: 0 0 calc(0.4 * var(--u));
+    font-size: calc(1.7 * var(--u));
+  }
+  .endless ul {
+    margin: 0;
+    padding-left: calc(2 * var(--u));
   }
   .actions {
     display: flex;

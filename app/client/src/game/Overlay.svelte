@@ -18,6 +18,7 @@
   import Icon from "./Icon.svelte";
   import { levelsOf } from "./levels.ts";
   import Prompt from "./Prompt.svelte";
+  import Rules from "./screens/Rules.svelte";
   import type { Game, GameMode, JokerBudget, JokerName } from "../lib/types.ts";
   import { stepUses, TOKENS } from "./jokers.ts";
   import { setSoundtrack, setVolumes, sfx, sound, soundtrackIds, type Volumes } from "./sound.svelte.ts";
@@ -143,6 +144,8 @@
 
   /** The Credits screen (PUB-5) is open over the game; the menu hides. */
   let creditsOpen = $state(false);
+  /** The Rules screen of the running mode (plan 27) is open over the menu. */
+  let rulesOpen = $state(false);
   /** «Ajustes de la partida» is open over the menu. */
   let settingsOpen = $state(false);
   let goToOpen = $state(false);
@@ -271,6 +274,7 @@
     ...(devMode && questionOn ? [{ label: t("overlay.goTo"), enabled: canSkip, run: () => (goToOpen = true), col: 0 as const }] : []),
     { label: t("overlay.fullscreen"), enabled: !full, run: () => setFullscreen(true), col: 0 },
     { label: t("overlay.windowed"), enabled: full, run: () => setFullscreen(false), col: 0 },
+    { label: t("rules.open"), enabled: true, run: () => (rulesOpen = true), col: 0 },
     { label: t("credits.open"), enabled: true, run: () => (creditsOpen = true), col: 0 },
     ...(onmods ? [{ label: t("mods.open"), enabled: true, run: onmods, col: 0 as const }] : []),
     { label: t("overlay.restart"), enabled: canRestart, run: onrestart, confirm: true, col: 0 },
@@ -434,8 +438,8 @@
   {/each}
 {/snippet}
 
-<div class="overlay" class:clear={creditsOpen}>
-  <div class="menu" class:hidden={creditsOpen} bind:this={menu}>
+<div class="overlay" class:clear={creditsOpen || rulesOpen}>
+  <div class="menu" class:hidden={creditsOpen || rulesOpen} bind:this={menu}>
     <h2>{t("overlay.title")}</h2>
     <div class="columns">
       <div class="column">
@@ -497,6 +501,9 @@
   {#if creditsOpen}
     <Credits onclose={() => (creditsOpen = false)} />
   {/if}
+  {#if rulesOpen}
+    <div class="rules-layer"><Rules {mode} busy={false} ondone={() => (rulesOpen = false)} onback={() => (rulesOpen = false)} /></div>
+  {/if}
   {#if goToOpen}
     <GoToDialog ongo={ongoto} onclose={() => (goToOpen = false)} />
   {/if}
@@ -516,6 +523,13 @@
   }
   .overlay.clear {
     background: none;
+  }
+  .rules-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: var(--glass-strong);
+    backdrop-filter: blur(calc(0.6 * var(--u))) saturate(1.2);
   }
   .hidden {
     visibility: hidden;
