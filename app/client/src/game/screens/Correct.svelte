@@ -8,6 +8,7 @@
   import Prompt from "../Prompt.svelte";
   import ScoreCount from "../ScoreCount.svelte";
   import SeatTag from "../SeatTag.svelte";
+  import Standings from "../Standings.svelte";
 
   let {
     last,
@@ -15,6 +16,7 @@
     onnext,
     session = null,
   }: { last: NonNullable<Game["last"]>; busy: boolean; onnext: () => void; session?: SessionView | null } = $props();
+  const endless = $derived(session?.seats[0]?.points !== undefined);
 </script>
 
 <section class="screen result">
@@ -24,6 +26,7 @@
     {#if session && last.seat !== undefined}<SeatTag {session} seat={last.seat} />{/if}
     <ScoreCount />
   </div>
+  {#if session && endless}<Standings {session} />{/if}
   <AnswerPanel {last} />
   <button class="secondary hint" onclick={onnext} disabled={busy} data-focus-default>{t("action.next")} <Prompt action="confirm" /></button>
 </section>

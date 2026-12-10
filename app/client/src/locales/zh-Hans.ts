@@ -18,6 +18,9 @@ export const zhHans = {
     level: "第{level}关（难度{lo}–{hi}）：缺{missing}道",
     levelSeat: "{name}：第{level}关（难度{lo}–{hi}）：缺{missing}道",
   },
+  standings: {
+    team: "团队",
+  },
   hud: {
     level: "第{n}关",
     difficulty: "难度{n}",

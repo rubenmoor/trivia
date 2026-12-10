@@ -10,6 +10,7 @@
   import RankBars from "../RankBars.svelte";
   import ScoreCount from "../ScoreCount.svelte";
   import SeatTag from "../SeatTag.svelte";
+  import Standings from "../Standings.svelte";
   import Tower from "../Tower.svelte";
   import { MANY_SEATS } from "../seats.ts";
 
@@ -34,9 +35,9 @@
   /** rr-competitive: one seat is out, the others play on (decision 279). */
   /** Timed: everyone is out at one round end (decision 280). */
   const nobody = $derived(game.session?.mode === "timed");
-  const knockout = $derived(game.session?.mode === "rr-competitive" && last.seat !== undefined);
   /** Endless (task 2455): the ladder only steps down, the game goes on. */
   const endless = $derived(!!game.endless);
+  const knockout = $derived(game.session?.mode === "rr-competitive" && last.seat !== undefined && !endless);
 </script>
 
 <section class="screen result wrong" class:many={(game.session?.seats.length ?? 0) > MANY_SEATS}>
@@ -56,6 +57,7 @@
         {#if game.session && last.seat !== undefined}<SeatTag session={game.session} seat={last.seat} />{/if}
       {/if}
       {#if !nobody}<ScoreCount />{/if}
+      {#if game.session && endless}<Standings session={game.session} />{/if}
       <AnswerPanel {last} label={t("screen.result.answerWas")} />
       {#if endless}<p class="consolation">{t("screen.result.endlessDown", { n: game.level })}</p>
       {:else if !knockout && !nobody}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}

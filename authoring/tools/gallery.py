@@ -1118,6 +1118,22 @@ def timed_on(r, save, at):
     r.settle(2.5)
 
 
+def endless_standings(r):
+    """Endless rr-competitive after a question (task 2458): before an overtake, after it, and a tie."""
+    for name, seed, frozen in (("endless-rank-before", [2, 3, 1], True), ("endless-rank-change", [2, 3, 1], False)):
+        rr_question(r, "endless-q")
+        r.page.evaluate(f"window.__galleryStandingsFrom = {seed}; window.__galleryStandings = {str(frozen).lower()}")
+        r.answer(r.meta["endless-q"]["right"])
+        r.wait("main .result", 30000)
+        r.settle(3)
+        r.shot(name)
+    rr_question(r, "endless-tie")
+    r.answer((r.meta["endless-tie"]["right"] + 1) % 4)
+    r.wait("main .result.wrong", 30000)
+    r.settle(3)
+    r.shot("endless-tie")
+
+
 def timed(r):
     timed_on(r, "timed-q", 10)  # one hint (8 s), 20 s left
     r.shot("timed-question")
@@ -1240,6 +1256,7 @@ STEPS = [
     (["start-resume-session", "start-resume-session-2", "start-resume-session-5", "start-resume-session-8", "menu-session", "seat-lost"], in_session),
     (["level-rr-coop", "select-rr-coop", "correct-rr-coop", "wrong-rr-coop", "victory-rr-coop", "level-rr-competitive",
       "turn-rr-coop", "tower-rr-competitive", "turn-rr-competitive", "wrong-rr-competitive", "victory-rr-competitive", "victory-last-standing"], round_robin),
+    (["endless-rank-before", "endless-rank-change", "endless-tie"], endless_standings),
     (["timed-question", "timed-claimed", "timed-claim-last", "timed-paused", "timed-time-up", "timed-round",
       "timed-idle-round", "timed-last-heart", "timed-all-at-risk", "timed-nobody-wins", "timed-sudden-death", "victory-timed"], timed),
     (["timed-question-long", "timed-question-8", "timed-nobody-wins-8", "victory-timed-8"], timed_long),

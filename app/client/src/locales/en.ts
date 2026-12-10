@@ -55,6 +55,9 @@ export const en = {
     level: "Level {level} (difficulty {lo}–{hi}): {missing} missing",
     levelSeat: "{name}: level {level} (difficulty {lo}–{hi}): {missing} missing",
   },
+  standings: {
+    team: "Team",
+  },
   hud: {
     level: "Level {n}",
     difficulty: "Difficulty {n}",

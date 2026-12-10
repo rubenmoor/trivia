@@ -167,8 +167,8 @@ function turnAnswers(save, rightly = true) {
 }
 
 /** A session of `n` seats; each entry of `plan` is one answer by whoever has the turn (false: wrong). */
-function session(mode, n, plan = []) {
-  let save = newSession(structuredClone(done), data, io(), PLAYERS.slice(0, n), { mode }).save;
+function session(mode, n, plan = [], opts = {}) {
+  let save = newSession(structuredClone(done), data, io(), PLAYERS.slice(0, n), { mode, ...opts }).save;
   for (const rightly of plan) save = turnAnswers(save, rightly);
   return save;
 }
@@ -204,6 +204,13 @@ scene("comp-q", onQuestion(session("rr-competitive", 3, rounds(1))));
 scene("comp-q12", onQuestion(session("rr-competitive", 3, rounds(33))));
 // Two seats: the second one's question, a wrong answer leaves the first one standing.
 scene("comp-last", onQuestion(session("rr-competitive", 2, rounds(5))));
+
+// Endless rr-competitive (task 2458): the standings after a question. Seats 0, 1, 2 answer in turn; `endless-q` has seat 1's
+// question on screen: right climbs past seat 0 (rank change); `endless-tie` ends equal after seat 0 answered wrong.
+const endlessSession = (n, plan) => session("rr-competitive", n, plan, { endless: true });
+scene("endless-q", onQuestion(endlessSession(3, [true, false, true, false])));
+scene("endless-tie", onQuestion(endlessSession(3, [true, true])));
+if (process.env.PROBE) for (const k of ["endless-q", "endless-tie"]) console.error(k, JSON.stringify(view(saves[k], data, io()).session.seats.map((x) => [x.points, x.rank])), "turn", turnOf(saves[k]));
 
 // Celebrations (task 1990): the last level's question; its win finishes the 20th game of the age group (one new
 // badge), or 12 badges wait from before; a co-op session whose first and third seats have new badges. Score badges up
