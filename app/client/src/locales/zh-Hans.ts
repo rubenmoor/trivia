@@ -725,7 +725,7 @@ export const zhHans = {
     pace_invalid: "节奏：悠闲或紧张",
     cards_invalid: "每关题卡数：{min}到{max}",
     switch_invalid: "{field}的值无效",
-    endless_invalid: "无尽不适用于“同时抢答”",
+    endless_invalid: "无尽只适用于“单人或团队”、“合作”和“对抗”",
     mode_unknown: "未知的模式：“{mode}”",
     mode_not_built: "这个模式暂时还不能玩",
     mode_single: "这个模式只适合一位玩家",
