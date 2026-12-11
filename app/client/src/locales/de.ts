@@ -303,6 +303,10 @@ export const de = {
   mode: {
     kindTitle: "Wer spielt?",
     howTitle: "Wie wird gespielt?",
+    howCoop: "Kooperativ",
+    howCompetitive: "Gegeneinander",
+    howTurns: "Reihum",
+    howSimultaneous: "Gleichzeitig",
     goalTitle: "Was ist das Ziel?",
     goalStandardAbout: "In 12 Fragen zum Gipfel",
     title: "Spielmodus",

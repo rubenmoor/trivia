@@ -342,6 +342,10 @@ const es = {
   mode: {
     kindTitle: "¿Quién juega?",
     howTitle: "¿Cómo se juega?",
+    howCoop: "Cooperativo",
+    howCompetitive: "Competitivo",
+    howTurns: "Por turnos",
+    howSimultaneous: "A la vez",
     goalTitle: "¿Cuál es el objetivo?",
     goalStandardAbout: "Llegar a la cima en 12 preguntas",
     title: "Modo de juego",

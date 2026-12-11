@@ -298,6 +298,10 @@ export const zhHans = {
   mode: {
     kindTitle: "谁来玩？",
     howTitle: "你们怎么玩？",
+    howCoop: "合作",
+    howCompetitive: "对抗",
+    howTurns: "轮流作答",
+    howSimultaneous: "同时抢答",
     goalTitle: "目标是什么？",
     goalStandardAbout: "12道题登上塔顶",
     title: "游戏模式",
