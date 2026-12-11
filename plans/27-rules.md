@@ -1,6 +1,6 @@
 # 27 — Rules screens
 
-**Status:** built (task 2460); text and layout revised after decision 868 (task 2463), English only, awaiting the developer's second review; translation follows after approval
+**Status:** built (task 2460); text revised after decisions 868 and 869 (task 2463: joker icons, gamemaster setup help), English only, awaiting the developer's third review; translation follows after approval
 
 Every game mode has one full rules screen, the same layout for all. The text says only what is particular to the mode; the basics (pick one of four answers) are taken as known.
 
@@ -16,7 +16,7 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Wiring in `game/Game.svelte` (`modePicked`, `rulesDone`, `openRules`).
 
 ## Strings
-- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `endless`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
+- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `endless`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`; gamemaster adds `levels`, `difficulty`, `media`, `jokers`, `answers` (session setup help, decision 869); joker rows show the joker icon.
 - The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
 - Mode names on the screen reuse `mode.*`.
 
