@@ -99,18 +99,27 @@ function balanced(src, i, open = "{", close = "}") {
   return null;
 }
 
-/** Every string/template literal with letters in an expression (`${…}` parts removed). */
-function literalsOf(expr) {
+/** `expr` with its `${…}` parts removed. */
+function withoutInterpolations(expr) {
   for (let i = expr.indexOf("${"); i >= 0; i = expr.indexOf("${")) {
     const inner = balanced(expr, i + 1);
     expr = expr.slice(0, i) + (inner === null ? "" : expr.slice(i + inner.length + 3));
   }
-  return [...expr.matchAll(/"([^"]*)"|'([^']*)'|`((?:[^`\\]|\\.)*)`/g)].map((m) => m[1] ?? m[2] ?? m[3]).filter((l) => LETTER.test(l));
+  return expr;
 }
 
-/** The first literal with text in a dynamic attribute expression; a catalog key (`flag.on`) or a dynamic key
- * prefix (`mods.kind.` of t(`mods.kind.${k}`)) is no text. */
-const dynamicText = (expr) => literalsOf(expr).find((l) => !/^[a-z]\w*(\.\w+)+\.?$|^[a-z]\w*\.$/i.test(l)) ?? null;
+/** Every string/template literal with letters in an expression (`${…}` parts removed). */
+function literalsOf(expr) {
+  return [...withoutInterpolations(expr).matchAll(/"([^"]*)"|'([^']*)'|`((?:[^`\\]|\\.)*)`/g)]
+    .map((m) => m[1] ?? m[2] ?? m[3])
+    .filter((l) => LETTER.test(l));
+}
+
+/** The first literal with text in a dynamic attribute expression; a catalog key (`flag.on`) or the key
+ * argument of `t(` (t(`joker.${k}.name`)) is no text. */
+const dynamicText = (expr) =>
+  literalsOf(withoutInterpolations(expr).replace(/(?<![\w$.])t\(\s*("[^"]*"|'[^']*'|`(?:[^`\\]|\\.)*`)/g, "t("))
+    .find((l) => !/^[a-z]\w*(\.\w+)+$/i.test(l)) ?? null;
 
 function lineAt(src, offset) {
   return src.slice(0, offset).split("\n").length;
