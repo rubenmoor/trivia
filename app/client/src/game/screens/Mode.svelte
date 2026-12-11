@@ -1,13 +1,14 @@
 <script lang="ts">
   // The Mode screens (plans/04-ui-tv-display.md, "Mode"; MD-7, decision 314), right after Start (decision 747): first
   // «Solo o en grupo» or «Multijugador», then the mode itself: «12 questions to the top» or «Endless» | separator | gamemaster mode (decision 870), or the multiplayer modes in
-  // two groups (collaborative: rr-coop; competitive: rr-competitive, timed), one pick. Only the built modes show (dev mode
+  // two screens (decision 870): «How do you play?» (rr-coop, rr-competitive, timed), then «What's the goal?» (the
+  // base mode or its endless mode). Only the built modes show (dev mode
   // shows the unbuilt ones marked, decision 293); with no multiplayer mode to show, the first step is skipped.
   // Preset (modePreset.ts, task 2114): the pick kept for Back, else `?mode=`, else the last mode played (the save's newest
   // game's, if shown), else the standard mode; with the kind step, that mode's kind. «Seguir» (Enter/A anywhere) goes
   // on, Space/X picks the ring's tile, a tile's letter picks it and moves the ring, Back goes a step back.
   import { onMount, untrack } from "svelte";
-  import { BUILT_MODES, fetchLastMode } from "../../lib/api.ts";
+  import { BUILT_MODES, MODES, baseMode, fetchLastMode, isEndlessMode } from "../../lib/api.ts";
   import { devMode } from "../../lib/desktop.ts";
   import { show } from "../../lib/focus.ts";
   import { t } from "../../lib/i18n.ts";
@@ -52,24 +53,25 @@
     tile("solo-endless", "mode.endless", "mode.endlessAbout", "mode.endlessKey", "bolt"),
     tile("gamemaster", "mode.gamemaster", "mode.gamemasterAbout", "mode.gamemasterKey", "mic"),
   ];
-  const GROUPS = [
-    { name: t("mode.collab"), tiles: [tile("rr-coop", "mode.rrCoop", "mode.rrCoopAbout", "mode.rrCoopKey", "puzzle", "1465")].filter(shown) },
-    {
-      name: t("mode.versus"),
-      tiles: [
-        tile("rr-competitive", "mode.rrCompetitive", "mode.rrCompetitiveAbout", "mode.rrCompetitiveKey", "crown", "1466"),
-        tile("timed", "mode.timed", "mode.timedAbout", "mode.timedKey", "rocket", "1467"),
-      ].filter(shown),
-    },
-  ].filter((g) => g.tiles.length);
-  const MULTI = GROUPS.flatMap((g) => g.tiles);
+  const HOW = [
+    tile("rr-coop", "mode.rrCoop", "mode.rrCoopAbout", "mode.rrCoopKey", "puzzle", "1465"),
+    tile("rr-competitive", "mode.rrCompetitive", "mode.rrCompetitiveAbout", "mode.rrCompetitiveKey", "crown", "1466"),
+    tile("timed", "mode.timed", "mode.timedAbout", "mode.timedKey", "rocket", "1467"),
+  ].filter(shown);
+  const MULTI = HOW;
+  /** The goals of a way of playing: its base mode, its endless mode when it is shown. */
+  const goalsOf = (how: GameMode): Tile[] =>
+    [
+      tile(how, "mode.standard", "mode.goalStandardAbout", "mode.soloKey", "family"),
+      tile(`${how}-endless` as GameMode, "mode.endless", "mode.endlessAbout", "mode.endlessKey", "bolt"),
+    ].filter((g) => g.id === how || MODES.includes(g.id) && (BUILT_MODES.includes(g.id) || devMode));
 
   const KINDS = [
     { id: "single", name: t("mode.solo"), about: t("mode.soloKind"), key: t("mode.soloKey").toLowerCase(), icon: "family" as IconName },
     { id: "multi", name: t("mode.multi"), about: t("mode.multiAbout"), key: t("mode.multiKey").toLowerCase(), icon: "gamepad" as IconName },
   ].filter((k) => k.id === "single" || MULTI.length);
 
-  const SHOWN = [...SINGLE, ...MULTI].map((m) => m.id);
+  const SHOWN = [...SINGLE, ...MULTI, ...MULTI.flatMap((m) => goalsOf(m.id))].map((m) => m.id);
   const kept = untrack(() => mode);
   const preset = (last: GameMode | null) => modePreset(kept, last, SHOWN, KINDS.length);
   let pick = $state<GameMode>(preset(null).pick);
@@ -84,25 +86,40 @@
     ({ pick, kind } = preset(launch ?? (await fetchLastMode().catch(() => null))));
   });
 
-  const list = $derived(stage === "single" ? SINGLE : MULTI);
+  /** The way of playing picked on «How do you play?» (the first one for a pick of the other kind). */
+  const how = $derived(MULTI.find((m) => m.id === baseMode(pick))?.id ?? MULTI[0]?.id);
+  const list = $derived(stage === "single" ? SINGLE : stage === "multi" ? MULTI : goalsOf(how));
   /** A pick of the other kind (the preset) gives way to the stage's first tile. */
-  const chosen = $derived(list.some((m) => m.id === pick) ? pick : list[0].id);
+  const chosen = $derived(
+    stage === "multi" ? how : list.some((m) => m.id === pick) ? pick : list[0].id,
+  );
+
+  /** A tile pick; on «How do you play?» it keeps the goal. */
+  const choose = (id: GameMode) => (pick = stage === "multi" && isEndlessMode(pick) ? (`${id}-endless` as GameMode) : id);
 
   function next() {
     if (busy) return;
     if (stage === "kind") {
       sfx("whoosh"); // the other steps get it from Game's transition
       stage = kind;
+    } else if (stage === "multi") {
+      sfx("whoosh");
+      // the goal of the last pick carries over to the new way of playing
+      const endless = `${how}-endless` as GameMode;
+      pick = isEndlessMode(pick) && goalsOf(how).some((g) => g.id === endless) ? endless : how;
+      stage = "goal";
     } else onnext(chosen);
   }
 
   function back() {
-    if (stage !== "kind" && KINDS.length > 1) stage = "kind";
+    if (stage === "goal") stage = "multi";
+    else if (stage !== "kind" && KINDS.length > 1) stage = "kind";
     else onback();
   }
 
+  const tiles = $derived(stage === "kind" ? KINDS : list);
   const keys = $derived<Keys>(
-    Object.fromEntries((stage === "kind" ? KINDS : list).map((m) => [m.key, { type: "letter", key: m.key }])),
+    Object.fromEntries(tiles.map((m) => [m.key, { type: "letter", key: m.key }])),
   );
 
   // A tile's letter picks it and takes the ring; Enter/A is «Seguir» (primary), Space/X the ring's tile, Backspace back;
@@ -117,10 +134,10 @@
       },
       handle: (a) => {
         if (a.type === "letter") {
-          const hit = (stage === "kind" ? KINDS : list).find((m) => m.key === a.key);
+          const hit = tiles.find((m) => m.key === a.key);
           if (!hit) return false;
           if (stage === "kind") kind = hit.id as Kind;
-          else pick = hit.id as GameMode;
+          else choose(hit.id as GameMode);
           if (section) show(section.querySelector<HTMLElement>(`[data-focus-id="${stage === "kind" ? "kind" : "mode"}-${hit.id}"]`), "mode", section);
         } else if (a.type === "back") back();
         else return false;
@@ -131,7 +148,7 @@
 </script>
 
 <section class="mode-screen" bind:this={section}>
-  <h1 class="title">{t(stage === "kind" ? "mode.kindTitle" : "mode.title")}</h1>
+  <h1 class="title">{t(stage === "kind" ? "mode.kindTitle" : stage === "multi" ? "mode.howTitle" : stage === "goal" ? "mode.goalTitle" : "mode.title")}</h1>
 
   {#if stage === "kind"}
     <div class="pick-row" role="radiogroup" data-line>
@@ -147,16 +164,9 @@
       {/each}
     </div>
   {:else}
-    <div class="groups" role="radiogroup">
-      {#each GROUPS as g, gi (g.name)}
-        <div class="group glass-light">
-          <p class="label pick-heading">{g.name}</p>
-          <div class="pick-row" data-line>
-            {#each g.tiles as m, i (m.id)}
-              {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, gi * 2 + i, () => (pick = m.id), true)}
-            {/each}
-          </div>
-        </div>
+    <div class="pick-row" role="radiogroup" data-line>
+      {#each list as m, i (m.id)}
+        {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, i, () => choose(m.id), stage === "multi")}
       {/each}
     </div>
   {/if}
@@ -200,26 +210,6 @@
   }
   .title {
     animation: arrive 0.6s var(--spring) backwards;
-  }
-  .groups {
-    display: flex;
-    gap: calc(2.4 * var(--u));
-    align-items: stretch;
-  }
-  .group {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: calc(0.8 * var(--u));
-    padding: calc(1 * var(--u)) calc(1.6 * var(--u)) calc(1.6 * var(--u));
-    border: 1px dashed var(--slate-600);
-    border-radius: calc(1.4 * var(--u));
-  }
-  .group .pick-heading {
-    margin: 0;
-  }
-  .group .pick-row {
-    align-items: stretch;
   }
   :global(.card) {
     min-width: calc(24 * var(--u));

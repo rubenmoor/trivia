@@ -891,12 +891,25 @@ def to_mode(r, save="base", pads=0):
     r.settle(0.8)
 
 
-def to_join(r, mode, save="base", pads=0):
-    to_mode(r, save, pads)
+def pick_multi(r, mode, shots=False):
+    """Kind step → «How do you play?» → «What's the goal?» → `mode` (a base mode or its `-endless`), then «Seguir»."""
+    base = mode.removesuffix("-endless")
     r.click('[data-focus-id="kind-multi"]')
-    seguir(r, f'[data-focus-id="mode-{mode}"]')
+    seguir(r, f'[data-focus-id="mode-{base}"]')
+    r.click(f'[data-focus-id="mode-{base}"]')
+    r.settle(1.2)
+    if shots:
+        r.shot("mode-how")
+    seguir(r, f'[data-focus-id="mode-{base}"]')
     r.click(f'[data-focus-id="mode-{mode}"]')
     r.settle(1.2)
+    if shots:
+        r.shot("mode-goal")
+
+
+def to_join(r, mode, save="base", pads=0):
+    to_mode(r, save, pads)
+    pick_multi(r, mode)
     r.click('[data-focus-id="next"]')
     r.wait(".join .seat.open")
     r.settle(0.8)
@@ -947,9 +960,12 @@ def rules(r):
     for kind, mode in (("single", "solo"), ("single", "solo-endless"), ("single", "gamemaster"), ("multi", "rr-coop"), ("multi", "rr-competitive"),
                        ("multi", "timed")):
         to_mode(r, "rules")
-        r.click(f'[data-focus-id="kind-{kind}"]')
-        seguir(r, f'[data-focus-id="mode-{mode}"]')
-        r.click(f'[data-focus-id="mode-{mode}"]')
+        if kind == "multi":
+            pick_multi(r, mode)
+        else:
+            r.click(f'[data-focus-id="kind-{kind}"]')
+            seguir(r, f'[data-focus-id="mode-{mode}"]')
+            r.click(f'[data-focus-id="mode-{mode}"]')
         r.settle(1)
         r.click('[data-focus-id="next"]')
         r.wait(".rules")
@@ -960,11 +976,7 @@ def rules(r):
 def multiplayer(r):
     # Five seats: four pads (Xbox and PlayStation ids alternate) and keyboard and mouse.
     to_mode(r, pads=4)
-    r.click('[data-focus-id="kind-multi"]')
-    seguir(r, '[data-focus-id="mode-rr-coop"]')
-    r.click('[data-focus-id="mode-rr-coop"]')
-    r.settle(1.5)
-    r.shot("mode-multi")
+    pick_multi(r, "rr-coop", shots=True)
     r.click('[data-focus-id="next"]')
     r.wait(".join .seat.open")
     r.settle(0.8)
@@ -1268,7 +1280,7 @@ STEPS = [
     (["menu-start", "menu-solo", "menu-gamemaster", "menu-confirm", "goto", "goto-letter-picker", "credits"], overlay),
     (["flag-dialog", "flag-list"], flags),
     (["mods", "mods-notice", "mods-crashed", "mods-empty"], mods),
-    (["mode-multi", "join-empty", "join-name-picker", "join-5", "greeting-session", "join-8", "join-keyboard-timed",
+    (["mode-how", "mode-goal", "join-empty", "join-name-picker", "join-5", "greeting-session", "join-8", "join-keyboard-timed",
       "choice-rr-coop", "choice-timed", "choice-rr-competitive", "bundles-session"], multiplayer),
     (["rules-solo", "rules-solo-endless", "rules-gamemaster", "rules-rr-coop", "rules-rr-competitive", "rules-timed"], rules),
     (["greeting-timed-2", "greeting-timed-8"], greeting_timed),

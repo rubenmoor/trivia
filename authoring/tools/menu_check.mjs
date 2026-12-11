@@ -24,7 +24,7 @@ const ARGS = process.argv.slice(2);
 const VISIBLE = ARGS.includes("--visible");
 const CHROMIUM = ARGS.includes("--chromium") ? ARGS[ARGS.indexOf("--chromium") + 1] : process.env.CHROMIUM ?? "chromium";
 const FAKE_PADS = readFileSync(path.join(REPO, "authoring", "tools", "fake_pads.js"), "utf8").replace(/^\/\/.*\n/gm, "");
-const BTN = { A: 0, X: 2, UP: 12, DOWN: 13, LEFT: 14 };
+const BTN = { A: 0, B: 1, X: 2, UP: 12, DOWN: 13, LEFT: 14 };
 const ES = "Español (Latinoamérica)";
 const TEAM_NAMES = new Set(
   (await import(path.join(REPO, "app", "client", "src", "locales", "es.ts"))).default?.screen?.player?.teamNames ?? [],
@@ -90,7 +90,7 @@ async function saved(test, what, ms = 10000) {
 
 /** A trusted key press (CDP Input domain), like smoke.mjs's. */
 async function key(k) {
-  const named = { Enter: ["Enter", 13, "\r"], " ": ["Space", 32, " "], ArrowLeft: ["ArrowLeft", 37], ArrowRight: ["ArrowRight", 39], ArrowDown: ["ArrowDown", 40], ArrowUp: ["ArrowUp", 38] }[k];
+  const named = { Enter: ["Enter", 13, "\r"], " ": ["Space", 32, " "], ArrowLeft: ["ArrowLeft", 37], ArrowRight: ["ArrowRight", 39], ArrowDown: ["ArrowDown", 40], ArrowUp: ["ArrowUp", 38], Backspace: ["Backspace", 8] }[k];
   const [code, vk, text] = named ?? [/\d/.test(k) ? `Digit${k}` : `Key${k.toUpperCase()}`, k.toUpperCase().charCodeAt(0), k];
   await page.send("Input.dispatchKeyEvent", { type: text ? "keyDown" : "rawKeyDown", key: k, code, windowsVirtualKeyCode: vk, ...(text ? { text } : {}) });
   await page.send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code, windowsVirtualKeyCode: vk });
@@ -313,6 +313,50 @@ async function checkEndlessAndGamemaster() {
   }
 }
 
+/** Multiplayer → «How do you play?» → «What's the goal?» → Back → Back → forward again to the join screen (decision 870); `go`: Enter or A, `back`: Backspace or B. */
+async function checkMultiplayerFlow(label, go, back) {
+  at(`${label}: to the kind step`);
+  await toStart();
+  await key("n");
+  await waitScreen(".mode-screen", "mode screen");
+  if (!(await onScreen('[data-focus-id="kind-multi"]'))) throw new Error("no «Multijugador» tile (dev mode)");
+  await h.click('[data-focus-id="kind-multi"]');
+  await go();
+  await sleep(900);
+  at(`${label}: How do you play?`);
+  for (const id of ["rr-coop", "rr-competitive", "timed"]) if (!(await onScreen(`[data-focus-id="mode-${id}"]`))) throw new Error(`«How do you play?» has no ${id}`);
+  if (await onScreen('[data-focus-id="mode-solo"]')) throw new Error("the single-player tiles show on «How do you play?»");
+  await h.click('[data-focus-id="mode-rr-competitive"]');
+  await go();
+  await sleep(900);
+  at(`${label}: What's the goal?`);
+  if (!(await onScreen('[data-focus-id="mode-rr-competitive"]')) || !(await onScreen('[data-focus-id="mode-rr-competitive-endless"]'))) throw new Error("the goal screen lacks its two goals");
+  if ((await pressed('[data-focus-id="mode-rr-competitive"]')) !== "true") throw new Error("the base goal isn't preselected");
+  await h.click('[data-focus-id="mode-rr-competitive-endless"]');
+  if ((await pressed('[data-focus-id="mode-rr-competitive-endless"]')) !== "true") throw new Error("the click didn't pick Endless");
+  await back();
+  await sleep(900);
+  if (!(await onScreen('[data-focus-id="mode-timed"]')) || (await onScreen('[data-focus-id="mode-rr-competitive-endless"]'))) throw new Error("Back from the goal screen didn't return to «How do you play?»");
+  if ((await pressed('[data-focus-id="mode-rr-competitive"]')) !== "true") throw new Error("Back lost the way of playing");
+  await back();
+  await sleep(900);
+  if (!(await onScreen('[data-focus-id="kind-multi"]'))) throw new Error("Back from «How do you play?» didn't return to the kind step");
+  at(`${label}: forward to the join screen`);
+  await go();
+  await sleep(900);
+  await go();
+  await sleep(900);
+  if ((await pressed('[data-focus-id="mode-rr-competitive-endless"]')) !== "true") throw new Error("the goal isn't kept across the two screens");
+  await go();
+  await h.waitFor(`${visibleEl(".join")} || ${visibleEl(".rules")}`, "join or rules screen", 15000);
+  await sleep(700);
+  if (await onScreen(".rules")) {
+    await go();
+    await sleep(900);
+  }
+  await waitScreen(".join", "join screen");
+}
+
 /** The pad: X toggles the ring's bundle, A with the ring on a bundle starts. */
 async function checkPadX() {
   at("pad-x: to the bundles screen");
@@ -393,6 +437,13 @@ async function main() {
 
     await checkEndlessAndGamemaster();
     console.log("endless, gamemaster: ok");
+
+    await checkMultiplayerFlow("multi-keys", () => key("Enter"), () => key("Backspace"));
+    console.log("multiplayer screens, keyboard: ok");
+
+    await h.evaluate("window.__pads(1); true");
+    await checkMultiplayerFlow("multi-pad", () => padPress(BTN.A), () => padPress(BTN.B));
+    console.log("multiplayer screens, pad: ok");
 
     await checkPadX();
     console.log("pad-x: ok");
