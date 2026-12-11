@@ -86,7 +86,7 @@
         <h2>{t("rules.jokersTitle")} <span class="note">{text("jokers")}</span></h2>
         <ul>
           {#each JOKERS as j (j)}
-            <li><Icon name={jokerIcon(j)} /> <b>{STANDARD_JOKERS[j]} × {t(`joker.${j}.name` as TextKey)}</b>: {t(`joker.${j}.rule` as TextKey)}</li>
+            <li><Icon name={jokerIcon(j)} /> <b>{STANDARD_JOKERS[j]} × {t(`joker.${j}.name` as TextKey)}</b>{t("rules.jokerSep")}{t(`joker.${j}.rule` as TextKey)}</li>
           {/each}
         </ul>
       </div>

@@ -297,6 +297,7 @@ export const zhHant = {
     open: "規則",
     titleOf: "{name}：{rules}",
     endlessSuffix: "{name}（{endless}）",
+    jokerSep: "：",
     gotIt: "明白了",
     name: { solo: "標準模式", endless: "無盡模式" },
     jokersTitle: "錦囊",
