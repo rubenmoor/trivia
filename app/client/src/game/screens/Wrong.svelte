@@ -35,7 +35,7 @@
 
   /** rr-competitive: one seat is out, the others play on (decision 279). */
   /** Timed: everyone is out at one round end (decision 280). */
-  const nobody = $derived(game.session?.mode === "timed");
+  const nobody = $derived(!!game.session && baseMode(game.session.mode) === "timed");
   /** Endless (task 2455): the ladder only steps down, the game goes on. */
   const endless = $derived(!!game.endless);
   const knockout = $derived(!!game.session && baseMode(game.session.mode) === "rr-competitive" && last.seat !== undefined && !endless);
@@ -43,7 +43,7 @@
 
 <section class="screen result wrong" class:many={(game.session?.seats.length ?? 0) > MANY_SEATS}>
   <div class="columns">
-    <Tower filled={blocks} {levels} small crumble={!endless} />
+    {#if !(nobody && endless)}<Tower filled={blocks} {levels} small crumble={!endless} />{/if}
     <div class="stack">
       {#if nobody}
         <h1 class="title bad">{t("screen.timed.nobody")}</h1>
@@ -60,8 +60,9 @@
       {#if !nobody}<ScoreCount />{/if}
       {#if game.session && endless}<Standings session={game.session} />{/if}
       <AnswerPanel {last} label={t("screen.result.answerWas")} />
-      {#if endless}<p class="consolation">{t("screen.result.endlessDown", { n: game.level })}</p>
-      {:else if !knockout && !nobody}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}
+      {#if nobody}<!-- the end of endless simultaneous: the standings above -->
+      {:else if endless}<p class="consolation">{t("screen.result.endlessDown", { n: game.level })}</p>
+      {:else if !knockout}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}
       {#if game.result !== null && !onnext}<RankBars names={!!game.session} />{/if}
     </div>
   </div>

@@ -7,7 +7,7 @@
   import { onMount, tick, untrack } from "svelte";
   import { casefold } from "../../engine/pycompat.ts";
   import { MIN_SEATS } from "../../engine/game.ts";
-  import { DEFAULT_AGE_GROUP, fetchChoice, fetchPlayers } from "../../lib/api.ts";
+  import { DEFAULT_AGE_GROUP, baseMode, fetchChoice, fetchPlayers } from "../../lib/api.ts";
   import { errorText } from "../../lib/errors.ts";
   import { padStyle, padStyleOf } from "../../lib/gamepad.svelte.ts";
   import { t, variants } from "../../lib/i18n.ts";
@@ -41,7 +41,7 @@
     onrules: () => void;
   } = $props();
 
-  const timed = untrack(() => mode) === "timed";
+  const timed = baseMode(untrack(() => mode)) === "timed";
   const padOf = (b: Binding) => (typeof b === "object" && "pad" in b ? b.pad : null);
   const keyOf = (b: Binding) => (typeof b === "object" && "key" in b ? b.key : null);
 

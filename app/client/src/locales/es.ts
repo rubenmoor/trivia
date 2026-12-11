@@ -652,6 +652,10 @@ const es = {
       /** The banner while a player has the question. */
       claimed: "¡{name}!",
       correct: "¡Correcto, {name}!",
+      /** Endless simultaneous: the round has no «de 12». */
+      roundEndless: "Ronda {n}",
+      /** Endless simultaneous: a wrong answer costs points, the player stays in. */
+      wrong: "{name} falló",
       /** Nobody claimed in the 30 s. */
       timeUp: "Se acabó el tiempo",
       more: "Pulsa cualquier botón para seguir",

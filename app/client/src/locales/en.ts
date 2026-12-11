@@ -662,6 +662,10 @@ export const en = {
       claim: "Claim",
       claimed: "{name}!",
       correct: "Correct, {name}!",
+      /** Endless simultaneous: the round has no «of 12». */
+      roundEndless: "Round {n}",
+      /** Endless simultaneous: a wrong answer costs points, the player stays in. */
+      wrong: "{name} got it wrong",
       timeUp: "Time's up",
       more: "Press any button to go on",
       /** The claimer's 6 s ran out: no answer marked. */

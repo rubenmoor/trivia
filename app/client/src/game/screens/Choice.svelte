@@ -7,7 +7,7 @@
   // Enter/A is «Seguir» (primary), Space/X flips the ring's switch or presses its button.
   import { onMount, untrack } from "svelte";
   import {
-    CARDS_MAX, DEFAULT_AGE_GROUP, fetchChoice, fetchChoiceOptions, LEVELS_MAX, type ChoiceOptions,
+    CARDS_MAX, DEFAULT_AGE_GROUP, baseMode, fetchChoice, fetchChoiceOptions, LEVELS_MAX, type ChoiceOptions,
   } from "../../lib/api.ts";
   import { errorText } from "../../lib/errors.ts";
   import { candidates, show } from "../../lib/focus.ts";
@@ -156,7 +156,7 @@
   const withEndless = $derived(hasEndless(mode));
   const endlessOn = $derived(isEndless(mode, endless));
   /** «Personalizar partida»: every mode but gamemaster and timed (no jokers). */
-  const jokerMode = $derived(mode !== "gamemaster" && mode !== "timed");
+  const jokerMode = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
   const CUSTOMIZE_KEY = t("customize.openKey").toLowerCase();
   const GROUP_ICONS: Record<string, IconName> = { kids: "balloon", young_teens: "skateboard", young_adults: "book", adults: "mug" };
   const ENDLESS_KEY = t("choice.endlessKey").toLowerCase();
@@ -172,7 +172,7 @@
     pace = id;
   }
   const keys = $derived<Keys>({
-    ...(mode === "timed" ? Object.fromEntries(PACE_OPTIONS.map((o) => [o.key, { type: "letter", key: o.key }])) : {}),
+    ...(baseMode(mode) === "timed" ? Object.fromEntries(PACE_OPTIONS.map((o) => [o.key, { type: "letter", key: o.key }])) : {}),
     ...(withEndless ? { [ENDLESS_KEY]: { type: "letter", key: ENDLESS_KEY } } : {}),
     [VIDEO_KEY]: { type: "letter", key: VIDEO_KEY },
     [AUDIO_KEY]: { type: "letter", key: AUDIO_KEY },
@@ -202,7 +202,7 @@
         }
         else if (a.type === "letter" && withEndless && a.key === ENDLESS_KEY) step("endless", 1);
         else if (a.type === "letter" && (a.key === VIDEO_KEY || a.key === AUDIO_KEY)) step(a.key === VIDEO_KEY ? "video" : "audio", 1);
-        else if (a.type === "letter" && mode === "timed" && PACE_OPTIONS.some((o) => o.key === a.key)) setPace(PACE_OPTIONS.find((o) => o.key === a.key)!.id);
+        else if (a.type === "letter" && baseMode(mode) === "timed" && PACE_OPTIONS.some((o) => o.key === a.key)) setPace(PACE_OPTIONS.find((o) => o.key === a.key)!.id);
         else if (a.type === "pick" && options && a.n <= options.groups.length) pickGroup(options.groups[a.n - 1].id);
         else if (a.type === "back") onback();
         else return false;
@@ -246,7 +246,7 @@
         </div>
       </div>
     {:else}
-      {#if mode === "timed"}
+      {#if baseMode(mode) === "timed"}
         <p class="label pick-heading">{t("choice.pace")}</p>
         <div class="pick-row" role="radiogroup" data-line>
           {#each PACE_OPTIONS as o, i (o.id)}

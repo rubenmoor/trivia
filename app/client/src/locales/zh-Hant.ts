@@ -574,6 +574,8 @@ export const zhHant = {
       claim: "搶答",
       claimed: "{name}！",
       correct: "答對了，{name}！",
+      roundEndless: "第{n}輪",
+      wrong: "{name}答錯了",
       timeUp: "時間到",
       more: "按任意鍵繼續",
       ranOut: "{name}超時了",

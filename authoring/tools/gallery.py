@@ -1213,6 +1213,41 @@ def timed(r):
     r.shot("victory-timed")
 
 
+def timed_endless(r):
+    """Endless simultaneous (task 2476): points on the strip, the standings after a right and a wrong answer, the round and the end."""
+    timed_on(r, "timed-endless-q", 10)
+    r.shot("timed-endless-question")
+    pick = (3, 1, 2, 0)[r.meta["timed-endless-q"]["right"]]
+    r.pad(5, 1)  # Sofía's RB
+    r.wait(".timed-screen .banner .ring")
+    r.pad(pick, 1)
+    r.wait(".timed-screen .banner.result .rows", 15000)
+    r.settle(3)
+    r.shot("timed-endless-standings")
+    timed_on(r, "timed-endless-q", 10)
+    r.pad(5, 1)
+    r.wait(".timed-screen .banner .ring")
+    r.pad((pick + 1) % 4, 1)  # wrong: points lost, Sofía stays in
+    r.wait(".timed-screen .banner.result .rows", 15000)
+    r.settle(3)
+    r.shot("timed-endless-wrong")
+    timed_on(r, "timed-endless-heart", 10)
+    r.shot("timed-endless-last-heart")
+    r.clock("timed-endless-heart", 31)  # the round's end: Sofía's last heart goes
+    r.wait(".timed-screen .banner.result .rows", 15000)
+    r.pad(0, 1)  # any button goes on
+    r.wait("main .screen.round", 15000)
+    r.settle(1.2)
+    r.shot("timed-endless-round")
+    timed_on(r, "timed-endless-end", 10)
+    r.clock("timed-endless-end", 31)  # Mateo's last heart goes: Luna is the last one in
+    r.wait(".timed-screen .banner.result .rows", 15000)
+    r.page.keyboard.press("Enter")  # Luna (keyboard) goes on: Mateo's drop-out, then her win
+    r.wait("main .result.victory", 30000)
+    r.settle(3.5)
+    r.shot("timed-endless-end")
+
+
 def timed_long(r):
     """Decision 774: the seat strip with one name at the cap, 4 and 8 seats; nobody wins and victory with 8."""
     timed_on(r, "timed-q-long", 10)
@@ -1290,6 +1325,7 @@ STEPS = [
     (["endless-rank-before", "endless-rank-change", "endless-tie"], endless_standings),
     (["timed-question", "timed-claimed", "timed-claim-last", "timed-paused", "timed-time-up", "timed-round",
       "timed-idle-round", "timed-last-heart", "timed-all-at-risk", "timed-nobody-wins", "timed-sudden-death", "victory-timed"], timed),
+    (["timed-endless-question", "timed-endless-standings", "timed-endless-wrong", "timed-endless-last-heart", "timed-endless-round", "timed-endless-end"], timed_endless),
     (["timed-question-long", "timed-question-8", "timed-nobody-wins-8", "victory-timed-8"], timed_long),
 ]
 

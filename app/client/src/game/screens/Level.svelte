@@ -7,7 +7,7 @@
   import { seatDevice } from "../../lib/gamepad.svelte.ts";
   import { t } from "../../lib/i18n.ts";
   import type { SessionView } from "../../lib/seats.ts";
-  import { baseMode } from "../../lib/api.ts";
+  import { baseMode, isEndlessMode } from "../../lib/api.ts";
   import type { Game } from "../../lib/types.ts";
   import { milestone } from "../copy.ts";
   import Hearts from "../Hearts.svelte";
@@ -82,12 +82,13 @@
     {#if timed.repeat > 0}<p class="kicker">{t("screen.timed.again", { n: timed.repeat + 1 })}</p>{/if}
   {:else}
     <p class="kicker">{t("screen.timed.kicker")}</p>
-    <h1 class="title big">{timed.round} <span class="of">{t("screen.level.of", { n: levels })}</span></h1>
+    <h1 class="title big">{timed.round}{#if !isEndlessMode(session.mode)} <span class="of">{t("screen.level.of", { n: levels })}</span>{/if}</h1>
   {/if}
   <div class="seats">
     {#each session.seats as s, i (i)}
       <div class="seat-card glass-light" class:out={s.status !== "playing"}>
         <SeatTag {session} seat={i} />
+        {#if isEndlessMode(session.mode)}<b class="pts">{t("hud.points", { n: s.points ?? 0 })}</b>{/if}
         <Hearts lives={s.lives ?? LIVES} cracked={lost(i)} out={s.status !== "playing"} />
       </div>
     {/each}
@@ -221,6 +222,11 @@
     gap: calc(0.5 * var(--u));
     width: calc(36 * var(--u));
     padding: calc(0.8 * var(--u)) calc(1.2 * var(--u));
+  }
+  .pts {
+    font-family: var(--font-display);
+    font-size: calc(2 * var(--u));
+    color: var(--paper);
   }
   .seat-card.out {
     opacity: 0.5;

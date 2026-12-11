@@ -247,11 +247,11 @@ function claims(save, seat, rightly = true) {
   return answer(save, data, tio(1000), (timedRight(save) + (rightly ? 0 : 1)) % 4, seat).save;
 }
 /** A timed session of `n` seats; `steps` run in order on it; `long`: that seat's name is LONG (8 known names). */
-function timedSession(n, steps, long = -1) {
+function timedSession(n, steps, long = -1, mode = "timed") {
   const base = structuredClone(long < 0 ? done : saves.crowd);
   const names = [...PLAYERS, ...EXTRA_PLAYERS].slice(0, n).map((x, i) => (i === long ? LONG : x));
   if (long >= 0) base.players.find((p) => p.name === [...PLAYERS, ...EXTRA_PLAYERS][long]).name = LONG;
-  let save = newSession(base, data, tio(0), names, { mode: "timed" }).save;
+  let save = newSession(base, data, tio(0), names, { mode }).save;
   for (const step of steps) save = step(save);
   return save;
 }
@@ -277,6 +277,17 @@ const toTwelve = Array.from({ length: 11 }, () => round(by(0), by(1))).flat();
 scene("timed-12", timedScene(timedSession(2, toTwelve)));
 const last = claim(shown(saves["timed-12"]), data, tio(3000), 0).save;
 scene("timed-12-claim", timedScene(last, { right: timedRight(last) }));
+// Endless simultaneous (task 2476): points beside the hearts, the standings after a question, no round 12.
+// Four seats, round 1: Max wrong (−1), Luna and Mateo right, the last question on screen (Sofía claims it in the shot).
+const endlessTimed = (n, steps) => timedSession(n, steps, -1, "timed-endless");
+const endlessQ = endlessTimed(4, round(by(3, false), by(0), by(1), shown));
+scene("timed-endless-q", timedScene(endlessQ, { right: timedRight(endlessQ) }));
+// Three seats: Sofía answered nothing in rounds 1 and 2 (a heart lost each); round 3: her last heart pulses.
+scene("timed-endless-heart", timedScene(endlessTimed(3, [
+  ...round(by(0), by(1), timeUp), ...round(by(0), by(1), timeUp), ...round(by(0), by(1), shown),
+])));
+// Two seats: Luna answers right and Max nothing for three rounds; the last question's time-out ends the game.
+scene("timed-endless-end", timedScene(endlessTimed(2, [...round(by(0), timeUp), ...round(by(0), timeUp), by(0), shown])));
 // Decision 774: equal seat cards with one name at the cap (Mateo's seat), 4 and 8 seats; the nobody-wins and victory
 // screens with 8.
 scene("timed-q-long", timedScene(timedSession(4, round(by(3, false), by(0), by(1), shown), 1)));
