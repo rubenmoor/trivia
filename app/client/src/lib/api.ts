@@ -123,7 +123,7 @@ export interface GameActionBody {
   video?: boolean;
   audio?: boolean;
   pace?: "hectic" | "normal";
-  /** Solo: no levels, the difficulty follows the answers (task 2455). */
+  /** Gamemaster mode's Endless switch (decision 870): no levels, the difficulty follows the answers. */
   endless?: true;
   answers?: boolean;
   seen?: boolean;
@@ -314,4 +314,4 @@ export async function markRulesSeen(mode: GameMode): Promise<void> {
 }
 
 /** Choice limits and defaults for the configure screen and overlay (engine/choice.ts). */
-export { BUILT_MODES, CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, isSession, LEVELS_MAX, STANDARD_JOKERS } from "../engine/game.ts";
+export { BUILT_MODES, CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, baseMode, isEndlessMode, isSession, LEVELS_MAX, STANDARD_JOKERS } from "../engine/game.ts";

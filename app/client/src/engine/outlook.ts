@@ -1,6 +1,6 @@
 // Supply outlook at game start (plan 65, D-82): fresh games left, bottleneck, tight levels (decision 31), bundles running out.
 import type { Choice, GameMode } from "../lib/types.ts";
-import { availableFor, countOf, rangesFor, STANDARD_JOKERS } from "./game.ts";
+import { availableFor, baseMode, countOf, rangesFor, STANDARD_JOKERS } from "./game.ts";
 import type { LevelRanges, PoolQuestion } from "./pool.ts";
 import { bundlesFor } from "./pool.ts";
 import { LEVELS, levelsOf } from "./selection.ts";
@@ -15,7 +15,7 @@ const JOKER_SEEN = Object.entries(STANDARD_JOKERS).reduce((s, [j, n]) => (j === 
 function seenPerLevel(mode: GameMode, players = 1, levels = LEVELS): number {
   if (mode === "timed") return players;
   const game = (levels + JOKER_SEEN) / levels;
-  return mode === "rr-competitive" ? game * players : game;
+  return baseMode(mode) === "rr-competitive" ? game * players : game;
 }
 
 interface OutlookChoice extends Choice {

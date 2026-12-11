@@ -1,7 +1,7 @@
 // The career (plan 195, plans/24-career.md): pure counters, badges, rank and the catch-up step over the save. No UI.
 import { DEFAULT_AGE_GROUP } from "./choice.ts";
 import { qualifies, towerWin } from "./achievements.ts";
-import { cleanName, gameMode, playerId } from "./game.ts";
+import { baseMode, cleanName, gameMode, playerId } from "./game.ts";
 import { subOf } from "./pool.ts";
 import type { EngineData, GameRow, GameState, PlayerRow, SaveData } from "./state.ts";
 import { GameError, gameLocale, newest as newestRow, rowPlayers, transact } from "./state.ts";
@@ -134,7 +134,7 @@ export const rankIndex = (ranks: readonly number[]): number | null => {
 
 /** The states a row's cursor counts: `row.state`, then (rr-competitive) each seat's own. */
 const cursorStates = (row: GameRow): (GameState | undefined)[] =>
-  [row.state, ...(gameMode(row.state) === "rr-competitive" ? (row.seats ?? []).map((s) => s.state) : [])];
+  [row.state, ...(baseMode(gameMode(row.state)) === "rr-competitive" ? (row.seats ?? []).map((s) => s.state) : [])];
 
 const finished = (row: GameRow) => row.result === "won" || row.result === "lost";
 
@@ -166,7 +166,7 @@ function countRow(row: GameRow, byId: Map<number, PlayerRow>, data: EngineData, 
     const p = pid === null ? undefined : byId.get(pid);
     if (p) p.career = award(fn(p.career ?? emptyCareer()), on);
   };
-  const competitive = gameMode(row.state) === "rr-competitive";
+  const competitive = baseMode(gameMode(row.state)) === "rr-competitive";
   const hardest = new Map<number | undefined, number>();
   states.forEach((s, i) => {
     const seatOf = (h: { seat?: number }) => (competitive && i > 0 ? i - 1 : h.seat);

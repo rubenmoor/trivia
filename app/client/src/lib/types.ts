@@ -87,7 +87,9 @@ export interface Player {
 export type JokerName = "hint" | "skip" | "easier" | "category" | "snipe";
 
 /** 13-game-modes.md "Implementation notes"; plan 36 builds `gamemaster` and `solo`. */
-export type GameMode = "gamemaster" | "solo" | "endless" | "rr-coop" | "rr-competitive" | "timed";
+export type BaseMode = "gamemaster" | "solo" | "rr-coop" | "rr-competitive" | "timed";
+/** A way of playing with its goal: `<base>-endless` plays endless (decision 870). */
+export type GameMode = BaseMode | "solo-endless" | "rr-coop-endless" | "rr-competitive-endless";
 /** A session seat's device kind, kept in the save for a restart (plan 172): a pad (no index, numbering changes), keyboard
  * and mouse, keyboard-only round-robin, a keyboard-only `timed` claim key. */
 export type SeatDevice = "pad" | "kbm" | "shared" | { key: string };
@@ -171,10 +173,10 @@ export interface Game {
     difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false;
     /** timed only; missing = hectic. */
     pace?: "normal";
-    /** Endless mode (task 2454): no levels to win, difficulty follows the answers. */
+    /** Gamemaster mode's Endless switch (decision 870): no levels to win, difficulty follows the answers. */
     endless?: true;
   };
-  /** Endless mode only: session points and the current difficulty. */
+  /** Endless play only (an endless mode, or gamemaster mode's switch): session points and the current difficulty. */
   endless?: { points: number; difficulty: number; answered: number; right_streak: number };
   /** Uses left in this game per joker, null = unlimited (MD-1). */
   jokers_left: JokerBudget;

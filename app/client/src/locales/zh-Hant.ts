@@ -728,7 +728,7 @@ export const zhHant = {
     pace_invalid: "節奏：悠閒或緊張",
     cards_invalid: "每關題卡數：{min}到{max}",
     switch_invalid: "{field}的值無效",
-    endless_invalid: "無盡是獨立的模式，或僅在主持人模式中作為開關",
+    endless_invalid: "無盡開關僅用於主持人模式",
     mode_unknown: "未知的模式：「{mode}」",
     mode_not_built: "這個模式暫時還不能玩",
     mode_single: "這個模式只適合一位玩家",

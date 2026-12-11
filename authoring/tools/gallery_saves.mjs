@@ -4,7 +4,7 @@
 // Usage: node authoring/tools/gallery_saves.mjs <ui locale> → JSON {saves: {name: save}, meta: {name: {...}}} on stdout.
 import { DEFAULT_AGE_GROUP, QUESTION_MS } from "../../app/client/src/engine/choice.ts";
 import { BADGE_NAMES, catchUp, emptyCareer, SCORE_MILESTONES } from "../../app/client/src/engine/career.ts";
-import { answer, claim, expire, newSession, pick, show, view } from "../../app/client/src/engine/game.ts";
+import { MODES, answer, claim, expire, newSession, pick, show, view } from "../../app/client/src/engine/game.ts";
 import { baseSave, earned, EXTRA_PLAYERS, checkVersion, io, latestState, PLAYERS, playTo, rightOf, SOME, withExtraPlayers } from "./demo_saves.mjs";
 import { loadData } from "./engine_data.mjs";
 
@@ -23,7 +23,6 @@ function best(ids) {
 }
 
 // Every mode's rules seen: the other shots walk past the Rules screen (task 2460); `saves.rules` has none seen.
-const MODES = ["solo", "endless", "gamemaster", "rr-coop", "rr-competitive", "timed"];
 const base = () => ({ ...baseSave(ui, "es"), rules_seen: MODES });
 
 /** `player` plays to `level` (the levels below won); `onQuestion`: its best card picked, every joker playable first. */
@@ -210,7 +209,7 @@ scene("comp-last", onQuestion(session("rr-competitive", 2, rounds(5))));
 
 // Endless rr-competitive (task 2458): the standings after a question. Seats 0, 1, 2 answer in turn; `endless-q` has seat 1's
 // question on screen: right climbs past seat 0 (rank change); `endless-tie` ends equal after seat 0 answered wrong.
-const endlessSession = (n, plan) => session("rr-competitive", n, plan, { endless: true });
+const endlessSession = (n, plan) => session("rr-competitive-endless", n, plan);
 scene("endless-q", onQuestion(endlessSession(3, [true, false, true, false])));
 scene("endless-tie", onQuestion(endlessSession(3, [true, true])));
 if (process.env.PROBE) for (const k of ["endless-q", "endless-tie"]) console.error(k, JSON.stringify(view(saves[k], data, io()).session.seats.map((x) => [x.points, x.rank])), "turn", turnOf(saves[k]));

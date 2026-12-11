@@ -11,7 +11,26 @@ const UPGRADES: Record<number, (doc: Record<string, any>) => Record<string, any>
   3: mergeReports, // decision 60: one entry per flag
   4: (doc) => doc, // plan 157: session rows (seats); no v4 save has any, the bump keeps older builds off a session
   5: (doc) => doc, // plan 195: careers; the bump keeps older builds off a save with one
+  6: endlessModes, // decision 870: endless is a mode, the flag gamemaster mode's only
 };
+
+/** v6 → v7: mode `endless` → `solo-endless`; solo, rr-coop, rr-competitive with `settings.endless` → their endless mode
+ * without the flag (every state of a row, undo snapshots too); `rules_seen`'s `endless` → `solo-endless`. */
+function endlessModes(doc: Record<string, any>): Record<string, any> {
+  const state = (s: unknown): unknown => {
+    if (!isObject(s) || !isObject(s.settings)) return s;
+    const { endless, ...settings } = s.settings;
+    const mode = settings.mode;
+    const to = mode === "endless" ? "solo-endless" : endless && ["solo", "rr-coop", "rr-competitive"].includes(mode) ? `${mode}-endless` : null;
+    return { ...s, settings: to ? { ...settings, mode: to } : s.settings, ...(s.undo ? { undo: state(s.undo) } : {}) };
+  };
+  const games = Array.isArray(doc.games) ? doc.games.map((g: unknown) => (!isObject(g) ? g : {
+    ...g, state: state(g.state),
+    ...(Array.isArray(g.seats) ? { seats: g.seats.map((x: unknown) => (isObject(x) && x.state ? { ...x, state: state(x.state) } : x)) } : {}),
+  })) : doc.games;
+  const seen = Array.isArray(doc.rules_seen) ? { rules_seen: doc.rules_seen.map((m: unknown) => (m === "endless" ? "solo-endless" : m)) } : {};
+  return { ...doc, games, ...seen };
+}
 
 /** v2 → v3: a player's burn → one seen row; a burn for everyone (player_id null) → blocked. */
 function upgradeBurns({ burned, ...doc }: Record<string, any>): Record<string, any> {

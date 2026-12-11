@@ -3,6 +3,7 @@
   // («2 · 2», decision 867); a seat that overtakes another swaps rows with it (FLIP). rr-coop: the team's points.
   import { onDestroy, onMount } from "svelte";
   import { flip } from "svelte/animate";
+  import { baseMode } from "../lib/api.ts";
   import { t } from "../lib/i18n.ts";
   import type { SessionView } from "../lib/seats.ts";
   import SeatTag from "./SeatTag.svelte";
@@ -16,7 +17,7 @@
   const MOVE_MS = 900;
 
   const now = $derived(session.seats.map((s) => s.rank ?? 1));
-  const team = $derived(session.mode === "rr-coop");
+  const team = $derived(baseMode(session.mode) === "rr-coop");
   const nowPts = $derived(session.seats.map((s) => s.points ?? 0));
   const tied = $derived((i: number) => { const r = shown.length ? shown : now; return r.filter((x) => x === r[i]).length > 1; });
 

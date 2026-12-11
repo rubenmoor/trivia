@@ -8,7 +8,7 @@ import { STANDARD_JOKERS } from "./choice.ts";
 import type { PoolQuestion } from "./pool.ts";
 import { actionRng } from "./rng.ts";
 import { parseSave } from "./save.ts";
-import { emptySave, engineData, type GameRow, type GameState, type SaveData, type Seat } from "./state.ts";
+import { emptySave, engineData, SAVE_VERSION, type GameRow, type GameState, type SaveData, type Seat } from "./state.ts";
 import { realAgeGroups, realBundles, realCategories, realPool } from "./test/fixtures.ts";
 
 const categories: Category[] = [
@@ -147,7 +147,7 @@ test("a v5 save is backfilled once; badges dated by the game", () => {
     ],
   };
   const save = catchUp(parseSave(JSON.stringify(v5)), data);
-  assert.equal(save.version, 6);
+  assert.equal(save.version, SAVE_VERSION);
   assert.equal(career(save, 1)!.score, 104);
   assert.deepEqual(career(save, 1)!.badges, { CAREER_SCORE_100: { on: "2026-10-01T21:00:00" } });
   assert.deepEqual(career(save, 1)!.ranks, [6], "a solo win: the kids' window top");

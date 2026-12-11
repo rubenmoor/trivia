@@ -728,7 +728,7 @@ export const zhHans = {
     pace_invalid: "节奏：悠闲或紧张",
     cards_invalid: "每关题卡数：{min}到{max}",
     switch_invalid: "{field}的值无效",
-    endless_invalid: "无尽是独立的模式，或仅在主持人模式中作为开关",
+    endless_invalid: "无尽开关仅用于主持人模式",
     mode_unknown: "未知的模式：“{mode}”",
     mode_not_built: "这个模式暂时还不能玩",
     mode_single: "这个模式只适合一位玩家",

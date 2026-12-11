@@ -4,7 +4,7 @@
   // Question → Next → … → Completed; timed, plan 164: Level as round screen → Timed → … → Level → …), with one transition routine and the admin overlay on Esc. The engine
   // keeps the game (engine/, lib/api.ts).
   import { onDestroy, onMount, tick, untrack } from "svelte";
-  import { fetchCareers, fetchFlags, fetchGame, fetchRulesSeen, markRulesSeen, gameAction, noteRunningOut, playJoker, setFlag, type GameActionBody } from "../lib/api.ts";
+  import { baseMode, fetchCareers, fetchFlags, fetchGame, fetchRulesSeen, markRulesSeen, gameAction, noteRunningOut, playJoker, setFlag, type GameActionBody } from "../lib/api.ts";
   import { isOurs } from "../engine/pool.ts";
   import { GameError } from "../lib/http.ts";
   import { buildInfo } from "../lib/build.ts";
@@ -96,9 +96,9 @@
   };
 
   /** The victory loop is for reaching the top; a competitive end (last one standing) plays none (task 2445). */
-  const musicFor = (s: Screen): Track | null => (s === "victory" && game?.session && game.session.mode !== "rr-coop" ? "normal" : MUSIC[s]);
+  const musicFor = (s: Screen): Track | null => (s === "victory" && game?.session && baseMode(game.session.mode) !== "rr-coop" ? "normal" : MUSIC[s]);
   /** Cue into Victory: big applause at the top, a light one for a last one standing. */
-  const victoryCue = (): Cue => (game?.session && game.session.mode !== "rr-coop" ? "applause" : "applause-big");
+  const victoryCue = (): Cue => (game?.session && baseMode(game.session.mode) !== "rr-coop" ? "applause" : "applause-big");
 
   // Next and Completed: both `Revealed` (answers off, D-105).
   const OURS = { Start, Language, Player, Bundles, Mode, Choice, Join, Level, Select, Question, Timed, Correct, Wrong, Next: Revealed, Completed: Revealed, Victory, Badges: Career, Rules };
@@ -195,7 +195,7 @@
   /** Blocks on the tower: correct answers in this game; answers off (D-105): the levels behind. rr-competitive:
    * the answerer's tower on Correct and Wrong, else the turn seat's; rr-coop: the team's game, as solo. */
   const blocks = $derived.by(() => {
-    if (session?.mode === "rr-competitive") {
+    if (session && baseMode(session.mode) === "rr-competitive") {
       const answered = (screen === "correct" || screen === "wrong") && game?.last?.seat !== undefined;
       return seatBlocks(session, answered ? game!.last!.seat! : session.turn, levels);
     }
@@ -400,7 +400,7 @@
 
   /** After «¡Correcto!»: the Level screen, where the new block drops and lands with a thud. */
   async function toLevel() {
-    if (game?.session?.mode === "rr-competitive" && game.last?.correct) await towerDrop();
+    if (game?.session && baseMode(game.session.mode) === "rr-competitive" && game.last?.correct) await towerDrop();
     await turnHandover();
     const level = blocks;
     const landed = sleep(FADE_MS * 2 + BLOCK_DROP_MS).then(() => sfx("block", onTwelve(level, levels))); // the fall in Tower.svelte
@@ -584,7 +584,7 @@
     await turnHandover();
     await go("level", "whoosh");
   }
-  const outGoesOn = $derived(session?.mode === "rr-competitive" && !game?.endless);
+  const outGoesOn = $derived(!!session && baseMode(session.mode) === "rr-competitive" && !game?.endless);
 
   /** An end screen or an abandon: each player of the game with new badges gets their page, in seat order, then Start (decision 591). */
   async function toStart() {
@@ -860,8 +860,8 @@
 
 {#snippet tray(g: Game)}
   <aside class="side-tray">
-    {#if g.session?.mode === "rr-coop"}<p class="tray-label">{t("seat.team")}</p>
-    {:else if g.session?.mode === "rr-competitive"}<div class="tray-label">{t("seat.jokers")}<br /><SeatTag session={g.session} seat={g.session.turn} small /></div>{/if}
+    {#if g.session && baseMode(g.session.mode) === "rr-coop"}<p class="tray-label">{t("seat.team")}</p>
+    {:else if g.session && baseMode(g.session.mode) === "rr-competitive"}<div class="tray-label">{t("seat.jokers")}<br /><SeatTag session={g.session} seat={g.session.turn} small /></div>{/if}
     <JokerTray readonly left={g.jokers_left} />
   </aside>
 {/snippet}
@@ -902,7 +902,7 @@
       <Stage />
       {#if !session?.timed}
         <div class="corner-hud" class:multi={!!session}><Hud level={null} player={game.player} {session} endless={game.endless} /></div>
-        {#if session?.mode !== "rr-competitive"}{@render tray(game)}{/if}
+        {#if !session || baseMode(session.mode) !== "rr-competitive"}{@render tray(game)}{/if}
       {/if}
       <S.Level {game} {levels} {blocks} drop={previous === "correct" || previous === "next"} {busy} before={roundBefore} paused={overlayOpen} onnext={() => go(table(game), "paper")} />
     {:else if screen === "tower" && session}

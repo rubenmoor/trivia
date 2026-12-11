@@ -1,7 +1,7 @@
 // Opt-in telemetry (plan 106, decision 119): this run's games from the save → plan 105's contract games.
 import type { Difficulty, JokerName } from "../lib/types.ts";
 import { gameChoice, JOKERS } from "./choice.ts";
-import { gameMode } from "./game.ts";
+import { baseMode, gameMode } from "./game.ts";
 import { isOurs } from "./pool.ts";
 import { LEVELS } from "./selection.ts";
 import { gameLocale, rowPlayers, seatResult, type EngineData, type GameRow, type GameState, type SaveData } from "./state.ts";
@@ -56,7 +56,7 @@ interface Unit {
 }
 
 const units = (row: GameRow): Unit[] =>
-  row.state.settings.mode === "rr-competitive" && row.seats
+  baseMode(gameMode(row.state)) === "rr-competitive" && row.seats
     ? row.seats.flatMap((s, seat) => (s.state ? [{ key: `${gameKey(row)}#${seat}`, row, seat }] : []))
     : [{ key: gameKey(row), row }];
 

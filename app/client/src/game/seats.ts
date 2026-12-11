@@ -1,5 +1,6 @@
 // A local multiplayer session's seats on screen (plan 162): the Join screen's draft and the seat colours, which the
 // round-robin and timed screens show too (decision 279). Bindings and the input filter: lib/seats.ts.
+import { baseMode } from "../lib/api.ts";
 import { lang, t } from "../lib/i18n.ts";
 import type { Binding, SessionView } from "../lib/seats.ts";
 
@@ -45,4 +46,4 @@ const MODE_NAME = { "rr-coop": "mode.rrCoop", "rr-competitive": "mode.rrCompetit
 
 /** A session mode's name on the mode row (Choice). */
 export const modeName = (session: SessionView): string =>
-  t(MODE_NAME[session.mode as keyof typeof MODE_NAME] ?? "mode.solo");
+  t(MODE_NAME[baseMode(session.mode) as keyof typeof MODE_NAME] ?? "mode.solo");

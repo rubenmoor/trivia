@@ -1,6 +1,7 @@
 <script lang="ts">
   // A seat on screen (plan 163): its colour, name and device glyph; out (not a team's loss): muted and struck (`alive`: not yet, the drop-out screen), won: a crown.
   // Hud (small), Level's turn line (large), Correct, Wrong, Victory, the tracks and the timed screens.
+  import { baseMode } from "../lib/api.ts";
   import type { SessionView } from "../lib/seats.ts";
   import { seating } from "../lib/seats.svelte.ts";
   import Icon from "./Icon.svelte";
@@ -13,7 +14,7 @@
 </script>
 
 {#if s}
-  <span class="seat-tag glass" class:small class:out={!alive && (struck || s.status === "out" || (s.status === "lost" && session.mode !== "rr-coop"))} style:--seat={seatColor(seat)}>
+  <span class="seat-tag glass" class:small class:out={!alive && (struck || s.status === "out" || (s.status === "lost" && baseMode(session.mode) !== "rr-coop"))} style:--seat={seatColor(seat)}>
     {#if s.status === "won"}<Icon name="crown" />{:else}<span class="dot" aria-hidden="true"></span>{/if}
     <span class="name"><span style:font-size="{nameScale(String(s.player ?? seat + 1))}em">{s.player ?? seat + 1}</span></span>
     <span class="device"><SeatDevice binding={seating.binding[seat] ?? null} /></span>
