@@ -24,6 +24,11 @@
     pads[i] = null;
     window.dispatchEvent(Object.assign(new Event("gamepaddisconnected"), { gamepad: g }));
   };
+  // 120 ms and two frames: the game polls pads once a frame, a slow frame must not miss the press
+  const hold = async () => {
+    await new Promise((r) => setTimeout(r, 120));
+    for (let n = 0; n < 2; n++) await new Promise((r) => requestAnimationFrame(r));
+  };
   window.__press = async (b, i = 0) => {
     if (!pads.length) {
       plug(1);
@@ -31,8 +36,8 @@
     }
     const pad = pads[i];
     pad.buttons[b] = { pressed: true, touched: true, value: 1 };
-    await new Promise((r) => setTimeout(r, 120));
+    await hold();
     pad.buttons[b] = { pressed: false, touched: false, value: 0 };
-    await new Promise((r) => setTimeout(r, 120));
+    await hold();
   };
 }

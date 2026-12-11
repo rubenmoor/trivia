@@ -24,7 +24,8 @@
 // --mods (plan 104, task 942) instead: the shipped modding/ examples in <userData>/mods/: loaded, theme applied, player
 // bundle offered and played, rules tweak's extra hint, no crash marker; then the conversion on top, then --no-mods.
 // --multiplayer (plan 167, decision 299) instead: rr-coop, rr-competitive, timed × 3 pads, 3 keyboard seats, 4 pads +
-// keyboard and mouse; each Mode → Join → Choice → Bundles → an end, fake pads (fake_pads.js) and trusted CDP keys and clicks.
+// keyboard and mouse, each also as its endless mode (plan 234: no win; a few questions, standings or points and hearts
+// against the save, quit through the Esc menu to the summary); each Mode → goal → Join → Choice → Bundles → an end, fake pads (fake_pads.js) and trusted CDP keys and clicks.
 // The middle of a session is played by the engine on the save (as the solo run swaps cards), the rest on screen; a
 // seat that may not act changes nothing; the timed pads, keyboard-only rr-coop, keyboard-only timed (claim keys) and 4 pads + keyboard and mouse timed sessions
 // quit and restart mid-session: pads rebind (decision 289), keyboard seats never ask for a pad (decision 321); after each: one games[]
@@ -36,7 +37,7 @@ import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { earned } from "../../app/client/src/engine/achievements.ts";
-import { BUILT_MODES, DEFAULT_AGE_GROUP, answer, claim, gameMode, jokersUsed, pick, show } from "../../app/client/src/engine/game.ts";
+import { BUILT_MODES, DEFAULT_AGE_GROUP, answer, claim, gameMode, jokersUsed, pick, show, view } from "../../app/client/src/engine/game.ts";
 import { gameChoice } from "../../app/client/src/engine/choice.ts";
 import { LEVELS } from "../../app/client/src/engine/selection.ts";
 import { UI_LANGS } from "../../app/client/src/lib/i18n.ts";
@@ -779,7 +780,7 @@ const io = (ms) => ({ rng: seededRng(seed++), now: new Date().toISOString().slic
 
 /** A real (trusted) key press: the seat filter drops untrusted input only for clicks. */
 async function key(k) {
-  const named = { Enter: ["Enter", 13, "\r"], " ": ["Space", 32, " "] }[k];
+  const named = { Enter: ["Enter", 13, "\r"], " ": ["Space", 32, " "], Escape: ["Escape", 27, undefined] }[k];
   const [code, vk, text] = named ?? [/\d/.test(k) ? `Digit${k}` : `Key${k.toUpperCase()}`, k.toUpperCase().charCodeAt(0), k];
   await page.send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code, windowsVirtualKeyCode: vk, text });
   await page.send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code, windowsVirtualKeyCode: vk });
@@ -865,6 +866,16 @@ async function setup(r) {
   await h.click('[data-focus-id="next"]');
   await h.click(`[data-focus-id="mode-${r.mode}"]`);
   await h.click('[data-focus-id="next"]');
+  at(`${r.label}: goal`); // «What's the goal?»: the base mode or its endless mode (plan 234)
+  await h.click(`[data-focus-id="mode-${r.mode}${r.endless ? "-endless" : ""}"]`);
+  await h.click('[data-focus-id="next"]');
+  // a mode's rules show once on a fresh save (rules_seen): the first time, before the join screen
+  await h.waitFor(`${visibleEl(".join .seat.open")} || ${visibleEl(".rules")}`, "rules or join screen");
+  if (await h.evaluate(visibleEl(".rules"))) {
+    at(`${r.label}: rules`);
+    await ready(visibleEl('[data-focus-id="done"]'), "rules screen");
+    await h.click('[data-focus-id="done"]');
+  }
   await ready(visibleEl(".join .seat.open"), "join screen"); // a pad press right on arrival is lost
   for (const [i, b] of r.seats.entries()) {
     at(`${r.label}: join seat ${i} (${b})`);
@@ -892,7 +903,8 @@ async function setup(r) {
 
 /** `expr` holds, then a moment for the screen's transition (input waits while it runs). */
 async function ready(expr, what, ms = 30000) {
-  await h.waitFor(expr, what, ms);
+  // the next screen mounts under the black veil while its media preloads; input counts only once it lifts
+  await h.waitFor(`${expr} && !document.querySelector(".black.on")`, what, ms);
   await sleep(1000);
 }
 
@@ -918,6 +930,16 @@ async function turn(r, right, off) {
   await press(r, seat, "submit");
   const after = await saved((s) => stateOf(row(s), seat).history.length > st.history.length, "answered");
   const g = row(after);
+  if (r.endless) {
+    // no win, no knockout: the standings after the answer, then on to the next seat
+    await ready(visibleEl(right ? ".title.good" : ".title.bad"), "answer screen");
+    await standings(r, after);
+    if (g.result !== null) throw new Error(`endless session result ${g.result}`);
+    await rebind(r, g.turn);
+    await press(r, g.turn, "confirm");
+    await h.waitFor(visibleEl(".level .hint"), "next turn", 30000);
+    return after;
+  }
   if (!right) {
     await ready(visibleEl(".title.bad"), "wrong screen");
     if (r.mode === "rr-competitive") {
@@ -932,6 +954,47 @@ async function turn(r, right, off) {
   }
   if (g.result === "won") await h.waitFor(visibleEl(".title.gold"), "victory screen", 40000);
   return after;
+}
+
+/** A seat's session points in the save. */
+const pointsOf = (g, i) => g.seats[i].points ?? stateOf(g, i).endless.points;
+/** A number on screen, the minus sign as ASCII. */
+const NUM = `(s) => Number(s.replace(/\u2212/g, "-").match(/-?[0-9]+/)[0])`;
+
+/** Endless ranks from the save's points, ties shared (1, 2, 2, 4; decision 867); timed: only first place is the best
+ * seats still in, the rest by points after them (decision 877). */
+function ranksOf(g, timed) {
+  const pts = g.seats.map((_, i) => pointsOf(g, i));
+  const top = g.seats.map((s, i) => timed && !s.out && pts[i] === Math.max(...pts.filter((_, j) => !g.seats[j].out)));
+  const tops = top.filter(Boolean).length;
+  return pts.map((p, i) => (top[i] ? 1 : 1 + tops + pts.filter((x, j) => !top[j] && x > p).length));
+}
+
+/** Endless: the standings after an answer show the save's points and ranks (rr-coop: the team's points); the engine's
+ * view ranks as `ranksOf`. */
+async function standings(r, save) {
+  const g = row(save);
+  const pts = g.seats.map((_, i) => pointsOf(g, i));
+  const ranks = ranksOf(g, r.mode === "timed");
+  const engine = view(save, data, io()).session.seats.map((s) => s.rank);
+  if (engine.join() !== ranks.join()) throw new Error(`engine ranks ${engine.join(", ")}, want ${ranks.join(", ")}`);
+  const want = r.mode === "rr-coop" ? pts[0] : pts.map((p, i) => [i, ranks[i], p]);
+  const read = r.mode === "rr-coop"
+    ? `(${NUM})(document.querySelector('[data-standings="team"] b').textContent)`
+    : `[...document.querySelectorAll('[data-standings="rows"] .row')].map((li) => [Number(li.dataset.seat), Number(li.querySelector(".rank").textContent), (${NUM})(li.querySelector(".pts").textContent)]).sort((a, b) => a[0] - b[0])`;
+  at(`${r.label}: standings`);
+  await untilEqual(read, want, "standings", 15000);
+  console.log(`  ${r.label}: standings ${JSON.stringify(want)}`);
+}
+
+/** `expr` on screen becomes `want` (the standings move after a beat). */
+async function untilEqual(expr, want, what, ms = 10000) {
+  let got;
+  for (const end = Date.now() + ms; Date.now() < end; await sleep(200)) {
+    got = await h.evaluate(`(() => { try { return JSON.stringify(${expr}); } catch { return null; } })()`);
+    if (got === JSON.stringify(want)) return;
+  }
+  throw new Error(`${what} on screen ${got}, save ${JSON.stringify(want)}`);
 }
 
 /** The engine plays on the save (each turn its first card, right) until `until`; the page reloads and resumes. */
@@ -966,6 +1029,7 @@ async function shown(n) {
 async function claims(r, seat, how, off) {
   const n = row(await saved(() => true, "save")).state.history.length;
   await shown(n);
+  if (r.endless) await strip(r, row(await saved(() => true, "save")));
   at(`${r.label}: seat ${seat} claims, ${how}`);
   await press(r, seat, "claim");
   const save = await saved((s) => row(s).state.timed.claim?.seat === seat, `seat ${seat}'s claim`);
@@ -981,7 +1045,37 @@ async function claims(r, seat, how, off) {
   const h0 = row(after).state.history[n];
   if (h0.seat !== seat || h0.correct !== (how === "right") || !!h0.timeout !== (how === "timeout"))
     throw new Error(`question ${n + 1}: ${JSON.stringify(h0)}, want seat ${seat} ${how}`);
-  if (how !== "right" && !row(after).seats[seat].out) throw new Error(`seat ${seat} not out`);
+  if (r.endless) await standings(r, after);
+  await advance(r, seat);
+  if (r.endless && row(after).seats[seat].out) throw new Error(`seat ${seat} out after a wrong answer (endless)`);
+  if (!r.endless && how !== "right" && !row(after).seats[seat].out) throw new Error(`seat ${seat} not out`);
+  return after;
+}
+
+/** Timed: the result waits for a press of the seat that answered (anyone, for an unclaimed question): the next question, round or end. */
+async function advance(r, seat) {
+  await h.waitFor(visibleEl(".banner.result .more"), "result waiting for a press", 20000);
+  await press(r, seat, "confirm");
+}
+
+/** Timed endless: the strip shows each seat's points and hearts as saved. */
+async function strip(r, g) {
+  const want = g.seats.map((s) => [s.points, s.lives]);
+  const read = `[...document.querySelectorAll(".strip .seat")].map((el) => [(${NUM})(el.querySelector(".pts").textContent), Number(el.querySelector(".hearts").getAttribute("aria-label").split("/")[0])])`;
+  await untilEqual(read, want, "points and hearts");
+  console.log(`  ${r.label}: points and hearts ${JSON.stringify(want)}`);
+}
+
+/** Timed endless: a question nobody claims runs its 30 s out: no answer, nothing else. */
+async function unclaimed(r) {
+  const n = row(await saved(() => true, "save")).state.history.length;
+  await shown(n);
+  at(`${r.label}: nobody claims`);
+  const after = await saved((s) => row(s).state.history.length > n, "unclaimed question ended", 90000);
+  const h0 = row(after).state.history[n];
+  if (h0.seat !== undefined || h0.correct === true) throw new Error(`unclaimed question: ${JSON.stringify(h0)}`);
+  await standings(r, after);
+  await advance(r, 0);
   return after;
 }
 
@@ -1019,6 +1113,33 @@ async function ended(r, end) {
   const label = await h.evaluate(`document.querySelector('[data-focus-id="main"]').textContent`);
   if (label.includes(PLAYER)) throw new Error(`a resume after the end: "${label.trim()}"`);
   console.log(`  ${r.label}: ${end}, ${g.result}${win ? `, ${WINS[r.mode]}` : ""}`);
+}
+
+/** Endless has no win: quit through the Esc menu to the summary; the row is abandoned and the page of each seat's badges follows. */
+async function endedEndless(r) {
+  at(`${r.label}: menu, back to Start`);
+  if (r.mode === "timed") {
+    await shown(row(await saved(() => true, "save")).state.history.length); // past a round screen
+    await strip(r, row(await saved(() => true, "save"))); // the last answer's points and hearts
+    await sleep(1000);
+  }
+  await key("Escape");
+  await h.waitFor(visibleEl(".overlay .menu"), "menu");
+  const item = await h.evaluate(`[...document.querySelectorAll(".overlay .menu button[data-item]")].find((b) => b.textContent.includes("Volver al menú principal"))?.dataset.item ?? null`);
+  if (item === null) throw new Error("no «Volver al menú principal» in the menu");
+  await mouse(`.overlay .menu [data-item="${item}"]`); // asks «¿Seguro?»
+  await mouse(`.overlay .menu [data-item="${item}"]`);
+  const save = await saved((s) => row(s).result === "abandoned" && row(s).finished_on, "session abandoned");
+  if (save.games.length !== 1) throw new Error(`${save.games.length} games[] rows, want 1`);
+  const g = row(save);
+  const names = g.seats.map((s) => save.players.find((p) => p.id === s.player_id)?.name);
+  if (names.join() !== NAMES.slice(0, r.seats.length).join()) throw new Error(`seats ${names.join(", ")}`);
+  if (earned(save, data).includes(WINS[r.mode])) throw new Error(`${WINS[r.mode]} earned by an endless session`);
+  await ready(visibleEl(".summary"), "summary screen", 20000);
+  await press(r, 0, "confirm");
+  await badgePages(r, save, names);
+  await h.waitFor(visibleEl('[data-focus-id="main"]'), "start screen", 20000);
+  console.log(`  ${r.label}: quit to the summary`);
 }
 
 /** After the end screen: the badge page of each seat's player with new badges, in seat order (decision 591), each
@@ -1160,11 +1281,100 @@ const RUNS = [
       await ended(r, "last standing");
     },
   },
+  // Endless goal (plan 234): no win; a fixed number of questions, the standings or strip against the save, quit to the summary.
+  {
+    mode: "rr-coop", endless: true, seats: PADS3, async play(r) {
+      await turn(r, true, 1);
+      await turn(r, false, 2);
+      await turn(r, true);
+      await endedEndless(r);
+    },
+  },
+  {
+    mode: "rr-coop", endless: true, seats: SHARED3, async play(r) {
+      await turn(r, true);
+      await turn(r, false);
+      await endedEndless(r);
+    },
+  },
+  {
+    mode: "rr-coop", endless: true, seats: FIVE, async play(r) {
+      await turn(r, true, 4);
+      await turn(r, false);
+      await turn(r, true, 0);
+      await endedEndless(r);
+    },
+  },
+  {
+    mode: "rr-competitive", endless: true, seats: PADS3, async play(r) {
+      await turn(r, true, 2);
+      await turn(r, false, 0); // seat 1 stays in
+      await turn(r, true, 1);
+      await turn(r, true);
+      await endedEndless(r);
+    },
+  },
+  {
+    mode: "rr-competitive", endless: true, seats: SHARED3, async play(r) {
+      await turn(r, false);
+      await turn(r, true);
+      await turn(r, true);
+      await endedEndless(r);
+    },
+  },
+  {
+    mode: "rr-competitive", endless: true, seats: FIVE, async play(r) {
+      await turn(r, true, 4);
+      await turn(r, false);
+      await turn(r, true, 3);
+      await endedEndless(r);
+    },
+  },
+  {
+    // round 1 (three questions): seat 0 right, nobody claims, seat 0 right; seats 1 and 2 answered none: a heart each
+    mode: "timed", endless: true, seats: PADS3, async play(r) {
+      await claims(r, 0, "right", 1);
+      await unclaimed(r);
+      await claims(r, 0, "right");
+      await this.round1(r);
+      await claims(r, 1, "wrong", 2); // wrong costs a point, not the seat
+      await endedEndless(r);
+    },
+    async round1(r) {
+      const save = await saved((s) => row(s).state.timed.round === 2, "round 2");
+      const lives = row(save).seats.map((s) => s.lives);
+      if (lives.join() !== "3,2,2") throw new Error(`lives after round 1: ${lives.join(", ")}`);
+      console.log(`  ${r.label}: round 1 lives ${lives.join(", ")}`);
+    },
+  },
+  {
+    mode: "timed", endless: true, seats: ["j", "q", "x"], async play(r) {
+      await claims(r, 0, "wrong", 1);
+      await claims(r, 1, "right", 2);
+      await claims(r, 1, "timeout");
+      await endedEndless(r);
+    },
+  },
+  {
+    // round 1 (five questions): seats 4 and 0 right, seat 1 wrong; seats 1, 2, 3 have no right answer: a heart each
+    mode: "timed", endless: true, seats: FIVE, async play(r) {
+      await claims(r, 4, "right", 0);
+      await claims(r, 0, "right");
+      await claims(r, 1, "wrong");
+      await claims(r, 4, "right");
+      await claims(r, 4, "right");
+      const save = await saved((s) => row(s).state.timed.round === 2, "round 2");
+      const lives = row(save).seats.map((s) => s.lives);
+      if (lives.join() !== "3,2,2,2,3") throw new Error(`lives after round 1: ${lives.join(", ")}`);
+      await claims(r, 4, "right");
+      await endedEndless(r);
+    },
+  },
 ];
 
 /** One session in a fresh HOME. */
 async function multiplayer(dir, r) {
-  r.label = `${r.mode} ${r.seats.map((b) => (typeof b === "number" ? "pad" : b)).join("+")}`;
+  r.label = `${r.mode}${r.endless ? " endless" : ""} ${r.seats.map((b) => (typeof b === "number" ? "pad" : b)).join("+")}`;
   console.log(r.label);
   begin(r.label);
   home = dir;
