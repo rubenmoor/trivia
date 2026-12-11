@@ -4,7 +4,7 @@
   // every outcome; this screen only counts down and asks (`show`, `claim`, `answer`, `expire`).
   import { onDestroy, onMount, untrack } from "svelte";
   import { LIVES } from "../../engine/choice.ts";
-  import { fetchGame, gameAction } from "../../lib/api.ts";
+  import { fetchGame, gameAction, isEndlessMode } from "../../lib/api.ts";
   import { errorText } from "../../lib/errors.ts";
   import { claimLabel, seatDevice } from "../../lib/gamepad.svelte.ts";
   import { GameError } from "../../lib/http.ts";
@@ -25,6 +25,7 @@
   import type { AnswerView } from "../question/reveal.ts";
   import ScoreCount from "../ScoreCount.svelte";
   import SeatTag from "../SeatTag.svelte";
+  import Standings from "../Standings.svelte";
   import { duck, music, sfx } from "../sound.svelte.ts";
   import { cardFlip, swap } from "../swap.ts";
   import { FLIP_MS, PRELOAD_MAX_MS, TIMED_REVEAL_MS, sleep } from "../timing.ts";
@@ -82,6 +83,8 @@
 
   const session = $derived(held?.session ?? game.session!);
   const timed = $derived(session.timed!);
+  /** Endless simultaneous (plan 234): points and standings, no round 12, a wrong answer costs points but keeps the seat in. */
+  const endless = $derived(isEndlessMode(session.mode));
   const claim = $derived(held ? null : timedOf(game).claim);
   const question = $derived(held?.question ?? game.question);
   $effect(() => {
@@ -320,6 +323,7 @@
       root: () => screenEl,
       pressable: () => false,
       handle: (a: Action) => {
+        if (advance) return false; // the result waits for a press: timed-result's, even when this scope was pushed after it
         if (a.type === "claim") claimIt();
         else if (a.type === "pick") tap(a.n - 1);
         else if (a.type === "replay") replay();
@@ -355,15 +359,17 @@
     if (last.chosen === null) return { text: t("screen.timed.ranOut", { name: name(last.seat) }), good: false };
     return last.correct
       ? { text: t("screen.timed.correct", { name: name(last.seat) }), good: true }
-      : { text: t("screen.result.out", { name: name(last.seat) }), good: false };
+      : { text: t(endless ? "screen.timed.wrong" : "screen.result.out", { name: name(last.seat) }), good: false };
   });
   /** The seat that answered, once revealed: ✓ or out on the strip. */
   const answered = $derived(held && revealed && held.last.seat !== undefined ? held.last : null);
+  /** The standings after the question: the new points, with the overtakes (Standings animates them). */
+  const standings = $derived(endless && revealed && game.session ? game.session : null);
 </script>
 
 <div class="timed-screen" bind:this={screenEl}>
   <div class="top">
-    <p class="round-line" class:sudden={timed.sudden_death}>{timed.sudden_death ? t("screen.timed.suddenDeath") : t("screen.timed.round", { n: timed.round, of: levels })}</p>
+    <p class="round-line" class:sudden={timed.sudden_death}>{timed.sudden_death ? t("screen.timed.suddenDeath") : endless ? t("screen.timed.roundEndless", { n: timed.round }) : t("screen.timed.round", { n: timed.round, of: levels })}</p>
     <p class="label">{t("screen.timed.question", { n: timed.question_in_round, of: timed.round_size })}</p>
   </div>
   <div class="clock" aria-hidden="true"><span class="fill" class:low={bar < 1 / 3} style:--left={bar}></span></div>
@@ -413,6 +419,7 @@
       {#if advance}<p class="more">{t("screen.timed.more")}</p>{/if}
       {#if held?.last.seat !== undefined}<SeatTag {session} seat={held.last.seat} />{/if}
       {#if held?.last.seat !== undefined}<ScoreCount />{/if}
+      {#if standings}<Standings session={standings} />{/if}
     </div>
   {/if}
 
@@ -426,12 +433,13 @@
 
   <div class="strip">
     {#each session.seats as s, i (i)}
-      {@const out = s.status !== "playing" || (answered?.seat === i && !answered.correct)}
+      {@const out = s.status !== "playing" || (!endless && answered?.seat === i && !answered.correct)}
       {@const ok = s.correct_this_round || (answered?.seat === i && answered.correct)}
-      {@const dropped = answered?.seat === i && !answered.correct}
+      {@const dropped = !endless && answered?.seat === i && !answered.correct}
       {@const label = claimLabel(i)}
       <div class="seat glass-light" class:out class:dim={claim !== null && claim.seat !== i}>
         <SeatTag {session} seat={i} small struck={out} />
+        {#if endless}<b class="pts">{t("hud.points", { n: (revealed && game.session ? game.session : session).seats[i]?.points ?? 0 })}</b>{/if}
         <Hearts lives={dropped ? 0 : (s.lives ?? LIVES)} cracked={dropped ? (s.lives ?? LIVES) : 0} {out} pulse={pulseOf(s)} small />
         {#if ok}
           <span class="ok"><Icon name="check" /></span>
@@ -601,6 +609,11 @@
   .seat.out {
     opacity: 0.45;
     filter: grayscale(1);
+  }
+  .pts {
+    font-family: var(--font-display);
+    font-size: calc(1.4 * var(--u));
+    color: var(--paper);
   }
   .ok {
     display: inline-flex;

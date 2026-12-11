@@ -2,7 +2,7 @@
   // «¡Ganaron!»: the full tower with its crown, the finale fireworks, the last answer. rr-coop: every player on top;
   // rr-competitive: «¡Gana Ana!», the winner's tower big, the others' final tracks (plan 163).
   import { t } from "../../lib/i18n.ts";
-  import { baseMode } from "../../lib/api.ts";
+  import { baseMode, isEndlessMode } from "../../lib/api.ts";
   import type { Game } from "../../lib/types.ts";
   import AnswerPanel from "../AnswerPanel.svelte";
   import Fireworks from "../Fireworks.svelte";
@@ -10,6 +10,7 @@
   import Prompt from "../Prompt.svelte";
   import RankBars from "../RankBars.svelte";
   import SeatTag from "../SeatTag.svelte";
+  import Standings from "../Standings.svelte";
   import Tower from "../Tower.svelte";
   import Tracks from "../Tracks.svelte";
   import { MANY_SEATS, seatBlocks, seatNames } from "../seats.ts";
@@ -22,7 +23,9 @@
   /** Competitive modes: a quiet finish, no fireworks, smaller title (task 2445). */
   const session = $derived(game.session);
   const competitive = $derived(!!session && baseMode(session.mode) === "rr-competitive");
-  const timed = $derived(session?.mode === "timed");
+  const timed = $derived(!!session && baseMode(session.mode) === "timed");
+  /** Endless simultaneous: the final standings instead of the tower and the hearts. */
+  const endless = $derived(!!session && isEndlessMode(session.mode));
   const winner = $derived(session?.seats.findIndex((x) => x.status === "won") ?? -1);
   /** Won as the last one standing, not at the top (decision 278). */
   const standing = $derived(timed ? !(game.last?.correct && session?.timed?.sudden_death) : game.last?.correct === false);
@@ -33,7 +36,7 @@
 <section class="screen result victory" class:many={(session?.seats.length ?? 0) > MANY_SEATS} class:calm={competitive || timed}>
   {#if timed && session && winner >= 0}
     <div class="stack">
-      <Tower filled={standing ? game.level - 1 : levels} {levels} drop={!standing} />
+      {#if !endless}<Tower filled={standing ? game.level - 1 : levels} {levels} drop={!standing} />{/if}
       <SeatTag {session} seat={winner} />
     </div>
   {:else if competitive && session && winner >= 0}
@@ -48,11 +51,12 @@
     {#if timed && session && winner >= 0}
       <h1 class="title big gold">{t("screen.victory.winner", { name: session.seats[winner].player ?? winner + 1 })}</h1>
       {#if standing}<p class="milestone">{t("screen.victory.standing")}</p>{/if}
-      <div class="rest">
+      {#if endless}<Standings {session} />
+      {:else}<div class="rest">
         {#each others as i (i)}
           <div class="rest-seat"><SeatTag {session} seat={i} small /><Hearts lives={session.seats[i].lives ?? 0} small /></div>
         {/each}
-      </div>
+      </div>{/if}
     {:else if competitive && session && winner >= 0}
       <h1 class="title big gold">{t("screen.victory.winner", { name: session.seats[winner].player ?? winner + 1 })}</h1>
       {#if standing}<p class="milestone">{t("screen.victory.standing")}</p>{/if}

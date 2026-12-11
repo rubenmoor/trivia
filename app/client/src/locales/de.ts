@@ -586,6 +586,8 @@ export const de = {
       claim: "Sichern",
       claimed: "{name}!",
       correct: "Richtig, {name}!",
+      roundEndless: "Runde {n}",
+      wrong: "{name} lag falsch",
       timeUp: "Zeit abgelaufen",
       more: "Beliebige Taste zum Weiterspielen",
       ranOut: "{name} ist die Zeit abgelaufen",
