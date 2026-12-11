@@ -83,5 +83,24 @@ class BasePack(unittest.TestCase):
             self.assertEqual(rc.smoke_pairs(), [("es", "base"), ("en", "base"), ("zh-Hans", "chinese-base"), ("en", "chinese-base")])
 
 
+class Translations(unittest.TestCase):
+    def step(self, script):
+        with tempfile.TemporaryDirectory() as d:
+            logs = Path(d)
+            return rc.run("translations", logs, {"translations": [["sh", "-c", script]]})
+
+    def test_fails_naming_the_exception(self):
+        fail = self.step("echo 'task 2464: Rules: /^rules\\./ (es 63)'; exit 1")
+        self.assertIn("task 2464", fail)
+        self.assertIn("es 63", fail)
+
+    def test_passes_with_none(self):
+        self.assertIsNone(self.step("exit 0"))
+
+    def test_is_a_step_of_both_checks(self):
+        self.assertIn("translations", rc.STEPS)
+        self.assertIn("translations", rc.demo_steps(Path("/x")))
+
+
 if __name__ == "__main__":
     unittest.main()
