@@ -7,6 +7,7 @@ Steps, each ✓/✗ with its time; all automated steps run, exit 1 on any ✗:
   tag       clean tree, HEAD tagged v<version> (app/desktop/package.json, pm decision 91); never tags
   checks    npm run check, npm test, npm run build, qgen validate
   licenses  trivia-media licenses --status approved (exit 1 = files to replace)
+  translations  check-literals.mjs --temporary: ✗ while a temporary translation exception is left, each named with its task (plan 235)
   quality   qgen report --qc: release bar ✓ for the last two batches (pm decision 15)
   nix       nix build .#app (D-59)
   desktop   trivia-desktop-build --dir (stage-media's missing-file check) + trivia-steam stage
@@ -77,6 +78,7 @@ UNPACKED_WIN = "app/desktop/release/win-unpacked"
 STEPS = {
     "checks": [["npm", "run", "check"], ["npm", "test"], ["npm", "run", "build"], ["qgen", "validate"]],
     "licenses": [["trivia-media", "licenses", "--status", "approved"]],
+    "translations": [["node", "app/client/scripts/check-literals.mjs", "--temporary"]],
     "quality": [["qgen", "report", "--qc"]],
     "nix": [["nix", "build", ".#app", "--no-link"]],
     "desktop": [["trivia-desktop-build", "--dir"], ["trivia-steam", "stage"]],
@@ -101,6 +103,7 @@ def demo_steps(out: Path) -> dict[str, list[list[str]]]:
     return {
         "checks": STEPS["checks"],
         "licenses": STEPS["licenses"],
+        "translations": STEPS["translations"],
         "desktop": [["trivia-desktop-build", "--dir", "--demo"], ["trivia-steam", "stage", "--demo"]],
         "media-budget": [["node", "app/desktop/stage-media.mjs", "--check", "--demo"]],
         "credits": [["node", "authoring/steam/credits_check.mjs", UNPACKED_DEMO, UNPACKED_DEMO_WIN]],
@@ -290,6 +293,9 @@ def run(name: str, logs: Path, steps: dict[str, list[list[str]]]) -> str | None:
             except FileNotFoundError:
                 return f"{cmd[0]} not found (run from the dev shell)"
             f.write(p.stdout)
+            if p.returncode and name == "translations":
+                left = [x for x in p.stdout.splitlines() if x.startswith("task ")]
+                return "temporary translation exceptions left: " + "; ".join(left) if left else f"`{' '.join(cmd)}` exit {p.returncode}"
             if p.returncode:
                 return f"`{' '.join(cmd)}` exit {p.returncode}"
             if name == "quality":
