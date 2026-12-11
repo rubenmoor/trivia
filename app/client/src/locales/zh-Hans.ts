@@ -767,6 +767,7 @@ export const zhHans = {
     not_your_claim: "这道题是别人抢到的",
     not_shown: "题目还没有显示",
     not_expired: "时间还没到",
+    paused: "游戏已暂停",
     already_paused: "游戏已经暂停",
     not_paused: "游戏没有暂停",
     server_error: "游戏出错了",

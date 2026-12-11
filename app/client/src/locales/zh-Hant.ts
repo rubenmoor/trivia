@@ -767,6 +767,7 @@ export const zhHant = {
     not_your_claim: "這題是別人搶到的",
     not_shown: "題目還沒有顯示",
     not_expired: "時間還沒到",
+    paused: "遊戲已暫停",
     already_paused: "遊戲已經暫停",
     not_paused: "遊戲沒有暫停",
     server_error: "遊戲出錯了",

@@ -790,6 +790,7 @@ export const de = {
     not_your_claim: "Diese Frage hat jemand anderes beansprucht",
     not_shown: "Die Frage wird noch nicht angezeigt",
     not_expired: "Die Zeit ist noch nicht abgelaufen",
+    paused: "Das Spiel ist pausiert",
     already_paused: "Das Spiel ist schon pausiert",
     not_paused: "Das Spiel ist nicht pausiert",
     server_error: "Im Spiel ist etwas schiefgelaufen",

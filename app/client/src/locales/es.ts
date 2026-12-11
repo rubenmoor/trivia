@@ -868,6 +868,7 @@ const es = {
     not_your_claim: "esta pregunta la reclamó otro jugador",
     not_shown: "la pregunta aún no se muestra",
     not_expired: "todavía no se acabó el tiempo",
+    paused: "la partida está en pausa",
     already_paused: "la partida ya está en pausa",
     not_paused: "la partida no está en pausa",
     server_error: "algo falló en el juego",
