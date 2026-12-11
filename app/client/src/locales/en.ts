@@ -7,6 +7,8 @@ import type { Catalog } from "./es.ts";
 const rulesEn = {
   title: "Rules",
   open: "Rules",
+  titleOf: "{name}: {rules}",
+  endlessSuffix: "{name} ({endless})",
   gotIt: "Got it",
   /** Title of a mode's screen where the mode's own name isn't enough (decision 868). */
   name: { solo: "Standard game mode", endless: "Endless mode" },
