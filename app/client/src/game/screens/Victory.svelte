@@ -38,6 +38,7 @@
     <div class="stack">
       {#if !endless}<Tower filled={standing ? game.level - 1 : levels} {levels} drop={!standing} />{/if}
       <SeatTag {session} seat={winner} />
+      {#if endless}<p class="winner-points">{t("hud.points", { n: session.seats[winner].points ?? 0 })}</p>{/if}
     </div>
   {:else if competitive && session && winner >= 0}
     <div class="stack">
@@ -83,6 +84,12 @@
   }
   .title {
     animation: arrive 0.6s var(--spring) backwards;
+  }
+  .winner-points {
+    font-family: var(--font-display);
+    font-size: calc(3 * var(--u));
+    font-weight: 800;
+    color: var(--amber);
   }
   .gold {
     color: var(--amber);

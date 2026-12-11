@@ -1246,6 +1246,13 @@ def timed_endless(r):
     r.wait("main .result.victory", 30000)
     r.settle(3.5)
     r.shot("timed-endless-end")
+    timed_on(r, "timed-endless-risk", 10)
+    r.clock("timed-endless-risk", 31)  # the round end takes all three last hearts
+    r.wait(".timed-screen .banner.result", 15000)
+    r.pad(0, 1)  # any button goes on
+    r.wait("main .result.wrong", 30000)
+    r.settle(2.5)
+    r.shot("timed-endless-nobody-wins")
 
 
 def timed_long(r):
@@ -1325,7 +1332,7 @@ STEPS = [
     (["endless-rank-before", "endless-rank-change", "endless-tie"], endless_standings),
     (["timed-question", "timed-claimed", "timed-claim-last", "timed-paused", "timed-time-up", "timed-round",
       "timed-idle-round", "timed-last-heart", "timed-all-at-risk", "timed-nobody-wins", "timed-sudden-death", "victory-timed"], timed),
-    (["timed-endless-question", "timed-endless-standings", "timed-endless-wrong", "timed-endless-last-heart", "timed-endless-round", "timed-endless-end"], timed_endless),
+    (["timed-endless-question", "timed-endless-standings", "timed-endless-wrong", "timed-endless-last-heart", "timed-endless-round", "timed-endless-end", "timed-endless-nobody-wins"], timed_endless),
     (["timed-question-long", "timed-question-8", "timed-nobody-wins-8", "victory-timed-8"], timed_long),
 ]
 
