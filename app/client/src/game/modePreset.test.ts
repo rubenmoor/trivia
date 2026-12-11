@@ -23,5 +23,5 @@ test("Mode preset: the last mode played wins when it is shown", () => {
 test("Mode preset: `?mode=` is the caller's `last`; Back from a later screen keeps the pick and opens its step", () => {
   assert.deepEqual(modePreset(null, "gamemaster", ALL, 2), { pick: "gamemaster", kind: "single", stage: "kind" });
   assert.deepEqual(modePreset("gamemaster", "solo", ALL, 2), { pick: "gamemaster", kind: "single", stage: "single" });
-  assert.deepEqual(modePreset("rr-coop", null, ALL, 2), { pick: "rr-coop", kind: "multi", stage: "multi" });
+  assert.deepEqual(modePreset("rr-coop", null, ALL, 2), { pick: "rr-coop", kind: "multi", stage: "goal" });
 });

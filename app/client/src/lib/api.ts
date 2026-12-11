@@ -314,4 +314,4 @@ export async function markRulesSeen(mode: GameMode): Promise<void> {
 }
 
 /** Choice limits and defaults for the configure screen and overlay (engine/choice.ts). */
-export { BUILT_MODES, CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, baseMode, isEndlessMode, isSession, LEVELS_MAX, STANDARD_JOKERS } from "../engine/game.ts";
+export { BUILT_MODES, CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, baseMode, isEndlessMode, isSession, LEVELS_MAX, MODES, STANDARD_JOKERS } from "../engine/game.ts";
