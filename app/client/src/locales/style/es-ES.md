@@ -28,3 +28,5 @@ Seen in review; guidance, not a lint. Wrong → right.
 - Latin American preterite for a just-finished event inherited from `es`: every new `es` string with «-ó»/«se acabó» for something that just happened gets its `es-ES` perfect in the same change
   - fixed in task 2490: `error.claim_taken` «… ya reclamó …» → «… ya ha reclamado …»; `error.not_your_claim`; `error.not_expired` «no se acabó» → «no se ha acabado»
 - Overriding a leaf that reads the same in Spain: leave it to `es`
+- Latin American vocabulary left in `es` rules text: «puntaje» → «puntuación», «promedio» → «media», «presione» → «pulse», «video» → «vídeo»
+  - fixed in task 2496: `rules.endlessCoop.points`, `rules.endlessCompetitive.ranks`, `rules.timed.out` (preterite → «ha perdido»)

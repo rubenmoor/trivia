@@ -28,9 +28,11 @@ export const esES = {
       end: "Salid desde el menú (Esc) para ver vuestros puntos.",
     },
     endlessCoop: {
+      points: "Una sola puntuación del equipo: correcta = dificultad², incorrecta = −1.",
       end: "Nadie queda fuera. Salid desde el menú (Esc) para ver el resultado.",
     },
     endlessCompetitive: {
+      ranks: "Las preguntas usan la dificultad media de todos. El puesto sigue los puntos; los empates comparten puesto.",
       end: "Salid desde el menú (Esc): la clasificación queda final.",
     },
     endlessTimed: {
@@ -46,6 +48,7 @@ export const esES = {
     timed: {
       claim: "Competid con los demás: quien pulse su botón primero se queda con la pregunta y tiene {claim} segundos para responder.",
       hearts: "Un jugador que no ha dado ninguna respuesta correcta en una ronda pierde un corazón. Todos empiezan con {lives} corazones.",
+      out: "Un jugador que ha perdido todos sus corazones queda fuera.",
     },
   },
   flag: {
