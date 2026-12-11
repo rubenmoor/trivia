@@ -101,8 +101,8 @@ export function choice(save: SaveData, data: EngineData, body: Record<string, un
     // a session's start (plan 162): `mode`, `players` (count) and rr-competitive's `age_groups` give the whole session's supply
     const players = typeof body.players === "number" && Number.isInteger(body.players) && body.players > 0 ? body.players : 0;
     const mode = body.mode;
-    const report = players && (mode === "rr-coop" || mode === "rr-competitive" || mode === "timed")
-      ? game.sessionSupply(save, data, mode, out, players, Array.isArray(body.age_groups) ? body.age_groups : [])
+    const report = players && (game.MODES as unknown[]).includes(mode) && game.isSession(mode as GameMode)
+      ? game.sessionSupply(save, data, mode as GameMode, out, players, Array.isArray(body.age_groups) ? body.age_groups : [])
       : game.supply(save, data, out);
     return { save, status: 200, body: { choice: out, supply: report } };
   });

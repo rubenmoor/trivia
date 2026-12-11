@@ -2,7 +2,7 @@
 import type { GameMode, JokerName } from "../lib/types.ts";
 import { BADGE_NAMES, careerUnlocks } from "./career.ts";
 import { DEFAULT_AGE_GROUP } from "./choice.ts";
-import { BUILT_MODES, baseMode, gameMode, jokersUsed } from "./game.ts";
+import { BUILT_MODES, baseMode, gameMode, isEndlessMode, jokersUsed } from "./game.ts";
 import { catKey, categoryOf, isModId, isOurs } from "./pool.ts";
 import { LEVELS, PER_LEVEL } from "./selection.ts";
 import type { EngineData, GameRow, GameState, SaveData } from "./state.ts";
@@ -67,7 +67,7 @@ export function inSteamworks(id: AchievementId): boolean {
  * no «Ir a pregunta…»; every game of a session. */
 export function qualifies(row: GameRow): boolean {
   const mode = gameMode(row.state);
-  const cards = mode === "timed" ? 0 : PER_LEVEL;
+  const cards = baseMode(mode) === "timed" ? 0 : PER_LEVEL;
   return mode !== "gamemaster" && [row.state, ...rowStates(row)].every((state) => {
     const s = state.settings ?? {};
     return !s.customized && !s.difficulty && (s.levels ?? LEVELS) === LEVELS && (s.cards ?? PER_LEVEL) === cards && s.answers !== false
@@ -75,9 +75,9 @@ export function qualifies(row: GameRow): boolean {
   });
 }
 
-/** A won row's winning game when it answered the last level right (decision 285); last-standing wins: null. */
+/** A won row's winning game when it answered the last level right (decision 285); last-standing wins, endless: null. */
 export function towerWin(row: GameRow): GameState | null {
-  if (row.result !== "won") return null;
+  if (row.result !== "won" || isEndlessMode(gameMode(row.state))) return null;
   const mode = baseMode(gameMode(row.state));
   if (mode !== "rr-competitive" && mode !== "timed") return row.state;
   const seat = row.seats?.findIndex((s) => s.result === "won") ?? -1;

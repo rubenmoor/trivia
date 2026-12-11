@@ -89,7 +89,7 @@ export type JokerName = "hint" | "skip" | "easier" | "category" | "snipe";
 /** 13-game-modes.md "Implementation notes"; plan 36 builds `gamemaster` and `solo`. */
 export type BaseMode = "gamemaster" | "solo" | "rr-coop" | "rr-competitive" | "timed";
 /** A way of playing with its goal: `<base>-endless` plays endless (decision 870). */
-export type GameMode = BaseMode | "solo-endless" | "rr-coop-endless" | "rr-competitive-endless";
+export type GameMode = BaseMode | "solo-endless" | "rr-coop-endless" | "rr-competitive-endless" | "timed-endless";
 /** A session seat's device kind, kept in the save for a restart (plan 172): a pad (no index, numbering changes), keyboard
  * and mouse, keyboard-only round-robin, a keyboard-only `timed` claim key. */
 export type SeatDevice = "pad" | "kbm" | "shared" | { key: string };
@@ -217,7 +217,8 @@ export interface Game {
       player: string | null; status: "playing" | "out" | "won" | "lost"; level: number; age_group: string | null; jokers_left: JokerBudget;
       /** Missing on sessions before plan 172. */
       device?: SeatDevice;
-      /** endless only: session points (rr-coop: the team's, the same on every seat) and the rank by them, ties share it (1, 2, 2, 4). */
+      /** endless only: session points (rr-coop: the team's, the same on every seat) and the rank by them, ties share it (1, 2, 2, 4);
+       * timed-endless: the best seat still in ranks first (decision 875). */
       points?: number; rank?: number;
       /** timed only: lives left, a correct answer this round, the round's last question without one yet. */
       lives?: number; correct_this_round?: boolean; last_chance?: boolean;

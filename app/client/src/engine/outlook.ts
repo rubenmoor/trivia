@@ -13,7 +13,7 @@ const JOKER_SEEN = Object.entries(STANDARD_JOKERS).reduce((s, [j, n]) => (j === 
  * × N players; timed: one question per player still in, no jokers, nobody dropping out (decision 276). Gamemaster,
  * rr-coop as solo. */
 function seenPerLevel(mode: GameMode, players = 1, levels = LEVELS): number {
-  if (mode === "timed") return players;
+  if (baseMode(mode) === "timed") return players;
   const game = (levels + JOKER_SEEN) / levels;
   return baseMode(mode) === "rr-competitive" ? game * players : game;
 }
@@ -139,7 +139,7 @@ export function outlook(save: SaveData, data: EngineData, choice: OutlookChoice)
   const ranges = rangesFor(data, choice);
   const b = seenPerLevel(choice.mode, choice.players, choice.levels);
   // timed: no cards, N questions per level (the session's supply check)
-  const per = choice.mode === "timed" ? choice.players ?? 1 : Math.max(choice.cards, 1);
+  const per = choice.mode && baseMode(choice.mode) === "timed" ? choice.players ?? 1 : Math.max(choice.cards, 1);
   const count = countOf(save, data);
   const freshIn = (bundles: Iterable<string>) =>
     freshCounts(availableFor(save, data, choice, bundles).filter((q) => count(q) === 0));

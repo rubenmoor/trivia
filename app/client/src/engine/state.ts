@@ -81,12 +81,15 @@ export interface GameRow {
   state: GameState;
 }
 
-/** One player of a session. `state`: rr-competitive's own game; `lives` / `out`: timed (`out` also rr-competitive's wrong answer). */
+/** One player of a session. `state`: rr-competitive's own game; `lives` / `out`: timed (`out` also rr-competitive's wrong answer);
+ * `points`: timed-endless. */
 export interface Seat {
   /** null after the player was deleted. */
   player_id: number | null;
   state?: GameState;
   lives?: number;
+  /** timed-endless: the seat's session points (+d² right, −1 wrong, decision 872). */
+  points?: number;
   out?: true;
   result?: "won" | "lost";
   /** The seat's controls (plan 172); missing on older rows. */
@@ -175,6 +178,8 @@ export interface TimedState {
   paused_at: number | null;
   /** Extra sudden-death rounds at the last level (decision 281). */
   repeat: number;
+  /** timed-endless: the round (`level` is the shared ladder's difficulty). */
+  round?: number;
 }
 
 /** Endless mode: `skill` 1..DIFFICULTY_MAX (fractional; `level` = its rounding), `points` as the career counts them (+d² right, −1 wrong). */

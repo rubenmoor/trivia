@@ -6,6 +6,7 @@
   import { t } from "../../lib/i18n.ts";
   import { focusControl, pushScope } from "../../lib/input.svelte.ts";
   import type { TextKey } from "../../locales/es.ts";
+  import { baseMode } from "../../lib/api.ts";
   import type { GameMode } from "../../lib/types.ts";
   import { jokerIcon } from "../jokers.ts";
   import Icon from "../Icon.svelte";
@@ -17,10 +18,11 @@
   const KEY = {
     solo: "solo", "solo-endless": "endless", gamemaster: "gamemaster", "rr-coop": "rrCoop", "rr-coop-endless": "endlessCoop",
     "rr-competitive": "rrCompetitive", "rr-competitive-endless": "endlessCompetitive", timed: "timed",
+    "timed-endless": "timed", // PLACEHOLDER(2481): timed's rules until its own screen
   } as const;
   const NAME = {
     solo: "mode.standard", "solo-endless": "mode.endless", gamemaster: "mode.gamemaster", "rr-coop": "mode.rrCoop", "rr-coop-endless": "mode.rrCoop",
-    "rr-competitive": "mode.rrCompetitive", "rr-competitive-endless": "mode.rrCompetitive", timed: "mode.timed",
+    "rr-competitive": "mode.rrCompetitive", "rr-competitive-endless": "mode.rrCompetitive", timed: "mode.timed", "timed-endless": "mode.timed",
   } as const;
   // Bullets per mode, in order (keys of `rules.<mode>`); the first is the lead line.
   const BULLETS = {
@@ -32,8 +34,9 @@
     "rr-coop": ["goal", "play", "lose", "win"],
     "rr-competitive": ["goal", "play", "lose", "win"],
     timed: ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
+    "timed-endless": ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
   } as const satisfies Record<GameMode, readonly string[]>;
-  const hasJokers = $derived(mode !== "gamemaster" && mode !== "timed");
+  const hasJokers = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
   const title = $derived(mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless") : t(NAME[mode]));
 
   const seconds = (ms: number) => ms / 1000;
