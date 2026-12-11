@@ -35,6 +35,9 @@ export const esES = {
     achievements: "Iconos de logros de Steam",
   },
   mods: {
+    crashed: "El último inicio con mods no terminó. Se ha iniciado sin mods. Activos entonces: {mods}.",
+    crashedUnknown: "El último inicio con mods no terminó. Se ha iniciado sin mods.",
+    failed: "No se ha podido guardar la lista de mods.",
     held: { one: "1 mod encontrado, apagado hasta que lo permitáis", other: "{n} mods encontrados, apagados hasta que los permitáis" },
     empty: "No hay mods. Suscribíos a mods en el Workshop de Steam o poned carpetas de mods en la carpeta local de mods; la guía de modding explica dónde.",
     notice: {
@@ -85,6 +88,7 @@ export const esES = {
     },
     question: {
       prompt: "Elegid una respuesta",
+      sendFailed: "No se ha podido enviar la respuesta: {error}",
     },
   },
   copy: {
@@ -124,7 +128,13 @@ export const esES = {
       ],
     },
   },
+  save: {
+    corrupt: "El archivo de la partida guardada está dañado. Se ha guardado como copia de seguridad en {path} y empieza una partida nueva.",
+    newer: "El archivo de la partida guardada es de una versión más nueva del juego. Se ha guardado como copia de seguridad en {path} y empieza una partida nueva.",
+  },
   error: {
+    save_locked: "No se ha podido guardar. Se intenta de nuevo con la próxima jugada.",
+    bad_save: "No se ha podido guardar la partida. El juego sigue.",
     category_same: "ya estáis en ese tema",
     snipe_no_repeat: "si dais a la correcta, no quedan preguntas para repetir el nivel",
     claim_taken: "otro jugador ya ha reclamado esta pregunta",
