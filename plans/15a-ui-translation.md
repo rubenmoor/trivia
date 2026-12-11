@@ -130,10 +130,12 @@ Result of the audit that feeds the translation tasks (`task 2489`, `task 2490`).
 - `rules.*`: 63 leaves English in `es`, `de`, `zh-Hans`, `zh-Hant` (and `es-ES` by inheritance), one line, owned by `task 2464: Rules screens: translate the approved rules text into every UI language` (temporary exception, listed by `check-literals.mjs --temporary`)
 - `es` (outside rules): none untranslated; same as `en` only `app.title` «Trivia», `overlay.mods`, `mods.open`, `mods.title` «Mods», `consent.no` «No», `credits.audio` «Audio», `credits.video` «Video», `screen.start.name` «Trivia» (all valid) and shortcut keys
 - `es-ES`: none
-- `de` (outside rules): none by the check; to decide in `task 2489`: `screen.timed.suddenDeath` «Sudden Death» (en «Sudden death»; English loanword, not a `SAME_OK` entry because the case differs; keep or German term)
+- `de` (outside rules): none by the check; `screen.timed.suddenDeath` «Sudden Death» (en «Sudden death»; English loanword, common in German sport, kept; `task 2489`: done, nothing to translate)
 - `zh-Hans`, `zh-Hant` (outside rules): none; Latin text only where meant (`app.title`, `picker.letters`, file names `mod.json`, `--no-mods`, `trivia-media sync`, key letters); `screen.player.teamNames` has 102 names, `en` 100 (harmless)
 - By eye, all catalogs against `en`: no English or Spanish words inside translated leaves, no Spanish characters in `de`, no German in `es`, no kana/hangul in zh, plural keys match (`one`/`other`; zh `other`), array lengths match (except the team names above)
 - `SAME_OK` entries checked: `app.title`, `overlay.mods`, `mods.open`/`mods.title`, `consent.no` (es/en «No»), `credits.audio`/`credits.video`, `screen.start.name`/`close`, `standings.team`/`seat.team` (de «Team»), `overlay.soundtrack` (de «Soundtrack»), `credits.version` (de «Version {version}»), `mods.kind.code` (de «Code»), `configure.presets.standard` (de «Standard»), `screen.player.placeholder` (de «Name»), `picker.letters` (zh), `.key`/`Key$`: each the same word in that language; `consent.no` and `screen.start.close` only match in `es`/`en`, nothing to change
+
+- `task 2489`: done 2026-12-11; no key outside `rules.*` was untranslated, no screen text changed (gallery task: no screens to add)
 
 ### Text outside the catalogs (file:line → text)
 - `app/client/src/game/EffectsDemo.svelte:38` «elegir (se guarda)», `:74` «grabado»: the `/?efectos` dev aid, skipped by the check on purpose (UI-10); not player text, stays
