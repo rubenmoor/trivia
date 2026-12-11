@@ -31,6 +31,9 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.
 
+## Endless as a goal (task 2482)
+- Screens and English text of the endless modes approved by the developer: decision 878, then the changed «How do you play?» screen (co-operative/competitive as captions, vertical separator) by decision 879. Translation: task 2464.
+
 ## Review set (task 2462)
 - Gallery shots `rules-solo`, `rules-gamemaster`, `rules-rr-coop`, `rules-rr-coop-endless`, `rules-rr-competitive`, `rules-rr-competitive-endless`, `rules-timed`, `rules-timed-endless` (step `rules` in `authoring/tools/gallery.py`); set `task-2462`, English only: `/gallery?set=task-2462`.
 - Gallery saves have every mode's rules seen (other shots walk past the screen); save `rules` has none.
