@@ -348,7 +348,7 @@ const es = {
     local: "Multijugador local",
     multiAbout: "Cada jugador con su mando o su teclado",
     multiKey: "J",
-    standard: "Estándar",
+    standard: "12 preguntas hasta la cima",
     collab: "Cooperativo",
     versus: "Competitivo",
     gamemaster: "Modo anfitrión",

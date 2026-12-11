@@ -544,6 +544,9 @@ def choice(r):
     player_next(r, ".config")
     r.settle(1.5)
     r.shot("choice-gamemaster")
+    r.click('[data-focus-id="config-endless"]')  # the Endless switch on (decision 870)
+    r.settle(0.8)
+    r.shot("choice-gamemaster-endless")
     r.click('[data-focus-id="back"]')  # Choice → Player
     r.wait('.player [data-focus-id="back"]:enabled')
     r.settle(0.8)
@@ -1250,7 +1253,7 @@ STEPS = [
     (["player", "player-nav", "player-delete", "player-delete-confirm", "letter-picker"], player),
     (["career", "career-full", "career-off"], career),
     (["career-new", "career-new-many", "career-new-session"], celebration),
-    (["mode-kind", "mode-single", "choice-gamemaster", "choice-solo", "customize", "bundles", "greeting"], choice),
+    (["mode-kind", "mode-single", "choice-gamemaster", "choice-gamemaster-endless", "choice-solo", "customize", "bundles", "greeting"], choice),
     (["supply-notice", "bundles-supply-report", "bundles-no-questions"], supply),
     (["bundles-topics", "cambiazo-topics", "splash-topic"], topics),
     (["level", "select", "game-settings"], table),

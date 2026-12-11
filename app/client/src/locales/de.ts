@@ -309,7 +309,7 @@ export const de = {
     local: "Lokaler Mehrspieler",
     multiAbout: "Alle mit eigenem Controller oder eigener Tastatur",
     multiKey: "E",
-    standard: "Standard",
+    standard: "12 Fragen bis zum Gipfel",
     collab: "Kooperativ",
     versus: "Gegeneinander",
     gamemaster: "Spielleitermodus",

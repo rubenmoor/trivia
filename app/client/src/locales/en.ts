@@ -384,7 +384,7 @@ export const en = {
     local: "Local multiplayer",
     multiAbout: "Everyone with their own controller or keyboard",
     multiKey: "P",
-    standard: "Standard",
+    standard: "12 questions to the top",
     collab: "Co-operative",
     versus: "Competitive",
     gamemaster: "Gamemaster mode",

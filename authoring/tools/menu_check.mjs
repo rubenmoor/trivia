@@ -284,6 +284,35 @@ async function checkSpaceAndLetters() {
   await h.waitFor(`${visibleEl(".level .hint")} || ${visibleEl(".cards .card")}`, "level screen", 30000);
 }
 
+/** Mode → «Endless» → the Player screen; Mode → «Gamemaster mode» → its setup with the Endless switch (decision 870). */
+async function checkEndlessAndGamemaster() {
+  for (const [id, label] of [["solo-endless", "endless"], ["gamemaster", "gamemaster"]]) {
+    at(`${label}: to the mode screen`);
+    await toStart();
+    await key("n");
+    await waitScreen(".mode-screen", "mode screen");
+    if (await onScreen('[data-focus-id="kind-single"]')) {
+      await key("Enter");
+      await sleep(900);
+    }
+    if (!(await h.evaluate(`!!document.querySelector(".mode-screen .separator")`))) throw new Error("no separator before gamemaster mode: " + (await h.evaluate(`document.querySelector(".mode-screen")?.innerText.slice(0, 200)`)));
+    await h.click(`[data-focus-id="mode-${id}"]`);
+    if ((await pressed(`[data-focus-id="mode-${id}"]`)) !== "true") throw new Error(`the click didn't pick ${id}`);
+    await key("Enter");
+    await toPlayer(() => key("Enter"));
+    at(`${label}: player screen`);
+    await key("Enter");
+    await waitScreen(".choice", "choice screen");
+    const sw = await onScreen('[data-focus-id="config-endless"]');
+    if (sw !== (id === "gamemaster")) throw new Error(`${id}: Endless switch ${sw ? "shown" : "missing"}`);
+    if (sw) {
+      await h.click('[data-focus-id="config-endless"]');
+      await sleep(300);
+      if (await onScreen('[data-focus-id="config-levels"]')) throw new Error("the levels row stays with Endless on");
+    }
+  }
+}
+
 /** The pad: X toggles the ring's bundle, A with the ring on a bundle starts. */
 async function checkPadX() {
   at("pad-x: to the bundles screen");
@@ -361,6 +390,9 @@ async function main() {
 
     await checkSpaceAndLetters();
     console.log("space, letter: ok");
+
+    await checkEndlessAndGamemaster();
+    console.log("endless, gamemaster: ok");
 
     await checkPadX();
     console.log("pad-x: ok");

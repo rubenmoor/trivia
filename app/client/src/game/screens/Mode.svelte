@@ -1,6 +1,6 @@
 <script lang="ts">
   // The Mode screens (plans/04-ui-tv-display.md, "Mode"; MD-7, decision 314), right after Start (decision 747): first
-  // «Solo o en grupo» or «Multijugador», then the mode itself: standard or gamemaster mode, or the multiplayer modes in
+  // «Solo o en grupo» or «Multijugador», then the mode itself: «12 questions to the top» or «Endless» | separator | gamemaster mode (decision 870), or the multiplayer modes in
   // two groups (collaborative: rr-coop; competitive: rr-competitive, timed), one pick. Only the built modes show (dev mode
   // shows the unbuilt ones marked, decision 293); with no multiplayer mode to show, the first step is skipped.
   // Preset (modePreset.ts, task 2114): the pick kept for Back, else `?mode=`, else the last mode played (the save's newest
@@ -142,6 +142,7 @@
   {:else if stage === "single"}
     <div class="pick-row" role="radiogroup" data-line>
       {#each SINGLE as m, i (m.id)}
+        {#if m.id === "gamemaster"}<span class="separator" aria-hidden="true"></span>{/if}
         {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, i, () => (pick = m.id))}
       {/each}
     </div>
@@ -223,6 +224,10 @@
   :global(.card) {
     min-width: calc(24 * var(--u));
     max-width: calc(30 * var(--u));
+  }
+  .separator {
+    align-self: stretch;
+    border-left: 2px solid var(--slate-600);
   }
   .local {
     color: var(--sky);
