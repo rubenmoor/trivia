@@ -2,7 +2,7 @@
 import type { GameMode, JokerName } from "../lib/types.ts";
 import { BADGE_NAMES, careerUnlocks } from "./career.ts";
 import { DEFAULT_AGE_GROUP } from "./choice.ts";
-import { BUILT_MODES, gameMode, jokersUsed } from "./game.ts";
+import { BUILT_MODES, baseMode, gameMode, jokersUsed } from "./game.ts";
 import { catKey, categoryOf, isModId, isOurs } from "./pool.ts";
 import { LEVELS, PER_LEVEL } from "./selection.ts";
 import type { EngineData, GameRow, GameState, SaveData } from "./state.ts";
@@ -35,7 +35,7 @@ const bundleAchievement = (bundle: string): AchievementId => `BUNDLE_${bundle.to
 const FIRST_USE: Record<JokerName, AchievementId> = {
   hint: "FIRST_SOPLO", skip: "FIRST_PASO", easier: "FIRST_BAJALE", category: "FIRST_CAMBIAZO", snipe: "FIRST_FRANCOTIRADOR",
 };
-const JOKER_MODES: readonly GameMode[] = ["solo", "endless", "rr-coop", "rr-competitive"];
+const JOKER_MODES: readonly GameMode[] = ["solo", "solo-endless", "rr-coop", "rr-coop-endless", "rr-competitive", "rr-competitive-endless"];
 const MODE_WIN = new Map<GameMode, AchievementId>(ACHIEVEMENTS.flatMap((a) => ("mode" in a ? [[a.mode, a.id]] : [])));
 const MANY = 50;
 const SEEN = 1000;
@@ -78,7 +78,7 @@ export function qualifies(row: GameRow): boolean {
 /** A won row's winning game when it answered the last level right (decision 285); last-standing wins: null. */
 export function towerWin(row: GameRow): GameState | null {
   if (row.result !== "won") return null;
-  const mode = gameMode(row.state);
+  const mode = baseMode(gameMode(row.state));
   if (mode !== "rr-competitive" && mode !== "timed") return row.state;
   const seat = row.seats?.findIndex((s) => s.result === "won") ?? -1;
   const state = mode === "timed"

@@ -3,6 +3,7 @@
   // answerer's tag; with `onnext` (rr-competitive, one seat out, decision 279; endless) «Seguir» instead of Start.
   import { seatDevice } from "../../lib/gamepad.svelte.ts";
   import { t } from "../../lib/i18n.ts";
+  import { baseMode } from "../../lib/api.ts";
   import type { Game } from "../../lib/types.ts";
   import AnswerPanel from "../AnswerPanel.svelte";
   import { consolation } from "../copy.ts";
@@ -37,7 +38,7 @@
   const nobody = $derived(game.session?.mode === "timed");
   /** Endless (task 2455): the ladder only steps down, the game goes on. */
   const endless = $derived(!!game.endless);
-  const knockout = $derived(game.session?.mode === "rr-competitive" && last.seat !== undefined && !endless);
+  const knockout = $derived(!!game.session && baseMode(game.session.mode) === "rr-competitive" && last.seat !== undefined && !endless);
 </script>
 
 <section class="screen result wrong" class:many={(game.session?.seats.length ?? 0) > MANY_SEATS}>

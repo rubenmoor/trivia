@@ -1,5 +1,5 @@
 // The Choice screen's picks, kept in Game.svelte while the Bundles screen follows (plan 151).
-import { CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, STANDARD_JOKERS, type ChoiceBody } from "../lib/api.ts";
+import { CARDS_MAX, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, STANDARD_JOKERS, baseMode, isEndlessMode, type ChoiceBody } from "../lib/api.ts";
 export { isSession } from "../lib/api.ts";
 import type { Pace } from "../engine/choice.ts";
 import type { Difficulty, GameMode, JokerBudget } from "../lib/types.ts";
@@ -21,7 +21,7 @@ export interface ChoiceDraft {
   answers: boolean;
   /** Timed mode (Choice screen). */
   pace: Pace;
-  /** The Endless switch (gamemaster mode only, decision 868; the mode `endless` is always endless). */
+  /** The Endless switch (gamemaster mode only, decision 870; the endless modes are always endless). */
   endless: boolean;
   budget: JokerBudget;
 }
@@ -33,10 +33,10 @@ export const defaultDraft = (mode: GameMode): ChoiceDraft => ({
   budget: { ...STANDARD_JOKERS },
 });
 
-/** Gamemaster mode alone has the Endless switch (decision 868). */
+/** Gamemaster mode alone has the Endless switch (decision 870). */
 export const hasEndless = (mode: GameMode): boolean => mode === "gamemaster";
-/** Endless play: the mode `endless`, or gamemaster mode with its switch on. */
-export const isEndless = (mode: GameMode, switchOn: boolean): boolean => mode === "endless" || (hasEndless(mode) && switchOn);
+/** Endless play: an endless mode, or gamemaster mode with its switch on. */
+export const isEndless = (mode: GameMode, switchOn: boolean): boolean => isEndlessMode(mode) || (hasEndless(mode) && switchOn);
 
 /** The choice's body with the picked bundles (video and audio in every mode, decision 645); the jokers go only when they differ from the standard set (never in timed). */
 export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
@@ -47,10 +47,10 @@ export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
       bundles: [...bundles], levels: d.levels, cards: d.cards, video: d.video, audio: d.audio, answers: d.answers, jokers: { ...d.budget },
     };
   }
-  // endless: the difficulty ladder 1..15 instead of an age group
+  // endless modes: the difficulty ladder 1..15 instead of an age group
   const jokers = d.mode !== "timed" && presetOf(d.jokers) !== "standard" ? { jokers: { ...d.jokers } } : {};
   // rr-competitive: every seat picks its own age group on the Join screen
-  return { ...(endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : d.mode === "rr-competitive" ? {} : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
+  return { ...(endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX } } : baseMode(d.mode) === "rr-competitive" ? {} : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };
 }
 
 export const choiceOf = (d: ChoiceDraft, bundles: string[]): ChoiceBody & { mode: GameMode } => ({ mode: d.mode, ...bodyOf(d, bundles) });

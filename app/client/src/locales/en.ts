@@ -20,12 +20,13 @@ export const rulesEn = {
     end: "Quit from the menu (Esc) to see your points.",
     jokers: "For the whole game:",
   },
-  /** Text for Endless in the multiplayer modes, kept for when they get it (no screen yet). */
+  /** The endless multiplayer modes (decision 870); their screens come with plan 234. */
   endlessCoop: {
     goal: "No levels, no win: the team plays on, taking turns.",
     climb: "Team difficulty: right answers climb, faster in a streak; wrong ones drop.",
     points: "One team score: right = difficulty², wrong = −1.",
     end: "Nobody is out. Quit from the menu (Esc) to see the result.",
+    jokers: "The team shares them:",
   },
   endlessCompetitive: {
     goal: "No levels, no win: everybody plays on in turn, nobody drops out.",
@@ -33,6 +34,7 @@ export const rulesEn = {
     points: "Own points: right = difficulty², wrong = −1.",
     ranks: "Questions use everyone's average difficulty. Rank follows points; ties share a rank.",
     end: "Quit from the menu (Esc): the ranking is final.",
+    jokers: "Every player has their own:",
   },
   solo: {
     goal: "Climb {levels} levels, alone or as one team.",
@@ -826,7 +828,7 @@ export const en = {
     pace_invalid: "pace: normal or hectic",
     cards_invalid: "cards per level: {min} to {max}",
     switch_invalid: "invalid value for {field}",
-    endless_invalid: "endless is a mode, or a switch in gamemaster mode only",
+    endless_invalid: "the Endless switch is for gamemaster mode only",
     mode_unknown: "unknown mode: '{mode}'",
     mode_not_built: "that mode can't be played yet",
     mode_single: "that mode is for one player",

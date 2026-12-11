@@ -21,9 +21,9 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Mode names on the screen reuse `mode.*`.
 
 ## Endless (task 2470)
-- Its own mode `endless` (decision 868: Rules screens: approve the English text and layout?), tile «Endless» on the Mode screen's single-player step, its own rules screen: `rules.endless` (`goal`, `climb`, `points`, `end`, `jokers`), title `rules.name.endless`, jokers card like Standard's.
+- Its own mode `solo-endless` (decision 870, decision 868: Rules screens: approve the English text and layout?), tile «Endless» on the Mode screen's single-player step, its own rules screen: `rules.endless` (`goal`, `climb`, `points`, `end`, `jokers`), title `rules.name.endless`, jokers card like Standard's.
 - Gamemaster mode has Endless as a switch on its Choice screen, not mentioned on that mode's rules screen.
-- Rules for Endless in rr-coop and rr-competitive: `rules.endlessCoop`, `rules.endlessCompetitive`, kept unused (no such mode yet).
+- Rules for `rr-coop-endless` and `rr-competitive-endless`: `rules.endlessCoop`, `rules.endlessCompetitive` (with `jokers`), shown by `Rules.svelte`, no way to reach them on screen yet (plan 234).
 - Reachable from: Rules button (Player), and a «Rules» row in the Esc menu (`game/Overlay.svelte`).
 
 ## Open

@@ -4,7 +4,7 @@
   // the tray, arming, Paso's choice, Cambiazo's picker, Francotirador's aiming, Soplo's notes.
   // Controller: the state, timers and input scopes; the pieces in game/question/.
   import { onMount } from "svelte";
-  import { gameAction } from "../../lib/api.ts";
+  import { baseMode, gameAction } from "../../lib/api.ts";
   import { errorText } from "../../lib/errors.ts";
   import { t } from "../../lib/i18n.ts";
   import { displayName, questionLocale, topicOf } from "../../lib/names.svelte.ts";
@@ -454,7 +454,7 @@
   <Card {question} {swappedBy} {mediaFailed} {sweeping} replayOff={mode !== null} onreplay={replay} />
 
   <aside class="tray">
-    {#if session?.mode === "rr-competitive"}<div class="tray-label">{t("seat.jokers")}<br /><SeatTag {session} seat={session.turn} small /></div>{/if}
+    {#if session && baseMode(session.mode) === "rr-competitive"}<div class="tray-label">{t("seat.jokers")}<br /><SeatTag {session} seat={session.turn} small /></div>{/if}
     <JokerTray
       jokers={submitted ? null : jokers}
       left={jokersLeft}

@@ -1,13 +1,13 @@
 // The save document and transaction helpers of the TS referee (PORT-3, plan 20).
 // SaveData = game.sqlite's tables as JSON plus flags (plan 49); GameState = games.state of the former Python referee.
-import type { Category, Difficulty, ErrorInfo, GameMode, JokerBudget, JokerName, Language, SeatDevice, Supply } from "../lib/types.ts";
+import type { BaseMode, Category, Difficulty, ErrorInfo, GameMode, JokerBudget, JokerName, Language, SeatDevice, Supply } from "../lib/types.ts";
 import type { AgeGroup, Bundle, PoolQuestion } from "./pool.ts";
 import { broadOf, byId, subKey } from "./pool.ts";
 import { pyRepr } from "./pycompat.ts";
 import type { GameCareer, PlayerCareer } from "./career.ts";
 import type { Rng } from "./rng.ts";
 
-export const SAVE_VERSION = 6; // bump authoring/tools/save_file.py's upgrades too (and app/server/save.py VERSION/LISTS until task 765)
+export const SAVE_VERSION = 7; // bump authoring/tools/save_file.py's upgrades too (and app/server/save.py VERSION/LISTS until task 765)
 
 export type { Language };
 
@@ -100,9 +100,14 @@ export const isSeatDevice = (v: unknown): v is SeatDevice =>
 /** The players of a row, in seat order (a one-player game: its player). */
 export const rowPlayers = (row: GameRow): (number | null)[] => row.seats?.map((s) => s.player_id) ?? [row.player_id];
 
+/** An endless mode (decision 870); gamemaster mode's switch is `settings.endless`. */
+export const isEndlessMode = (mode: GameMode): boolean => mode.endsWith("-endless");
+/** The way of playing without the goal: `rr-coop-endless` → `rr-coop`. */
+export const baseMode = (mode: GameMode): BaseMode => mode.replace(/-endless$/, "") as BaseMode;
+
 /** Every game state of a row: rr-competitive's seats' own, else the row's. */
 export const rowStates = (row: GameRow): GameState[] =>
-  row.state.settings.mode === "rr-competitive" && row.seats ? row.seats.flatMap((s) => (s.state ? [s.state] : [])) : [row.state];
+  baseMode(row.state.settings.mode ?? "gamemaster") === "rr-competitive" && row.seats ? row.seats.flatMap((s) => (s.state ? [s.state] : [])) : [row.state];
 
 /** A seat's outcome: its own, else the row's (rr-coop). */
 export const seatResult = (row: GameRow, i: number): GameRow["result"] => row.seats?.[i]?.result ?? row.result;
@@ -199,14 +204,16 @@ export interface GameState {
   repeat: boolean;
   /** timed only. */
   timed?: TimedState;
-  /** Endless mode only (task 2454): the running skill and session points. */
+  /** Endless play only (an endless mode, or gamemaster mode's switch; task 2454): the running skill and session points. */
   endless?: EndlessState;
   /** age_group / bundles / mode: only when the new game's request carried them (plan 27, plan 36);
    * missing mode = gamemaster. `customized`: outside gamemaster mode only. D-88: `difficulty` (then no
    * age_group), `levels` (missing 12), `cards` (missing 4), `video` / `audio` (only false; missing = allowed); D-105: `answers` (only false; missing = on). */
   settings: {
     jokers: JokerBudget; age_group?: string; bundles?: string[]; mode?: GameMode; customized?: boolean;
-    difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false; pace?: "normal"; endless?: true;
+    difficulty?: Difficulty; levels?: number; cards?: number; video?: false; audio?: false; answers?: false; pace?: "normal";
+    /** Gamemaster mode's Endless switch (decision 870); the other modes have their endless modes. */
+    endless?: true;
   };
 }
 
@@ -246,7 +253,7 @@ const ERRORS: Record<string, string | ((p: Params) => string)> = {
     "not enough questions: " +
     (p.levels as Params[]).map((l) => `${l.seat === undefined ? "" : `seat ${l.seat} `}level ${l.level} (difficulty ${l.lo}–${l.hi}): ${l.missing} missing`).join(", "),
   no_questions: "no question for this choice",
-  endless_invalid: "endless is a mode, or a switch in gamemaster mode only",
+  endless_invalid: "the endless switch is for gamemaster mode only; the other modes have their endless modes",
   no_cards: "no cards on the table",
   card_invalid: (p) => `no card ${p.n}`,
   no_question: "no question to answer",

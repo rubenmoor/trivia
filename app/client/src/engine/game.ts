@@ -8,9 +8,9 @@ import { catKey, categoryOf, subKey, subOf } from "./pool.ts";
 import { casefold, pyLen, pySplitJoin, pyTruthy } from "./pycompat.ts";
 import * as selection from "./selection.ts";
 import type { EngineData, GameRow, GameState, Io, Outcome, SaveData, Seat, TimedState } from "./state.ts";
-import { GameError, UNLIMITED, gameLocale, isSeatDevice, newest, nextId, rowPlayers, rowStates, seatResult, transact, trial, withDefaults } from "./state.ts";
+import { GameError, UNLIMITED, baseMode, gameLocale, isEndlessMode, isSeatDevice, newest, nextId, rowPlayers, rowStates, seatResult, transact, trial, withDefaults } from "./state.ts";
 
-export { GameError, UNLIMITED };
+export { GameError, UNLIMITED, baseMode, isEndlessMode };
 export {
   CARDS_MAX, CHOICE_KEYS, DEFAULT_AGE_GROUP, DIFFICULTY_MAX, LEVELS_MAX, QUESTION_MS, CLAIM_MS, STANDARD_JOKERS, defaultChoice,
   gameChoice, rangesFor, resolveChoice,
@@ -19,15 +19,17 @@ export {
 /** Endless games draw at exactly the skill's difficulty: 15 levels of one difficulty each. */
 const ENDLESS_DIFFICULTY = { start: 1, end: DIFFICULTY_MAX };
 
-export const MODES: readonly GameMode[] = ["gamemaster", "solo", "endless", "rr-coop", "rr-competitive", "timed"];
-/** Playable so far (plan 36); the multiplayer modes come with milestone 16. */
-export const BUILT_MODES: readonly GameMode[] = ["gamemaster", "solo", "endless"];
+export const MODES: readonly GameMode[] = [
+  "gamemaster", "solo", "solo-endless", "rr-coop", "rr-coop-endless", "rr-competitive", "rr-competitive-endless", "timed",
+];
+/** Playable so far (plan 36); the multiplayer modes come with milestone 16. An endless mode is built with its base mode. */
+export const BUILT_MODES: readonly GameMode[] = MODES.filter((m) => (["gamemaster", "solo"] as GameMode[]).includes(baseMode(m)));
 
 /** The game's mode; missing = gamemaster (games from before plan 36). */
 export const gameMode = (state: GameState): GameMode => state.settings.mode ?? "gamemaster";
 
 /** A local multiplayer mode (seats, the Join screen; decision 291). */
-export const isSession = (mode: GameMode): boolean => mode !== "solo" && mode !== "gamemaster" && mode !== "endless";
+export const isSession = (mode: GameMode): boolean => baseMode(mode) !== "solo" && mode !== "gamemaster";
 
 /** Undo, skip, joker budget and the other cheats: gamemaster mode only (D-74, D-88). */
 function gamemasterOnly(state: GameState, what: string): void {
@@ -48,7 +50,7 @@ export function actor(row: GameRow, seat: unknown): number {
   if (seat === undefined || seat === null) throw new GameError("seat_missing");
   if (typeof seat !== "number" || !Number.isInteger(seat) || seat < 0 || seat >= row.seats.length) throw new GameError("seat_unknown");
   if (row.seats[seat].out) throw new GameError("seat_out");
-  const mode = gameMode(row.state);
+  const mode = baseMode(gameMode(row.state));
   if ((mode === "rr-coop" || mode === "rr-competitive") && seat !== row.turn) throw new GameError("not_your_turn");
   return seat;
 }
@@ -203,7 +205,7 @@ export function availableFor(save: SaveData, data: EngineData, choice: Choice, b
 /** rr-competitive: what the session's seats hold (no card twice in a session, plan 158): every seat's offered, with
  * `tables` only their tables. The state's own seat in `work` may be stale; its `offered` covers that. */
 function sessionTaken(work: SaveData, state: GameState, tables: boolean): string[] {
-  if (gameMode(state) !== "rr-competitive") return [];
+  if (baseMode(gameMode(state)) !== "rr-competitive") return [];
   return newest(work.games)?.seats?.flatMap((s) => (s.state ? (tables ? s.state.options : s.state.offered) : [])) ?? [];
 }
 
@@ -228,7 +230,7 @@ function draw(
   };
   let drawn = selection.draw(state.level, availableNow(work, state, data), opts);
   // rr-competitive: other seats' past questions rather than none
-  if (drawn === null && gameMode(state) === "rr-competitive") drawn = selection.draw(state.level, availableNow(work, state, data, true), opts);
+  if (drawn === null && baseMode(gameMode(state)) === "rr-competitive") drawn = selection.draw(state.level, availableNow(work, state, data, true), opts);
   if (drawn === null) {
     const [lo, hi] = ranges[state.level - 1];
     throw new GameError("level_empty", { level: state.level, lo, hi });
@@ -291,7 +293,7 @@ export interface ChoiceArgs extends ChoiceInput {
   jokers?: unknown;
   /** rr-competitive: one age group per player, join order; a missing entry = `age_group`. */
   age_groups?: unknown;
-  /** Endless (task 2454; decision 868): the mode `endless`, a switch in gamemaster mode, rr-coop and rr-competitive (engine only); no levels, difficulty follows the answers. */
+  /** Gamemaster mode's Endless switch (decision 870; the other modes have endless modes): no levels, difficulty follows the answers. */
   endless?: unknown;
   /** A session's device kind per player, join order (plan 172); an unknown entry is left out. */
   devices?: unknown;
@@ -354,9 +356,9 @@ export function newGame(
   const locale = data.locale; // the question locale (plan 126): the caller loads its pool
   const { jokers: _, ...rest } = args;
   const mode = args.mode ?? "gamemaster";
-  // decision 868: Endless is a mode of its own; in gamemaster mode a switch
-  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (args.endless && mode !== "gamemaster" && mode !== "endless"))) throw new GameError("endless_invalid");
-  const endless = mode === "endless" || args.endless === true;
+  // decision 870: Endless is a goal (a mode); in gamemaster mode a switch
+  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (args.endless && mode !== "gamemaster"))) throw new GameError("endless_invalid");
+  const endless = mode === "solo-endless" || args.endless === true;
   const choice = resolveChoice(data, endless ? { ...rest, age_group: undefined, difficulty: ENDLESS_DIFFICULTY, levels: DIFFICULTY_MAX } : rest);
   if (!(MODES as unknown[]).includes(mode)) throw new GameError("mode_unknown", { mode: String(mode) });
   if (args.answers !== undefined && mode !== "gamemaster") throw new GameError("gamemaster_only", { action: "answers" });
@@ -374,7 +376,7 @@ export function newGame(
     const state = freshState(args, choice, mode as GameMode, overrides);
     if (endless) {
       state.endless = { skill: 1, points: 0, right_streak: 0, wrong_streak: 0, answered: 0 };
-      state.settings.endless = true;
+      if (mode === "gamemaster") state.settings.endless = true;
       state.settings.levels = DIFFICULTY_MAX;
     }
     deal(work, state, data, io);
@@ -404,15 +406,15 @@ export function newSession(
   if (names.length < MIN_SEATS) throw new GameError("players_too_few", { min: MIN_SEATS });
   if (!isSession(mode as GameMode)) throw new GameError("mode_single", { mode }); // the line above checked it is a mode
   const timed = mode === "timed";
-  const endless = args.endless === true;
-  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (endless && timed))) throw new GameError("endless_invalid");
+  const endless = isEndlessMode(mode as GameMode);
+  if (args.endless !== undefined && (typeof args.endless !== "boolean" || args.endless)) throw new GameError("endless_invalid");
   const src = timed ? { ...args, cards: 0 } : endless ? { ...args, age_group: undefined, difficulty: ENDLESS_DIFFICULTY, levels: DIFFICULTY_MAX } : args;
   const { jokers: _, age_groups, devices, ...rest } = src;
   const choice = resolveChoice(data, rest);
   if (args.answers !== undefined) throw new GameError("gamemaster_only", { action: "answers" });
   if (timed && args.jokers !== undefined) throw new GameError("timed_no_jokers");
   const overrides = args.jokers === undefined ? {} : checkBudget(args.jokers);
-  const competitive = mode === "rr-competitive";
+  const competitive = baseMode(mode as GameMode) === "rr-competitive";
   if (age_groups !== undefined && !Array.isArray(age_groups)) throw new GameError("age_group_unknown", { group: String(age_groups) });
   const groups = (endless ? [] : age_groups ?? []) as unknown[];
   const seatArgs = names.map((_, i) => (groups[i] == null ? rest : { ...rest, age_group: groups[i] }));
@@ -439,8 +441,6 @@ export function newSession(
     if (endless) {
       // rr-coop: the team's skill in `row.state`; rr-competitive: one per seat
       for (const s of competitive ? row.seats!.map((x) => x.state!) : [row.state]) s.endless = { skill: 1, points: 0, right_streak: 0, wrong_streak: 0, answered: 0 };
-      row.state.settings.endless = true;
-      for (const seat of row.seats!) if (seat.state) seat.state.settings.endless = true;
     }
     work.games.push(row);
     if (timed) timedStart(work, row, data, io);

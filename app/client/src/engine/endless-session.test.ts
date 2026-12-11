@@ -15,7 +15,7 @@ const act = (save: SaveData, action: string, body: Record<string, unknown>): Sav
   assert.equal(r.status, 200, JSON.stringify(r.body));
   return r.save;
 };
-const start = (mode: string): SaveData => act(emptySave(), "new", { players: ["Ana", "Ben", "Cleo"], mode, endless: true, bundles: ["base"], dev: true });
+const start = (mode: string): SaveData => act(emptySave(), "new", { players: ["Ana", "Ben", "Cleo"], mode: `${mode}-endless`, bundles: ["base"], dev: true });
 const turn = (save: SaveData, right: boolean): SaveData => {
   const seat = row(save).turn!;
   save = act(save, "pick", { index: 0, seat });
@@ -65,10 +65,10 @@ test("endless rr-competitive: only the answering seat's skill and points change"
   assert.equal(row(save).seats![1].state!.level, 1); // avg 1.17
 });
 
-test("endless: a session's supply covers all 15 difficulty levels; timed refuses it", () => {
+test("endless: a session's supply covers all 15 difficulty levels; no endless timed yet", () => {
   const save = start("rr-coop");
   assert.equal(row(save).state.settings.levels, game.DIFFICULTY_MAX);
   assert.equal(game.supply(emptySave(), data, { ...game.defaultChoice(data), bundles: ["base"], difficulty: { start: 1, end: 15 }, levels: 15 } as never).ok, true);
-  const r = gameAction(emptySave(), data, io(1), "new", { players: ["A", "B"], mode: "timed", endless: true, dev: true });
+  const r = gameAction(emptySave(), data, io(1), "new", { players: ["A", "B"], mode: "timed-endless", dev: true });
   assert.equal(r.status === 200, false);
 });

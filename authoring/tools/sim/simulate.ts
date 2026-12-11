@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { rangesFor } from "../../../app/client/src/engine/choice.ts";
 import {
-  GameError, MODES, STANDARD_JOKERS, answer, claim, joker, newGame, newSession, pick, resolveChoice, show, view, type ChoiceArgs,
+  GameError, MODES, STANDARD_JOKERS, isEndlessMode, answer, claim, joker, newGame, newSession, pick, resolveChoice, show, view, type ChoiceArgs,
 } from "../../../app/client/src/engine/game.ts";
 import { outlook } from "../../../app/client/src/engine/outlook.ts";
 import { subOf } from "../../../app/client/src/engine/pool.ts";
@@ -19,7 +19,7 @@ const NOW = "2026-01-01T00:00:00";
 const NAME = "Sim";
 /** Time between two engine actions: inside every timed deadline. */
 const STEP_MS = 1000;
-const SIM_MODES: readonly string[] = MODES.filter((m) => m !== "gamemaster"); // = report.SIM_MODES
+const SIM_MODES: readonly string[] = MODES.filter((m) => m !== "gamemaster" && !isEndlessMode(m)); // = report.SIM_MODES
 const MULTI = ["rr-coop", "rr-competitive", "timed"]; // = report.SIM_MULTI
 /** Runs stop here if no repeat came yet (`capped`). */
 const MAX_GAMES = 500;

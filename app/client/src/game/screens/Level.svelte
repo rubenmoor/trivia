@@ -7,6 +7,7 @@
   import { seatDevice } from "../../lib/gamepad.svelte.ts";
   import { t } from "../../lib/i18n.ts";
   import type { SessionView } from "../../lib/seats.ts";
+  import { baseMode } from "../../lib/api.ts";
   import type { Game } from "../../lib/types.ts";
   import { milestone } from "../copy.ts";
   import Hearts from "../Hearts.svelte";
@@ -95,7 +96,7 @@
 </section>
 {:else}
 <section class="screen level">
-  {#if session?.mode === "rr-competitive"}
+  {#if session && baseMode(session.mode) === "rr-competitive"}
     <div class="track" style:--seat={seatColor(session.turn)}>
       <div class="own">
         <Tower filled={seatBlocks(session, session.turn, levels)} {levels} />

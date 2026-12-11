@@ -14,19 +14,27 @@
   /** `modal`: opened over the Esc menu (Overlay), which must not get the keys. */
   let { mode, busy, ondone, onback, modal = false }: { mode: GameMode; busy: boolean; ondone: () => void; onback: () => void; modal?: boolean } = $props();
 
-  const KEY = { solo: "solo", endless: "endless", gamemaster: "gamemaster", "rr-coop": "rrCoop", "rr-competitive": "rrCompetitive", timed: "timed" } as const;
-  const NAME = { solo: "mode.standard", endless: "mode.endless", gamemaster: "mode.gamemaster", "rr-coop": "mode.rrCoop", "rr-competitive": "mode.rrCompetitive", timed: "mode.timed" } as const;
+  const KEY = {
+    solo: "solo", "solo-endless": "endless", gamemaster: "gamemaster", "rr-coop": "rrCoop", "rr-coop-endless": "endlessCoop",
+    "rr-competitive": "rrCompetitive", "rr-competitive-endless": "endlessCompetitive", timed: "timed",
+  } as const;
+  const NAME = {
+    solo: "mode.standard", "solo-endless": "mode.endless", gamemaster: "mode.gamemaster", "rr-coop": "mode.rrCoop", "rr-coop-endless": "mode.rrCoop",
+    "rr-competitive": "mode.rrCompetitive", "rr-competitive-endless": "mode.rrCompetitive", timed: "mode.timed",
+  } as const;
   // Bullets per mode, in order (keys of `rules.<mode>`); the first is the lead line.
   const BULLETS = {
     solo: ["goal", "play", "lose", "win"],
-    endless: ["goal", "climb", "points", "end"],
+    "solo-endless": ["goal", "climb", "points", "end"],
+    "rr-coop-endless": ["goal", "climb", "points", "end"],
+    "rr-competitive-endless": ["goal", "climb", "points", "ranks", "end"],
     gamemaster: ["goal", "play", "levels", "difficulty", "media", "jokers", "answers", "end"],
     "rr-coop": ["goal", "play", "lose", "win"],
     "rr-competitive": ["goal", "play", "lose", "win"],
     timed: ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
   } as const satisfies Record<GameMode, readonly string[]>;
-  const hasJokers = $derived(mode === "solo" || mode === "endless" || mode === "rr-coop" || mode === "rr-competitive");
-  const title = $derived(mode === "solo" || mode === "endless" ? t(`rules.name.${mode}`) : t(NAME[mode]));
+  const hasJokers = $derived(mode !== "gamemaster" && mode !== "timed");
+  const title = $derived(mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless") : t(NAME[mode]));
 
   const seconds = (ms: number) => ms / 1000;
   const pace = paceMs("hectic");

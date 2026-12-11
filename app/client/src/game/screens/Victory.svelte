@@ -2,6 +2,7 @@
   // «¡Ganaron!»: the full tower with its crown, the finale fireworks, the last answer. rr-coop: every player on top;
   // rr-competitive: «¡Gana Ana!», the winner's tower big, the others' final tracks (plan 163).
   import { t } from "../../lib/i18n.ts";
+  import { baseMode } from "../../lib/api.ts";
   import type { Game } from "../../lib/types.ts";
   import AnswerPanel from "../AnswerPanel.svelte";
   import Fireworks from "../Fireworks.svelte";
@@ -20,7 +21,7 @@
 
   /** Competitive modes: a quiet finish, no fireworks, smaller title (task 2445). */
   const session = $derived(game.session);
-  const competitive = $derived(session?.mode === "rr-competitive");
+  const competitive = $derived(!!session && baseMode(session.mode) === "rr-competitive");
   const timed = $derived(session?.mode === "timed");
   const winner = $derived(session?.seats.findIndex((x) => x.status === "won") ?? -1);
   /** Won as the last one standing, not at the top (decision 278). */
@@ -59,7 +60,7 @@
     {:else}
       <h1 class="title big gold">{t("screen.victory.title")}</h1>
     {/if}
-    {#if game.session?.mode === "rr-coop"}<p class="milestone">{t("screen.victory.team", { names: seatNames(game.session, TEAM_NAMES) })}</p>
+    {#if game.session && baseMode(game.session.mode) === "rr-coop"}<p class="milestone">{t("screen.victory.team", { names: seatNames(game.session, TEAM_NAMES) })}</p>
     {:else if timed && session && winner >= 0}{#if !standing}<p class="milestone">{t("screen.victory.top", { name: session.seats[winner].player ?? winner + 1 })}</p>{/if}
     {:else if !competitive && game.player}<p class="milestone">{t("screen.victory.top", { name: game.player })}</p>{/if}
     {#if game.last}<AnswerPanel last={game.last} />{/if}

@@ -751,7 +751,7 @@ export const de = {
     pace_invalid: "Tempo: normal oder hektisch",
     cards_invalid: "Karten pro Stufe: {min} bis {max}",
     switch_invalid: "ungültiger Wert für {field}",
-    endless_invalid: "„Endlos“ ist ein eigener Modus, oder ein Schalter nur im Spielleitermodus",
+    endless_invalid: "Den Schalter „Endlos“ gibt es nur im Spielleitermodus",
     mode_unknown: "unbekannter Modus: „{mode}“",
     mode_not_built: "diesen Modus kann man noch nicht spielen",
     mode_single: "dieser Modus ist für einen Spieler",
