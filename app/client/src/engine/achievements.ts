@@ -35,7 +35,7 @@ const bundleAchievement = (bundle: string): AchievementId => `BUNDLE_${bundle.to
 const FIRST_USE: Record<JokerName, AchievementId> = {
   hint: "FIRST_SOPLO", skip: "FIRST_PASO", easier: "FIRST_BAJALE", category: "FIRST_CAMBIAZO", snipe: "FIRST_FRANCOTIRADOR",
 };
-const JOKER_MODES: readonly GameMode[] = ["solo", "rr-coop", "rr-competitive"];
+const JOKER_MODES: readonly GameMode[] = ["solo", "endless", "rr-coop", "rr-competitive"];
 const MODE_WIN = new Map<GameMode, AchievementId>(ACHIEVEMENTS.flatMap((a) => ("mode" in a ? [[a.mode, a.id]] : [])));
 const MANY = 50;
 const SEEN = 1000;

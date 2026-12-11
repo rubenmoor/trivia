@@ -23,7 +23,7 @@ const play = (save: SaveData, right: boolean): SaveData => {
 };
 
 test("endless: starts at difficulty 1 with 0 points; right answers climb, points are the career's d²", () => {
-  let save = act(emptySave(), "new", { player: "Ana", mode: "solo", endless: true, bundles: ["base"] });
+  let save = act(emptySave(), "new", { player: "Ana", mode: "endless", bundles: ["base"] });
   let v = game.view(save, data, io(0))!;
   assert.deepEqual([v.endless!.points, v.endless!.difficulty, v.level], [0, 1, 1]);
   let points = 0;
@@ -39,7 +39,7 @@ test("endless: starts at difficulty 1 with 0 points; right answers climb, points
 });
 
 test("endless: a wrong answer costs a point and drops the skill, never below 1; the game never ends", () => {
-  let save = act(emptySave(), "new", { player: "Ana", mode: "solo", endless: true, bundles: ["base"] });
+  let save = act(emptySave(), "new", { player: "Ana", mode: "endless", bundles: ["base"] });
   for (let n = 0; n < 3; n++) save = play(save, true);
   const high = game.view(save, data, io(0))!.endless!.difficulty;
   save = play(save, false);
@@ -52,10 +52,13 @@ test("endless: a wrong answer costs a point and drops the skill, never below 1; 
   assert.equal(row(save).result, null);
 });
 
-test("endless: skill tops out at the maximum; solo only", () => {
-  let save = act(emptySave(), "new", { player: "Ana", mode: "solo", endless: true, bundles: ["base"] });
+test("endless: skill tops out at the maximum; a mode, or a switch in gamemaster mode only (decision 868)", () => {
+  let save = act(emptySave(), "new", { player: "Ana", mode: "endless", bundles: ["base"] });
   for (let n = 0; n < 25; n++) save = play(save, true);
   assert.equal(game.view(save, data, io(0))!.endless!.difficulty, game.DIFFICULTY_MAX);
-  const r = gameAction(emptySave(), data, io(1), "new", { player: "Ana", mode: "gamemaster", endless: true });
-  assert.equal(r.status === 200, false);
+  const r = gameAction(emptySave(), data, io(1), "new", { player: "Ana", mode: "solo", endless: true });
+  assert.equal(r.status, 409);
+  const g = gameAction(emptySave(), data, io(1), "new", { player: "Ana", mode: "gamemaster", endless: true, bundles: ["base"] });
+  assert.equal(g.status, 200);
+  assert.equal(game.view(g.save!, data, io(0))!.endless!.difficulty, 1);
 });

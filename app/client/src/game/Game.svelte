@@ -489,7 +489,7 @@
       const session = isSession(choice.mode);
       const names = seats.map((x) => x.name ?? "");
       game = await gameAction("new", session
-        ? { ...choice, players: names, devices: seats.map((x) => deviceOf(x.binding)), ...(choice.mode === "rr-competitive" && !choice.endless ? { age_groups: seats.map((x) => x.group) } : {}) }
+        ? { ...choice, players: names, devices: seats.map((x) => deviceOf(x.binding)), ...(choice.mode === "rr-competitive" ? { age_groups: seats.map((x) => x.group) } : {}) }
         : { player: chosen ?? undefined, ...choice });
       if (session && game) bindSession(game.id, seats.map((x) => x.binding));
       await noteRunningOut(choice, runningOut).catch((e) => console.warn("noteRunningOut:", e)); // every start: it prunes too

@@ -1,11 +1,11 @@
 # 27 — Rules screens
 
-**Status:** built (task 2460: Rules screens: write the English rules text for each game mode and build it into the game); English only, awaiting the developer's review of wording and layout; translation follows after approval
+**Status:** built (task 2460); text and layout revised after decision 868 (task 2463), English only, awaiting the developer's second review; translation follows after approval
 
 Every game mode has one full rules screen, the same layout for all. The text says only what is particular to the mode; the basics (pick one of four answers) are taken as known.
 
 ## Screen
-- `game/screens/Rules.svelte`, screen name `Rules` (mods can replace it): title = mode name + «Rules», four blocks (goal, how it goes, how it ends, jokers), «Back» and «Got it» (primary, Enter/A).
+- `game/screens/Rules.svelte`, screen name `Rules` (mods can replace it): title = mode name + «Rules» (solo: «Standard game mode: Rules», decision 868), one bullet card per mode (lead line + bullets) and, on solo/rr-coop/rr-competitive, a «Jokers» card with every joker's rule and count (`rules.jokersTitle`, `joker.*.rule`), «Back» and «Got it» (primary, Enter/A).
 - Numbers come from the engine, never typed into strings: levels `LEVELS`, cards `PER_LEVEL`, jokers `STANDARD_JOKERS` with the joker names from `joker.*.name`, lives `LIVES`, seconds `QUESTION_MS`, `CLAIM_MS` and the hint time of `paceMs("hectic")` (`engine/choice.ts`, `engine/selection.ts`).
 - Facts were taken from the code (`engine/game.ts`), not from older plan text.
 
@@ -16,17 +16,15 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Wiring in `game/Game.svelte` (`modePicked`, `rulesDone`, `openRules`).
 
 ## Strings
-- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
-- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`, endless block included) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
+- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `endless`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
+- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
 - Mode names on the screen reuse `mode.*`.
 
-## Endless (task 2459)
-- Switch of solo, co-op and competitive (decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points); never timed or Gamemaster.
-- One extra block «With the Endless switch» under the four blocks of those modes, always shown: the switch is set after the Rules button's screens, so the text can't depend on it. `rules.endless.{solo,coop,competitive}`, ≤ 12 words per bullet.
-- Solo: no levels or win; right answers raise the difficulty, faster in a streak, wrong ones lower it; points as the career (right = difficulty², wrong = −1); ends when quitting from the Esc menu, then points shown.
-- Co-operative: the same with one team difficulty and one team score; nobody is out.
-- Competitive: own difficulty (faster in a streak) and points per player; questions use the average difficulty; rank by points, ties share a rank; nobody drops out.
-- Reachable from: Rules button (Player, Join) and a «Rules» row in the Esc menu (`game/Overlay.svelte`, any mode, over the menu like Credits).
+## Endless (task 2470)
+- Its own mode `endless` (decision 868: Rules screens: approve the English text and layout?), tile «Endless» on the Mode screen's single-player step, its own rules screen: `rules.endless` (`goal`, `climb`, `points`, `end`, `jokers`), title `rules.name.endless`, jokers card like Standard's.
+- Gamemaster mode has Endless as a switch on its Choice screen, not mentioned on that mode's rules screen.
+- Rules for Endless in rr-coop and rr-competitive: `rules.endlessCoop`, `rules.endlessCompetitive`, kept unused (no such mode yet).
+- Reachable from: Rules button (Player), and a «Rules» row in the Esc menu (`game/Overlay.svelte`).
 
 ## Open
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.

@@ -19,15 +19,15 @@ export {
 /** Endless games draw at exactly the skill's difficulty: 15 levels of one difficulty each. */
 const ENDLESS_DIFFICULTY = { start: 1, end: DIFFICULTY_MAX };
 
-export const MODES: readonly GameMode[] = ["gamemaster", "solo", "rr-coop", "rr-competitive", "timed"];
+export const MODES: readonly GameMode[] = ["gamemaster", "solo", "endless", "rr-coop", "rr-competitive", "timed"];
 /** Playable so far (plan 36); the multiplayer modes come with milestone 16. */
-export const BUILT_MODES: readonly GameMode[] = ["gamemaster", "solo"];
+export const BUILT_MODES: readonly GameMode[] = ["gamemaster", "solo", "endless"];
 
 /** The game's mode; missing = gamemaster (games from before plan 36). */
 export const gameMode = (state: GameState): GameMode => state.settings.mode ?? "gamemaster";
 
 /** A local multiplayer mode (seats, the Join screen; decision 291). */
-export const isSession = (mode: GameMode): boolean => mode !== "solo" && mode !== "gamemaster";
+export const isSession = (mode: GameMode): boolean => mode !== "solo" && mode !== "gamemaster" && mode !== "endless";
 
 /** Undo, skip, joker budget and the other cheats: gamemaster mode only (D-74, D-88). */
 function gamemasterOnly(state: GameState, what: string): void {
@@ -291,7 +291,7 @@ export interface ChoiceArgs extends ChoiceInput {
   jokers?: unknown;
   /** rr-competitive: one age group per player, join order; a missing entry = `age_group`. */
   age_groups?: unknown;
-  /** Endless (task 2454): solo, rr-coop, rr-competitive; no levels, difficulty follows the answers. */
+  /** Endless (task 2454; decision 868): the mode `endless`, a switch in gamemaster mode, rr-coop and rr-competitive (engine only); no levels, difficulty follows the answers. */
   endless?: unknown;
   /** A session's device kind per player, join order (plan 172); an unknown entry is left out. */
   devices?: unknown;
@@ -354,8 +354,9 @@ export function newGame(
   const locale = data.locale; // the question locale (plan 126): the caller loads its pool
   const { jokers: _, ...rest } = args;
   const mode = args.mode ?? "gamemaster";
-  const endless = args.endless === true;
-  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (endless && mode !== "solo"))) throw new GameError("endless_invalid");
+  // decision 868: Endless is a mode of its own; in gamemaster mode a switch
+  if (args.endless !== undefined && (typeof args.endless !== "boolean" || (args.endless && mode !== "gamemaster" && mode !== "endless"))) throw new GameError("endless_invalid");
+  const endless = mode === "endless" || args.endless === true;
   const choice = resolveChoice(data, endless ? { ...rest, age_group: undefined, difficulty: ENDLESS_DIFFICULTY, levels: DIFFICULTY_MAX } : rest);
   if (!(MODES as unknown[]).includes(mode)) throw new GameError("mode_unknown", { mode: String(mode) });
   if (args.answers !== undefined && mode !== "gamemaster") throw new GameError("gamemaster_only", { action: "answers" });

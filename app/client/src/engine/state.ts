@@ -246,7 +246,7 @@ const ERRORS: Record<string, string | ((p: Params) => string)> = {
     "not enough questions: " +
     (p.levels as Params[]).map((l) => `${l.seat === undefined ? "" : `seat ${l.seat} `}level ${l.level} (difficulty ${l.lo}–${l.hi}): ${l.missing} missing`).join(", "),
   no_questions: "no question for this choice",
-  endless_invalid: "endless is a switch for solo, rr-coop and rr-competitive only",
+  endless_invalid: "endless is a mode, or a switch in gamemaster mode only",
   no_cards: "no cards on the table",
   card_invalid: (p) => `no card ${p.n}`,
   no_question: "no question to answer",

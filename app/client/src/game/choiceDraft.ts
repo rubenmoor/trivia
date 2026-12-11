@@ -21,7 +21,7 @@ export interface ChoiceDraft {
   answers: boolean;
   /** Timed mode (Choice screen). */
   pace: Pace;
-  /** The Endless switch (solo, rr-coop, rr-competitive). */
+  /** The Endless switch (gamemaster mode only, decision 868; the mode `endless` is always endless). */
   endless: boolean;
   budget: JokerBudget;
 }
@@ -33,19 +33,21 @@ export const defaultDraft = (mode: GameMode): ChoiceDraft => ({
   budget: { ...STANDARD_JOKERS },
 });
 
-/** The modes with the Endless switch (task 2457): not gamemaster, not timed. */
-export const hasEndless = (mode: GameMode): boolean => mode === "solo" || mode === "rr-coop" || mode === "rr-competitive";
+/** Gamemaster mode alone has the Endless switch (decision 868). */
+export const hasEndless = (mode: GameMode): boolean => mode === "gamemaster";
+/** Endless play: the mode `endless`, or gamemaster mode with its switch on. */
+export const isEndless = (mode: GameMode, switchOn: boolean): boolean => mode === "endless" || (hasEndless(mode) && switchOn);
 
 /** The choice's body with the picked bundles (video and audio in every mode, decision 645); the jokers go only when they differ from the standard set (never in timed). */
 export function bodyOf(d: ChoiceDraft, bundles: string[]): ChoiceBody {
+  const endless = isEndless(d.mode, d.endless);
   if (d.mode === "gamemaster") {
     return {
-      ...(d.custom ? { difficulty: { ...d.difficulty } } : { age_group: d.group }),
+      ...(endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : d.custom ? { difficulty: { ...d.difficulty } } : { age_group: d.group }),
       bundles: [...bundles], levels: d.levels, cards: d.cards, video: d.video, audio: d.audio, answers: d.answers, jokers: { ...d.budget },
     };
   }
   // endless: the difficulty ladder 1..15 instead of an age group
-  const endless = hasEndless(d.mode) && d.endless;
   const jokers = d.mode !== "timed" && presetOf(d.jokers) !== "standard" ? { jokers: { ...d.jokers } } : {};
   // rr-competitive: every seat picks its own age group on the Join screen
   return { ...(endless ? { difficulty: { start: 1, end: DIFFICULTY_MAX }, endless: true as const } : d.mode === "rr-competitive" ? {} : { age_group: d.group }), bundles: [...bundles], video: d.video, audio: d.audio, ...(d.mode === "timed" ? { pace: d.pace } : {}), ...jokers };

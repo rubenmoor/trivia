@@ -87,7 +87,7 @@ export interface Player {
 export type JokerName = "hint" | "skip" | "easier" | "category" | "snipe";
 
 /** 13-game-modes.md "Implementation notes"; plan 36 builds `gamemaster` and `solo`. */
-export type GameMode = "gamemaster" | "solo" | "rr-coop" | "rr-competitive" | "timed";
+export type GameMode = "gamemaster" | "solo" | "endless" | "rr-coop" | "rr-competitive" | "timed";
 /** A session seat's device kind, kept in the save for a restart (plan 172): a pad (no index, numbering changes), keyboard
  * and mouse, keyboard-only round-robin, a keyboard-only `timed` claim key. */
 export type SeatDevice = "pad" | "kbm" | "shared" | { key: string };
