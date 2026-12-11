@@ -121,3 +121,33 @@ One native speaker per launch catalog (`es` the family, `es-ES`, `en`, `de`), ar
 - Native playtest skipped for both (decisions 799, 801; native review is for later, decision 781): the zh catalogs, style guides (`locales/style/zh-*.md`) and joker names are as drafted; joker names stay revisable by a later volunteer read (catalog, glossary, Steam VDF blocks).
 - Steam's floating keyboard with a Chinese name: deferred (decisions 803, 804, decision 125); names go in by IME or the Latin pad picker.
 - CJK playtest rows for a later native pass: glyphs everywhere, Latin keys with an IME installed, name entry by IME / on-screen keyboard, `chinese-base` the only base offered in zh.
+
+## Audit 2026-12 (task 2488, plan 235)
+Result of the audit that feeds the translation tasks (`task 2489`, `task 2490`). Looked at 2026-12-11 with `check-literals.mjs` (stricter check, `--temporary` listing), a throw-away script over all catalogs (leaf equal to `en` ignoring `SAME_OK`, wrong-language characters and words, plural keys, array lengths, words shared with `en`), `rg` over `app/client/src`, `app/desktop`, `app/server`, `authoring/ui/src/print`. No translating in the audit.
+
+### Catalog leaves per locale (key → current text)
+- Count: 607 leaves in `es`, `en`, `de`, `zh-Hans`, `zh-Hant`; `es-ES` 57 own leaves (inherits `es`), none redundant (none equals `es`)
+- `rules.*`: 63 leaves English in `es`, `de`, `zh-Hans`, `zh-Hant` (and `es-ES` by inheritance), one line, owned by `task 2464: Rules screens: translate the approved rules text into every UI language` (temporary exception, listed by `check-literals.mjs --temporary`)
+- `es` (outside rules): none untranslated; same as `en` only `app.title` «Trivia», `overlay.mods`, `mods.open`, `mods.title` «Mods», `consent.no` «No», `credits.audio` «Audio», `credits.video` «Video», `screen.start.name` «Trivia» (all valid) and shortcut keys
+- `es-ES`: none
+- `de` (outside rules): none by the check; to decide in `task 2489`: `screen.timed.suddenDeath` «Sudden Death» (en «Sudden death»; English loanword, not a `SAME_OK` entry because the case differs; keep or German term)
+- `zh-Hans`, `zh-Hant` (outside rules): none; Latin text only where meant (`app.title`, `picker.letters`, file names `mod.json`, `--no-mods`, `trivia-media sync`, key letters); `screen.player.teamNames` has 102 names, `en` 100 (harmless)
+- By eye, all catalogs against `en`: no English or Spanish words inside translated leaves, no Spanish characters in `de`, no German in `es`, no kana/hangul in zh, plural keys match (`one`/`other`; zh `other`), array lengths match (except the team names above)
+- `SAME_OK` entries checked: `app.title`, `overlay.mods`, `mods.open`/`mods.title`, `consent.no` (es/en «No»), `credits.audio`/`credits.video`, `screen.start.name`/`close`, `standings.team`/`seat.team` (de «Team»), `overlay.soundtrack` (de «Soundtrack»), `credits.version` (de «Version {version}»), `mods.kind.code` (de «Code»), `configure.presets.standard` (de «Standard»), `screen.player.placeholder` (de «Name»), `picker.letters` (zh), `.key`/`Key$`: each the same word in that language; `consent.no` and `screen.start.close` only match in `es`/`en`, nothing to change
+
+### Text outside the catalogs (file:line → text)
+- `app/client/src/game/EffectsDemo.svelte:38` «elegir (se guarda)», `:74` «grabado»: the `/?efectos` dev aid, skipped by the check on purpose (UI-10); not player text, stays
+- `app/client/index.html:2` `<html lang="es">`, `:6` `<title>Trivia</title>`: runtime sets `document.title = t("app.title")` and the language; static values only before load, stays
+- Error codes without catalog text: shown in the corner as the engine's English fallback message, or the code (`errors.ts`): `already_paused`, `answer_invalid`, `budget_invalid`, `budget_unknown_joker`, `card_invalid`, `claim_first`, `claim_taken`, `flag_invalid`, `joker_unknown`, `language_unknown`, `no_cards`, `no_game`, `no_question`, `not_expired`, `not_found`, `nothing_to_undo`, `not_paused`, `not_shown`, `not_your_claim`, `server_error`, `skip_not_question`, `timed_no_jokers`, `timed_only` (raised in `app/client/src/engine/game.ts`, `choice.ts`, `api.ts`, `app/client/src/lib/api.ts:80,92`, `lib/engine.ts:141`); mostly protocol errors a player's UI can't trigger; `task 2490` decides which need a catalog text
+- `app/client/src/lib/engine.ts:56`, `http.ts:47`, `data.ts:15`: English failure messages («can't load the game», «server not reachable», «run `qgen export`?») that reach the error line; developer-facing
+- `app/client/src/engine/save.ts` (`throw new Error("save must be a JSON object")` and similar, lines 37–204): English messages of a bad save or flag; shown only through `flag_invalid` / `bad_save`
+- `app/desktop/main.mjs:217` and `:253` `showErrorBox("¡Trivia!", …)`: Spanish-punctuated name plus English argument errors (`:141`–`:153`) and stack; `:575` message box title «¡Trivia!» (`--check-mod` and similar output on Windows); `:62` `windowTitle()` «¡Trivia!» / «¡Trivia! Demo» (window and Steam overlay title); `:716`–`:720` «client not built: run …» (developer message); the window title is the same in every language
+- `app/desktop/achievements/*.svg`: only numerals (`100`, `1K`) as text; achievement names and descriptions live in Steamworks, not in the repo
+- `/comodines` (`authoring/ui/src/print/JokerCards.svelte`): every text from the catalog of `?lang=` (`cards.*`, `joker.*`); only `<b>100 %</b>` (line 51) is literal; no gap
+- `aria-*`, `title`, `alt`, `placeholder` in `app/client/src/game/**/*.svelte`: only `aria-hidden`, `aria-checked`, `aria-pressed`, `role`, `aria-labelledby` ids, empty `alt=""`, `Hearts.svelte:23` `aria-label="{lives}/{LIVES}"` (numbers), `Start.svelte:78` `title={name}` (player names), `Mods.svelte:228` built from catalog keys; `label` of `GameSettings.svelte:128` and `Choice.svelte:333` comes from the caller; no literal text
+- `PLACEHOLDER(<task id>)` texts: none on screen or in a catalog; in code only `Hearts.svelte:2` and `theme.css:359` (task 1453, look and pulses), `app/desktop/main.mjs:320` (task 1479), `:661`, `electron-builder.yml:13`, `lag-probe.html:2` (task 1486): code comments, no player text; `check-literals.mjs` `TEMPORARY` (task 2464)
+
+### Cheap checks the literals check could add (follow-ups, not built here)
+- Dynamic attributes: `aria-label={…}` / `title={…}` / `placeholder={…}` with a template or string literal (today only quoted attribute values are seen)
+- `throw new Error("…")` / `new GameError(code, …)` codes against `error.*` keys in `en.ts` (the list above)
+- `app/desktop/*.mjs`: `showErrorBox` / `showMessageBox` / `title:` literals
