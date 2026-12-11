@@ -85,7 +85,7 @@ function telemetryGame(u: Unit, from: number, data: EngineData, mods: boolean): 
   const state = unitState(u);
   const mode = row.state.settings.mode ?? gameMode(row.state);
   const result = u.seat === undefined ? row.result : seatResult(row, u.seat);
-  const timed = mode === "timed";
+  const timed = baseMode(mode) === "timed";
   const choice = gameChoice(state, data);
   const levels = state.settings.levels ?? LEVELS;
   const slice = state.history.slice(from);
