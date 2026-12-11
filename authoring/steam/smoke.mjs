@@ -37,7 +37,7 @@ import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { earned } from "../../app/client/src/engine/achievements.ts";
-import { BUILT_MODES, DEFAULT_AGE_GROUP, answer, claim, gameMode, jokersUsed, pick, show } from "../../app/client/src/engine/game.ts";
+import { BUILT_MODES, DEFAULT_AGE_GROUP, answer, claim, gameMode, jokersUsed, pick, show, view } from "../../app/client/src/engine/game.ts";
 import { gameChoice } from "../../app/client/src/engine/choice.ts";
 import { LEVELS } from "../../app/client/src/engine/selection.ts";
 import { UI_LANGS } from "../../app/client/src/lib/i18n.ts";
@@ -903,7 +903,8 @@ async function setup(r) {
 
 /** `expr` holds, then a moment for the screen's transition (input waits while it runs). */
 async function ready(expr, what, ms = 30000) {
-  await h.waitFor(expr, what, ms);
+  // the next screen mounts under the black veil while its media preloads; input counts only once it lifts
+  await h.waitFor(`${expr} && !document.querySelector(".black.on")`, what, ms);
   await sleep(1000);
 }
 
@@ -932,7 +933,7 @@ async function turn(r, right, off) {
   if (r.endless) {
     // no win, no knockout: the standings after the answer, then on to the next seat
     await ready(visibleEl(right ? ".title.good" : ".title.bad"), "answer screen");
-    await standings(r, g);
+    await standings(r, after);
     if (g.result !== null) throw new Error(`endless session result ${g.result}`);
     await rebind(r, g.turn);
     await press(r, g.turn, "confirm");
@@ -960,15 +961,29 @@ const pointsOf = (g, i) => g.seats[i].points ?? stateOf(g, i).endless.points;
 /** A number on screen, the minus sign as ASCII. */
 const NUM = `(s) => Number(s.replace(/\u2212/g, "-").match(/-?[0-9]+/)[0])`;
 
-/** Endless: the standings on the answer screen show the save's points and ranks (ties share, 1·2·2·4; rr-coop: the team's points). */
-async function standings(r, g) {
+/** Endless ranks from the save's points, ties shared (1, 2, 2, 4; decision 867); timed: only first place is the best
+ * seats still in, the rest by points after them (decision 877). */
+function ranksOf(g, timed) {
   const pts = g.seats.map((_, i) => pointsOf(g, i));
-  const want = r.mode === "rr-coop" ? pts[0] : pts.map((p, i) => [i, pts.filter((x) => x > p).length + 1, p]);
+  const top = g.seats.map((s, i) => timed && !s.out && pts[i] === Math.max(...pts.filter((_, j) => !g.seats[j].out)));
+  const tops = top.filter(Boolean).length;
+  return pts.map((p, i) => (top[i] ? 1 : 1 + tops + pts.filter((x, j) => !top[j] && x > p).length));
+}
+
+/** Endless: the standings after an answer show the save's points and ranks (rr-coop: the team's points); the engine's
+ * view ranks as `ranksOf`. */
+async function standings(r, save) {
+  const g = row(save);
+  const pts = g.seats.map((_, i) => pointsOf(g, i));
+  const ranks = ranksOf(g, r.mode === "timed");
+  const engine = view(save, data, io()).session.seats.map((s) => s.rank);
+  if (engine.join() !== ranks.join()) throw new Error(`engine ranks ${engine.join(", ")}, want ${ranks.join(", ")}`);
+  const want = r.mode === "rr-coop" ? pts[0] : pts.map((p, i) => [i, ranks[i], p]);
   const read = r.mode === "rr-coop"
     ? `(${NUM})(document.querySelector('[data-standings="team"] b').textContent)`
     : `[...document.querySelectorAll('[data-standings="rows"] .row')].map((li) => [Number(li.dataset.seat), Number(li.querySelector(".rank").textContent), (${NUM})(li.querySelector(".pts").textContent)]).sort((a, b) => a[0] - b[0])`;
   at(`${r.label}: standings`);
-  await untilEqual(read, want, "standings");
+  await untilEqual(read, want, "standings", 15000);
   console.log(`  ${r.label}: standings ${JSON.stringify(want)}`);
 }
 
@@ -1030,6 +1045,7 @@ async function claims(r, seat, how, off) {
   const h0 = row(after).state.history[n];
   if (h0.seat !== seat || h0.correct !== (how === "right") || !!h0.timeout !== (how === "timeout"))
     throw new Error(`question ${n + 1}: ${JSON.stringify(h0)}, want seat ${seat} ${how}`);
+  if (r.endless) await standings(r, after);
   await advance(r, seat);
   if (r.endless && row(after).seats[seat].out) throw new Error(`seat ${seat} out after a wrong answer (endless)`);
   if (!r.endless && how !== "right" && !row(after).seats[seat].out) throw new Error(`seat ${seat} not out`);
@@ -1058,6 +1074,7 @@ async function unclaimed(r) {
   const after = await saved((s) => row(s).state.history.length > n, "unclaimed question ended", 90000);
   const h0 = row(after).state.history[n];
   if (h0.seat !== undefined || h0.correct === true) throw new Error(`unclaimed question: ${JSON.stringify(h0)}`);
+  await standings(r, after);
   await advance(r, 0);
   return after;
 }
@@ -1101,7 +1118,11 @@ async function ended(r, end) {
 /** Endless has no win: quit through the Esc menu to the summary; the row is abandoned and the page of each seat's badges follows. */
 async function endedEndless(r) {
   at(`${r.label}: menu, back to Start`);
-  if (r.mode === "timed") await ready(visibleEl(".timed-screen .answers"), "next question"); // past a round screen
+  if (r.mode === "timed") {
+    await shown(row(await saved(() => true, "save")).state.history.length); // past a round screen
+    await strip(r, row(await saved(() => true, "save"))); // the last answer's points and hearts
+    await sleep(1000);
+  }
   await key("Escape");
   await h.waitFor(visibleEl(".overlay .menu"), "menu");
   const item = await h.evaluate(`[...document.querySelectorAll(".overlay .menu button[data-item]")].find((b) => b.textContent.includes("Volver al menú principal"))?.dataset.item ?? null`);
