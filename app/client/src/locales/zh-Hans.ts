@@ -295,6 +295,8 @@ export const zhHans = {
   rules: {
     title: "规则",
     open: "规则",
+    titleOf: "{name}：{rules}",
+    endlessSuffix: "{name}（{endless}）",
     gotIt: "明白了",
     name: { solo: "标准模式", endless: "无尽模式" },
     jokersTitle: "锦囊",

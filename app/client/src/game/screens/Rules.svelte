@@ -39,7 +39,7 @@
   const hasJokers = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
   const title = $derived(
     mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless")
-    : mode === "rr-coop-endless" || mode === "rr-competitive-endless" || mode === "timed-endless" ? `${t(NAME[mode])} (${t("mode.endless")})` : t(NAME[mode]));
+    : mode === "rr-coop-endless" || mode === "rr-competitive-endless" || mode === "timed-endless" ? t("rules.endlessSuffix", { name: t(NAME[mode]), endless: t("mode.endless") }) : t(NAME[mode]));
 
   const seconds = (ms: number) => ms / 1000;
   const pace = paceMs("hectic");
@@ -74,7 +74,7 @@
 </script>
 
 <section class="rules" bind:this={section}>
-  <h1 class="title">{title}: {t("rules.title")}</h1>
+  <h1 class="title">{t("rules.titleOf", { name: title, rules: t("rules.title") })}</h1>
   <div class="blocks">
     <ul class="block glass-light">
       {#each BULLETS[mode] as id, i (id)}

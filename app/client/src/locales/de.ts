@@ -300,6 +300,8 @@ export const de = {
   rules: {
     title: "Regeln",
     open: "Regeln",
+    titleOf: "{name}: {rules}",
+    endlessSuffix: "{name} ({endless})",
     gotIt: "Verstanden",
     name: { solo: "Standardspiel", endless: "Endlosmodus" },
     jokersTitle: "Joker",
