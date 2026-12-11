@@ -34,7 +34,7 @@
     "rr-coop": ["goal", "play", "lose", "win"],
     "rr-competitive": ["goal", "play", "lose", "win"],
     timed: ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
-    "timed-endless": ["claim", "points", "climb", "count", "hearts", "out", "end"],
+    "timed-endless": ["claim", "points", "time", "unclaimed", "chill", "climb","count", "hearts", "out", "end"],
   } as const satisfies Record<GameMode, readonly string[]>;
   const hasJokers = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
   const title = $derived(
