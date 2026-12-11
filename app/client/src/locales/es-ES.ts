@@ -33,8 +33,18 @@ export const esES = {
     media: "Imágenes, audio y vídeo de las preguntas",
     video: "Vídeo",
     achievements: "Iconos de logros de Steam",
+    failed: "No se han podido cargar los créditos.",
   },
   mods: {
+    crashed: "El último inicio con mods no terminó. Se ha iniciado sin mods. Activos entonces: {mods}.",
+    crashedUnknown: "El último inicio con mods no terminó. Se ha iniciado sin mods.",
+    failed: "No se ha podido guardar la lista de mods.",
+    warning: {
+      load_failed: "El script no ha cargado",
+      setup_failed: "Ha fallado al iniciar",
+      timeout: "Ha tardado demasiado en iniciar",
+      hook_failed: "Un cambio del mod ha fallado",
+    },
     held: { one: "1 mod encontrado, apagado hasta que lo permitáis", other: "{n} mods encontrados, apagados hasta que los permitáis" },
     empty: "No hay mods. Suscribíos a mods en el Workshop de Steam o poned carpetas de mods en la carpeta local de mods; la guía de modding explica dónde.",
     notice: {
@@ -77,6 +87,9 @@ export const esES = {
     },
     timed: {
       ready: "¡Preparaos!",
+      wrong: "{name} ha fallado",
+      timeUp: "Se ha acabado el tiempo",
+      ranOut: "A {name} se le ha acabado el tiempo",
     },
     victory: {
       title: "¡Habéis ganado!",
@@ -85,6 +98,7 @@ export const esES = {
     },
     question: {
       prompt: "Elegid una respuesta",
+      sendFailed: "No se ha podido enviar la respuesta: {error}",
     },
   },
   copy: {
@@ -124,12 +138,19 @@ export const esES = {
       ],
     },
   },
+  save: {
+    corrupt: "El archivo de la partida guardada está dañado. Se ha guardado como copia de seguridad en {path} y empieza una partida nueva.",
+    newer: "El archivo de la partida guardada es de una versión más nueva del juego. Se ha guardado como copia de seguridad en {path} y empieza una partida nueva.",
+  },
   error: {
+    save_locked: "No se ha podido guardar. Se intenta de nuevo con la próxima jugada.",
+    bad_save: "No se ha podido guardar la partida. El juego sigue.",
     category_same: "ya estáis en ese tema",
     snipe_no_repeat: "si dais a la correcta, no quedan preguntas para repetir el nivel",
     claim_taken: "otro jugador ya ha reclamado esta pregunta",
     not_your_claim: "esta pregunta la ha reclamado otro jugador",
     not_expired: "todavía no se ha acabado el tiempo",
+    server_error: "algo ha fallado en el juego",
     joker_spent: {
       hint: "ya no os quedan Soplos",
       skip: "ya no os queda ningún Paso y fuera",
