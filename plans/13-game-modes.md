@@ -58,7 +58,16 @@ Today's overlay (`Overlay.svelte`) grows into the menu, in two visibly separate 
 - Customization possible but discouraged: no configure screen, only a small "Customize game" button on the age group screen; a customized game earns no achievements.
 
 ### Endless (`solo-endless`, `rr-coop-endless`, `rr-competitive-endless`, `timed-endless`; task 2454)
-Endless is a goal, not a switch (decision 870: Endless is a goal, not a switch (except in Gamemaster mode)): each way of playing has an endless mode, `<base>-endless` (`MODES`; `baseMode()` / `isEndlessMode()` in `engine/state.ts`; an endless mode is built with its base mode); only Gamemaster mode keeps a switch (`settings.endless`, `new`'s `endless: true`, refused with `endless_invalid` on any other mode; `Choice.svelte` toggle, not on its rules screen; undo restores skill, points and streaks). No levels to clear, no win, no loss; it runs until the players quit (`timed-endless`: until one player is left, below). The endless modes count as their own modes (seen events, `rules_seen`, telemetry); save version 7 maps the old flag on solo, rr-coop, rr-competitive and the old mode `endless` to them. Engine (`engine/game.ts` `endlessStep`, `engine/endless.test.ts`); the rest follows below as specced, not built.
+Endless is a goal, not a switch (decision 870: Endless is a goal, not a switch (except in Gamemaster mode)): each way of playing has an endless mode, `<base>-endless` (`MODES`; `baseMode()` / `isEndlessMode()` in `engine/state.ts`; an endless mode is built with its base mode); only Gamemaster mode keeps a switch (`settings.endless`, `new`'s `endless: true`, refused with `endless_invalid` on any other mode; `Choice.svelte` toggle, not on its rules screen; undo restores skill, points and streaks). No levels to clear, no win, no loss; it runs until the players quit (`timed-endless`: until one player is left, below). The endless modes count as their own modes (seen events, `rules_seen`, telemetry); save version 7 maps the old flag on solo, rr-coop, rr-competitive and the old mode `endless` to them. Engine (`engine/game.ts` `endlessStep`, `engine/endless.test.ts`), screens and rules text built; details below.
+
+| Way of playing | «12 questions to the top» | «Endless» |
+|---|---|---|
+| Alone or as one team | `solo` | `solo-endless` |
+| Co-operative: taking turns | `rr-coop` | `rr-coop-endless` |
+| Competitive: taking turns | `rr-competitive` | `rr-competitive-endless` |
+| Competitive: simultaneous | `timed` | `timed-endless` |
+| Gamemaster mode | `gamemaster` | `gamemaster` + flag `settings.endless: true` |
+
 - Difficulty: a running skill 1..15 (`state.endless.skill`, fractional); the table is drawn at exactly `round(skill)` (`level` = that, 15 levels of one difficulty each, `settings.difficulty` 1..15). Starts at 1.
 - Right: skill += 0.5 + 0.25 per right answer in a row (cap 1.5). Wrong: skill −= 1 + 0.5 per wrong answer in a row (cap 2.5). Clamped to 1..15; a streak lifts or drops faster, a lone slip costs less than a streak earned.
 - Points: the career's (+d² right, −1 wrong; `career.ts`), from 0 per session; may go below 0. `view().endless` = `{points, difficulty, answered, right_streak}`.
