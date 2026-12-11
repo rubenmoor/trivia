@@ -37,7 +37,9 @@
     "timed-endless": ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
   } as const satisfies Record<GameMode, readonly string[]>;
   const hasJokers = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
-  const title = $derived(mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless") : t(NAME[mode]));
+  const title = $derived(
+    mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless")
+    : mode === "rr-coop-endless" || mode === "rr-competitive-endless" ? `${t(NAME[mode])} (${t("mode.endless")})` : t(NAME[mode]));
 
   const seconds = (ms: number) => ms / 1000;
   const pace = paceMs("hectic");
