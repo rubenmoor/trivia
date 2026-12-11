@@ -47,9 +47,9 @@
     <div class="stack">
       {#if nobody}
         <h1 class="title bad">{t("screen.timed.nobody")}</h1>
-        <div class="muted">
+        {#if !endless}<div class="muted">
           {#each game.session!.seats as _, i (i)}<SeatTag session={game.session!} seat={i} small />{/each}
-        </div>
+        </div>{/if}
       {:else if knockout}
         <h1 class="title bad">{t("screen.result.out", { name: game.session!.seats[last.seat!].player ?? last.seat! + 1 })}</h1>
         <SeatTag session={game.session!} seat={last.seat!} />
@@ -63,7 +63,7 @@
       {#if nobody}<!-- the end of endless simultaneous: the standings above -->
       {:else if endless}<p class="consolation">{t("screen.result.endlessDown", { n: game.level })}</p>
       {:else if !knockout}<p class="consolation">{consolation(game.level, levels, game.id)}</p>{/if}
-      {#if game.result !== null && !onnext}<RankBars names={!!game.session} />{/if}
+      {#if game.result !== null && !onnext && !(nobody && endless)}<RankBars names={!!game.session} />{/if}
     </div>
   </div>
   {#if onnext}

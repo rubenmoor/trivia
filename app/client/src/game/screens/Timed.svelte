@@ -437,10 +437,10 @@
       {@const ok = s.correct_this_round || (answered?.seat === i && answered.correct)}
       {@const dropped = !endless && answered?.seat === i && !answered.correct}
       {@const label = claimLabel(i)}
-      <div class="seat glass-light" class:out class:dim={claim !== null && claim.seat !== i}>
-        <SeatTag {session} seat={i} small struck={out} />
-        {#if endless}<b class="pts">{t("hud.points", { n: (revealed && game.session ? game.session : session).seats[i]?.points ?? 0 })}</b>{/if}
+      {#snippet hearts()}
         <Hearts lives={dropped ? 0 : (s.lives ?? LIVES)} cracked={dropped ? (s.lives ?? LIVES) : 0} {out} pulse={pulseOf(s)} small />
+      {/snippet}
+      {#snippet status()}
         {#if ok}
           <span class="ok"><Icon name="check" /></span>
         {:else if !out && label}
@@ -451,6 +451,22 @@
           {:else if "buttons" in label}
             <span class="chip">{#each label.buttons as b (b)}<Glyph button={b} set={label.style} size="1.5em" />{/each}</span>
           {/if}<!-- a key seat's key: on its tag -->
+        {/if}
+      {/snippet}
+      <div class="seat glass-light" class:out class:dim={claim !== null && claim.seat !== i}>
+        {#if endless}
+          <div class="line">
+            <SeatTag {session} seat={i} small struck={out} />
+            {@render status()}
+          </div>
+          <div class="line low">
+            <b class="pts">{t("hud.points", { n: (revealed && game.session ? game.session : session).seats[i]?.points ?? 0 })}</b>
+            {@render hearts()}
+          </div>
+        {:else}
+          <SeatTag {session} seat={i} small struck={out} />
+          {@render hearts()}
+          {@render status()}
         {/if}
       </div>
     {/each}
@@ -609,6 +625,15 @@
   .seat.out {
     opacity: 0.45;
     filter: grayscale(1);
+  }
+  .line {
+    display: flex;
+    align-items: center;
+    gap: calc(0.6 * var(--u));
+    min-width: 0;
+  }
+  .line.low {
+    flex-basis: 100%;
   }
   .pts {
     font-family: var(--font-display);

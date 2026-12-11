@@ -288,6 +288,8 @@ scene("timed-endless-heart", timedScene(endlessTimed(3, [
 ])));
 // Two seats: Luna answers right and Max nothing for three rounds; the last question's time-out ends the game.
 scene("timed-endless-end", timedScene(endlessTimed(2, [...round(by(0), timeUp), ...round(by(0), timeUp), by(0), shown])));
+// Three seats, nobody answered rounds 1 and 2; round 3's last question on screen: its time-out takes the last hearts (nobody wins).
+scene("timed-endless-risk", timedScene(endlessTimed(3, [...round(timeUp, timeUp, timeUp), ...round(timeUp, timeUp, timeUp), ...round(timeUp, timeUp, shown)])));
 // Decision 774: equal seat cards with one name at the cap (Mateo's seat), 4 and 8 seats; the nobody-wins and victory
 // screens with 8.
 scene("timed-q-long", timedScene(timedSession(4, round(by(3, false), by(0), by(1), shown), 1)));
