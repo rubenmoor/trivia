@@ -1,6 +1,6 @@
 # 27 — Rules screens
 
-**Status:** built (task 2460); text revised after decisions 868 and 869 (task 2463: joker icons, gamemaster setup help), English only, awaiting the developer's third review; translation follows after approval
+**Status:** approved (decision 876, task 2463); text revised after decisions 868 and 869 (joker icons, gamemaster setup help), English only; translation follows (task 2464)
 
 Every game mode has one full rules screen, the same layout for all. The text says only what is particular to the mode; the basics (pick one of four answers) are taken as known.
 
