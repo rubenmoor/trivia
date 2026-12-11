@@ -298,6 +298,10 @@ export const zhHant = {
   mode: {
     kindTitle: "誰來玩？",
     howTitle: "你們怎麼玩？",
+    howCoop: "合作",
+    howCompetitive: "對抗",
+    howTurns: "輪流作答",
+    howSimultaneous: "同時搶答",
     goalTitle: "目標是什麼？",
     goalStandardAbout: "12道題登上塔頂",
     title: "遊戲模式",

@@ -390,6 +390,10 @@ export const en = {
   mode: {
     kindTitle: "Who is playing?",
     howTitle: "How do you play?",
+    howCoop: "Co-operative",
+    howCompetitive: "Competitive",
+    howTurns: "Taking turns",
+    howSimultaneous: "Simultaneous",
     goalTitle: "What's the goal?",
     goalStandardAbout: "Reach the top in 12 questions",
     title: "Game mode",

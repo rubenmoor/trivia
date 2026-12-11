@@ -163,10 +163,24 @@
         {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, i, () => (pick = m.id))}
       {/each}
     </div>
+  {:else if stage === "multi"}
+    <div class="pick-row" role="radiogroup" data-line>
+      {#each [["mode.howCoop", ["rr-coop"]], ["mode.howCompetitive", ["rr-competitive", "timed"]]] as [title, ids], g (title)}
+        {#if g > 0}<span class="separator" aria-hidden="true"></span>{/if}
+        <div class="group">
+          <h2 class="group-title">{t(title as TextKey)}</h2>
+          <div class="pick-row" data-line>
+            {#each list.filter((m) => ids.includes(m.id)) as m (m.id)}
+              {@render card(`mode-${m.id}`, t(m.id === "timed" ? "mode.howSimultaneous" : "mode.howTurns"), m.about, m.key, m.icon, m.id === chosen, list.indexOf(m), () => choose(m.id), true)}
+            {/each}
+          </div>
+        </div>
+      {/each}
+    </div>
   {:else}
     <div class="pick-row" role="radiogroup" data-line>
       {#each list as m, i (m.id)}
-        {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, i, () => choose(m.id), stage === "multi")}
+        {@render card(`mode-${m.id}`, m.name, m.about, m.key, m.icon, m.id === chosen, i, () => choose(m.id))}
       {/each}
     </div>
   {/if}
@@ -218,6 +232,16 @@
   .separator {
     align-self: stretch;
     border-left: 2px solid var(--slate-600);
+  }
+  .group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(0.6 * var(--u));
+  }
+  .group-title {
+    margin: 0;
+    color: var(--sky);
   }
   .local {
     color: var(--sky);
