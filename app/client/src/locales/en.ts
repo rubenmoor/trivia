@@ -9,6 +9,7 @@ const rulesEn = {
   open: "Rules",
   titleOf: "{name}: {rules}",
   endlessSuffix: "{name} ({endless})",
+  jokerSep: ": ",
   gotIt: "Got it",
   /** Title of a mode's screen where the mode's own name isn't enough (decision 868). */
   name: { solo: "Standard game mode", endless: "Endless mode" },

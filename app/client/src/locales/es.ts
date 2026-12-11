@@ -341,6 +341,7 @@ const es = {
     open: "Reglas",
     titleOf: "{name}: {rules}",
     endlessSuffix: "{name} ({endless})",
+    jokerSep: ": ",
     gotIt: "Entendido",
     name: { solo: "Modo de juego estándar", endless: "Modo sin fin" },
     jokersTitle: "Comodines",
