@@ -17,7 +17,7 @@
   import Customize from "../Customize.svelte";
   import { presetOf, stepPreset, stepUses, TOKENS } from "../jokers.ts";
   import { clamp, spanOf, stepDifficulty } from "../difficulty.ts";
-  import { defaultDraft, hasEndless, type ChoiceDraft } from "../choiceDraft.ts";
+  import { defaultDraft, hasEndless, isEndless, isSession, type ChoiceDraft } from "../choiceDraft.ts";
   import { seatColor, type SeatDraft } from "../seats.ts";
   import Icon, { type IconName } from "../Icon.svelte";
   import OptionButton from "../OptionButton.svelte";
@@ -151,10 +151,10 @@
     onnext({ mode, group, jokers, custom, difficulty, levels, cards, video, audio, answers, pace, endless, budget });
   }
 
-  const session = $derived(mode !== "solo" && mode !== "gamemaster");
-  /** Endless: the difficulty is the skill, no age group. */
+  const session = $derived(isSession(mode));
+  /** The Endless switch is gamemaster mode's (decision 868); Endless: the difficulty is the skill, no age group. */
   const withEndless = $derived(hasEndless(mode));
-  const endlessOn = $derived(withEndless && endless);
+  const endlessOn = $derived(isEndless(mode, endless));
   /** «Personalizar partida»: every mode but gamemaster and timed (no jokers). */
   const jokerMode = $derived(mode !== "gamemaster" && mode !== "timed");
   const CUSTOMIZE_KEY = t("customize.openKey").toLowerCase();
@@ -224,11 +224,14 @@
       <div class="config">
         <div class="lines">
           <p class="label pick-heading">{t("configure.game")}</p>
+          {@render toggle("endless", t("choice.endless"), endless, "bolt", ENDLESS_KEY)}
+          {#if !endlessOn}
           {@render stepper("difficulty", t("configure.difficulty"), custom ? t("configure.custom") : (g?.name ?? group),
             custom ? "" : g ? about(g.id) : "")}
           {@render stepper("start", t("configure.start"), String(span.start), "", false, !custom)}
           {@render stepper("end", t("configure.end"), String(span.end), "", false, !custom)}
           {@render stepper("levels", t("configure.levels"), String(levels))}
+          {/if}
           {@render stepper("cards", t("configure.cards"), String(cards), cards ? "" : t("configure.noCards"))}
           {@render toggle("video", t("configure.video"), video, "film", VIDEO_KEY)}
           {@render toggle("audio", t("configure.audio"), audio, "speaker", AUDIO_KEY)}
@@ -297,7 +300,6 @@
       </div>
       {/if}
       <div class="lines switches">
-        {#if withEndless}{@render toggle("endless", t("choice.endless"), endless, "bolt", ENDLESS_KEY)}{/if}
         {@render toggle("video", t("configure.video"), video, "film", VIDEO_KEY)}
         {@render toggle("audio", t("configure.audio"), audio, "speaker", AUDIO_KEY)}
       </div>

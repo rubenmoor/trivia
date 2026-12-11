@@ -16,20 +16,17 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Wiring in `game/Game.svelte` (`modePicked`, `rulesDone`, `openRules`).
 
 ## Strings
-- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
-- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`, endless block included) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
+- English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `endless`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`.
+- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
 - Mode names on the screen reuse `mode.*`.
 
-## Endless (task 2459)
-- Switch of solo, co-op and competitive (decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points); never timed or Gamemaster.
-- One extra block «With the Endless switch» under the four blocks of those modes, always shown: the switch is set after the Rules button's screens, so the text can't depend on it. `rules.endless.{solo,coop,competitive}`, ≤ 12 words per bullet.
-- Solo: no levels or win; right answers raise the difficulty, faster in a streak, wrong ones lower it; points as the career (right = difficulty², wrong = −1); ends when quitting from the Esc menu, then points shown.
-- Co-operative: the same with one team difficulty and one team score; nobody is out.
-- Competitive: own difficulty (faster in a streak) and points per player; questions use the average difficulty; rank by points, ties share a rank; nobody drops out.
-- Reachable from: Rules button (Player, Join) and a «Rules» row in the Esc menu (`game/Overlay.svelte`, any mode, over the menu like Credits).
+## Endless (task 2470)
+- Its own mode `endless` (decision 868: Rules screens: approve the English text and layout?), tile «Endless» on the Mode screen's single-player step, its own rules screen: `rules.endless` (`goal`, `climb`, `points`, `end`, `jokers`), title `rules.name.endless`, jokers card like Standard's.
+- Gamemaster mode has Endless as a switch on its Choice screen, not mentioned on that mode's rules screen.
+- Rules for Endless in rr-coop and rr-competitive: `rules.endlessCoop`, `rules.endlessCompetitive`, kept unused (no such mode yet).
+- Reachable from: Rules button (Player), and a «Rules» row in the Esc menu (`game/Overlay.svelte`).
 
 ## Open
-- Endless: decision 868 wants its own mode with its own rules screen, not a switch (solo, co-op, competitive); the «With the Endless switch» block is off the screen, its text kept in `rules.endless` for that screen; the mode itself is a follow-up task
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.
 

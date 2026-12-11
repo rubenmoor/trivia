@@ -49,6 +49,7 @@
 
   const SINGLE = [
     tile("solo", "mode.standard", "mode.soloAbout", "mode.soloKey", "family"),
+    tile("endless", "mode.endless", "mode.endlessAbout", "mode.endlessKey", "bolt"),
     tile("gamemaster", "mode.gamemaster", "mode.gamemasterAbout", "mode.gamemasterKey", "mic"),
   ];
   const GROUPS = [

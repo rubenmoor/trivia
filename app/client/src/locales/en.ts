@@ -9,31 +9,30 @@ export const rulesEn = {
   open: "Rules",
   gotIt: "Got it",
   /** Title of a mode's screen where the mode's own name isn't enough (decision 868). */
-  name: { solo: "Standard game mode" },
+  name: { solo: "Standard game mode", endless: "Endless mode" },
   /** The jokers section (decision 868): each joker's `joker.*.rule`, with how many there are. */
   jokersTitle: "Jokers",
-  /** Endless mode's text, kept for its own rules screen (decision 868; no screen yet). */
+  /** Endless mode (decision 868): its own mode, its own screen. */
   endless: {
-    title: "Endless mode",
-    solo: {
-      goal: "No levels, no win: play as long as you like.",
-      climb: "Right answers raise difficulty, faster in a streak; wrong ones lower it.",
-      points: "Points as in your career: right = difficulty², wrong = −1.",
-      end: "Quit from the menu (Esc) to see your points.",
-    },
-    coop: {
-      goal: "No levels, no win: the team plays on, taking turns.",
-      climb: "Team difficulty: right answers climb, faster in a streak; wrong ones drop.",
-      points: "One team score: right = difficulty², wrong = −1.",
-      end: "Nobody is out. Quit from the menu (Esc) to see the result.",
-    },
-    competitive: {
-      goal: "No levels, no win: everybody plays on in turn, nobody drops out.",
-      climb: "Per player: right answers climb, faster in a streak; wrong ones drop.",
-      points: "Own points: right = difficulty², wrong = −1.",
-      ranks: "Questions use everyone's average difficulty. Rank follows points; ties share a rank.",
-      end: "Quit from the menu (Esc): the ranking is final.",
-    },
+    goal: "No levels and no win: play as long as you like.",
+    climb: "Right answers raise the difficulty, faster in a streak; wrong ones lower it.",
+    points: "Points as in your career: right = difficulty², wrong = −1.",
+    end: "Quit from the menu (Esc) to see your points.",
+    jokers: "For the whole game:",
+  },
+  /** Text for Endless in the multiplayer modes, kept for when they get it (no screen yet). */
+  endlessCoop: {
+    goal: "No levels, no win: the team plays on, taking turns.",
+    climb: "Team difficulty: right answers climb, faster in a streak; wrong ones drop.",
+    points: "One team score: right = difficulty², wrong = −1.",
+    end: "Nobody is out. Quit from the menu (Esc) to see the result.",
+  },
+  endlessCompetitive: {
+    goal: "No levels, no win: everybody plays on in turn, nobody drops out.",
+    climb: "Per player: right answers climb, faster in a streak; wrong ones drop.",
+    points: "Own points: right = difficulty², wrong = −1.",
+    ranks: "Questions use everyone's average difficulty. Rank follows points; ties share a rank.",
+    end: "Quit from the menu (Esc): the ranking is final.",
   },
   solo: {
     goal: "Climb {levels} levels, alone or as one team.",
@@ -387,6 +386,9 @@ export const en = {
     solo: "Alone or as group",
     soloAbout: "No cheats, standard jokers",
     soloKey: "A",
+    endless: "Endless",
+    endlessAbout: "No final level: questions get harder as you do well",
+    endlessKey: "E",
     rrCoop: "Taking turns",
     rrCoopAbout: "Beat the game together, taking turns",
     rrCoopKey: "T",
@@ -819,7 +821,7 @@ export const en = {
     pace_invalid: "pace: normal or hectic",
     cards_invalid: "cards per level: {min} to {max}",
     switch_invalid: "invalid value for {field}",
-    endless_invalid: "endless is only for “Standard”, “Taking turns” and “Round-robin competitive”",
+    endless_invalid: "endless is a mode, or a switch in gamemaster mode only",
     mode_unknown: "unknown mode: '{mode}'",
     mode_not_built: "that mode can't be played yet",
     mode_single: "that mode is for one player",

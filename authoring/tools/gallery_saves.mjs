@@ -23,7 +23,7 @@ function best(ids) {
 }
 
 // Every mode's rules seen: the other shots walk past the Rules screen (task 2460); `saves.rules` has none seen.
-const MODES = ["solo", "gamemaster", "rr-coop", "rr-competitive", "timed"];
+const MODES = ["solo", "endless", "gamemaster", "rr-coop", "rr-competitive", "timed"];
 const base = () => ({ ...baseSave(ui, "es"), rules_seen: MODES });
 
 /** `player` plays to `level` (the levels below won); `onQuestion`: its best card picked, every joker playable first. */
