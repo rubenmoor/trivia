@@ -16,7 +16,7 @@ Sub-plan of [15](15-i18n.md). Translates everything on screen that isn't a quest
 
 ## Mode names (reviewed, `decision 354`)
 Reviewed in the gallery by the developer (`decision 314`, `decision 329`, `decision 354`); no longer proposals. English first (D-74); `es-ES` shares `es`.
-- Screens: «¿Cómo se juega?» (`Solo o en grupo` / `Multijugador`), then the mode (single: `Estándar` group; multi: `Cooperativo` and `Competitivo` groups), then the age group
+- Screens: «¿Cómo se juega?» (`Solo o en grupo` / `Multijugador`), then the mode (single: `12 preguntas hasta la cima`, `Sin fin` | `Modo anfitrión`; multi: `Cooperativo` and `Competitivo` groups), then the age group
 - `gamemaster` Gamemaster mode → es «Modo anfitrión», de «Spielleitermodus»
 - `solo` Alone or as group → es «Solo o en grupo», de «Allein oder in der Gruppe»
 - `rr-coop` en «Taking turns» → es «Por turnos», de «Reihum»

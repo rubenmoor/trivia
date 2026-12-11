@@ -303,7 +303,7 @@ export const zhHant = {
     local: "本地多人",
     multiAbout: "每人一個控制器或鍵盤",
     multiKey: "P",
-    standard: "標準",
+    standard: "12道題登塔頂",
     collab: "合作",
     versus: "對抗",
     gamemaster: "主持人模式",
