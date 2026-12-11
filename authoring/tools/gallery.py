@@ -861,6 +861,30 @@ def flags(r):
     r.shot("flag-list")
 
 
+ERROR_CODES = ["no_game", "no_question", "no_cards", "skip_not_question", "nothing_to_undo", "timed_no_jokers", "timed_only",
+               "claim_taken", "claim_first", "not_your_claim", "not_shown", "not_expired", "already_paused", "not_paused",
+               "server_error"]  # task 2490's error.* texts
+
+
+def errors(r):
+    """The corner error line has no trigger to walk: its texts, each in its own box at the line's width, on a question."""
+    on_question(r)
+    r.page.evaluate("""(codes) => {
+      const box = document.createElement("div");
+      box.style.cssText = "position:fixed;top:2vh;left:2vw;z-index:99;display:flex;flex-direction:column;gap:0.5vh";
+      for (const c of codes) {
+        const d = document.createElement("div");
+        d.className = "error-box";
+        d.style.maxWidth = "55vw";
+        d.textContent = window.__galleryT("error." + c);
+        box.append(d);
+      }
+      document.querySelector(".game").append(box);
+    }""", ERROR_CODES)
+    r.settle(0.5)
+    r.shot("error-lines")
+
+
 def mods(r):
     r.scene("base")
     r.click('[data-focus-id="mods"]')
@@ -1322,6 +1346,7 @@ STEPS = [
     (["victory-rank", "wrong-rank", "session-victory-rank", "rank-first"], ranks),
     (["menu-start", "menu-solo", "menu-gamemaster", "menu-confirm", "goto", "goto-letter-picker", "credits"], overlay),
     (["flag-dialog", "flag-list"], flags),
+    (["error-lines"], errors),
     (["mods", "mods-notice", "mods-crashed", "mods-empty"], mods),
     (["mode-how", "mode-goal", "join-empty", "join-name-picker", "join-5", "greeting-session", "join-8", "join-keyboard-timed",
       "choice-rr-coop", "choice-timed", "choice-rr-competitive", "bundles-session"], multiplayer),
