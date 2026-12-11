@@ -127,6 +127,9 @@ export const esES = {
   error: {
     category_same: "ya estáis en ese tema",
     snipe_no_repeat: "si dais a la correcta, no quedan preguntas para repetir el nivel",
+    claim_taken: "otro jugador ya ha reclamado esta pregunta",
+    not_your_claim: "esta pregunta la ha reclamado otro jugador",
+    not_expired: "todavía no se ha acabado el tiempo",
     joker_spent: {
       hint: "ya no os quedan Soplos",
       skip: "ya no os queda ningún Paso y fuera",
