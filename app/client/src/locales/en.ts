@@ -44,6 +44,11 @@ export const rulesEn = {
   gamemaster: {
     goal: "One person, the gamemaster, runs the game while the others try to climb all the levels.",
     play: "Each session in gamemaster mode is customized.",
+    levels: "Levels and cards: choose how many levels the game has and how many question cards each level offers.",
+    difficulty: "Difficulty: a range from easy to hard, for the whole game or level by level.",
+    media: "Video and audio questions can be switched on or off.",
+    jokers: "Jokers: a preset (standard or unlimited) or your own number of each joker.",
+    answers: "Advancing: after an answer, the game either waits for it to be submitted or moves on at once.",
     end: "During the game, the gamemaster remains in control and can change and undo questions.",
   },
   rrCoop: {

@@ -7,6 +7,7 @@
   import { focusControl, pushScope } from "../../lib/input.svelte.ts";
   import type { TextKey } from "../../locales/es.ts";
   import type { GameMode } from "../../lib/types.ts";
+  import { jokerIcon } from "../jokers.ts";
   import Icon from "../Icon.svelte";
   import Prompt from "../Prompt.svelte";
 
@@ -19,7 +20,7 @@
   const BULLETS = {
     solo: ["goal", "play", "lose", "win"],
     endless: ["goal", "climb", "points", "end"],
-    gamemaster: ["goal", "play", "end"],
+    gamemaster: ["goal", "play", "levels", "difficulty", "media", "jokers", "answers", "end"],
     "rr-coop": ["goal", "play", "lose", "win"],
     "rr-competitive": ["goal", "play", "lose", "win"],
     timed: ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
@@ -72,7 +73,7 @@
         <h2>{t("rules.jokersTitle")} <span class="note">{text("jokers")}</span></h2>
         <ul>
           {#each JOKERS as j (j)}
-            <li><b>{STANDARD_JOKERS[j]} × {t(`joker.${j}.name` as TextKey)}</b>: {t(`joker.${j}.rule` as TextKey)}</li>
+            <li><Icon name={jokerIcon(j)} /> <b>{STANDARD_JOKERS[j]} × {t(`joker.${j}.name` as TextKey)}</b>: {t(`joker.${j}.rule` as TextKey)}</li>
           {/each}
         </ul>
       </div>
