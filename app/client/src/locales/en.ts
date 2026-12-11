@@ -881,6 +881,7 @@ export const en = {
     not_your_claim: "this question was claimed by someone else",
     not_shown: "the question isn't shown yet",
     not_expired: "the time isn't up yet",
+    paused: "the game is paused",
     already_paused: "the game is already paused",
     not_paused: "the game isn't paused",
     server_error: "something went wrong in the game",

@@ -83,6 +83,34 @@ function stripExpressions(src) {
   return out;
 }
 
+/** The `{…}` expression starting at `src[i] === "{"`, string-aware: its text, or null if unbalanced. */
+function balanced(src, i, open = "{", close = "}") {
+  let depth = 0;
+  let quote = null;
+  for (let j = i; j < src.length; j++) {
+    const c = src[j];
+    if (quote) {
+      if (c === "\\") j++;
+      else if (c === quote) quote = null;
+    } else if (c === '"' || c === "'" || c === "`") quote = c;
+    else if (c === open) depth++;
+    else if (c === close && --depth === 0) return src.slice(i + 1, j);
+  }
+  return null;
+}
+
+/** Every string/template literal with letters in an expression (`${…}` parts removed). */
+function literalsOf(expr) {
+  for (let i = expr.indexOf("${"); i >= 0; i = expr.indexOf("${")) {
+    const inner = balanced(expr, i + 1);
+    expr = expr.slice(0, i) + (inner === null ? "" : expr.slice(i + inner.length + 3));
+  }
+  return [...expr.matchAll(/"([^"]*)"|'([^']*)'|`((?:[^`\\]|\\.)*)`/g)].map((m) => m[1] ?? m[2] ?? m[3]).filter((l) => LETTER.test(l));
+}
+
+/** The first literal with text in a dynamic attribute expression; a catalog key (`flag.on`) is no text. */
+const dynamicText = (expr) => literalsOf(expr).find((l) => !/^[a-z]\w*(\.\w+)+$/i.test(l)) ?? null;
+
 function lineAt(src, offset) {
   return src.slice(0, offset).split("\n").length;
 }
@@ -102,6 +130,13 @@ function check(path) {
     for (const m of markup.matchAll(/<[a-zA-Z/!][^>]*>/g)) {
       for (const a of m[0].matchAll(ATTRS))
         if (LETTER.test(a[2])) hits.push([m.index + a.index, `${a[1]}=${a[2].replace(/\s+/g, " ")}`]);
+    }
+    // aria-label={…} etc. with a literal inside (the quoted form is caught above)
+    const nested = base.replace(SCRIPT, blank).replace(/<!--[\s\S]*?-->/g, blank);
+    for (const m of nested.matchAll(/\b(aria-label|title|placeholder|alt)\s*=\s*(?=\{)/g)) {
+      const at = m.index + m[0].length;
+      const lit = dynamicText(balanced(nested, at) ?? "");
+      if (lit !== null) hits.push([m.index, `${m[1]}={…"${lit.replace(/\s+/g, " ").trim()}"…}`]);
     }
     // <kbd> holds key names (Enter, Esc), not text (LUI-4).
     const text = markup.replace(/<kbd>[^<]*<\/kbd>/g, blank).replace(/<[a-zA-Z/!][^>]*>/g, blank);
@@ -231,6 +266,67 @@ for (const lang of Object.keys(CATALOGS)) {
     const has = files.some((f) => { try { return JSON.parse(readFileSync(join(DATA, f), "utf8")).questions.length > 0; } catch { return false; } });
     if (!has) problems.push(`${lang}: no base bundle with questions in app/data/${dir} (looked for ${files.join(", ") || "no base bundle lists it"})`);
   }
+}
+// Error codes the code raises (`new GameError("<code>"…`) have an `error.<code>` text, or are internal (one reason each).
+const INTERNAL_CODES = {
+  answer_invalid: "protocol: the screen sends only existing answer numbers",
+  budget_invalid: "protocol: the settings screen sends only valid budgets",
+  budget_unknown_joker: "protocol: only known joker names are sent",
+  card_invalid: "protocol: the screen sends only existing card numbers",
+  flag_invalid: "protocol: a flag is built by the client",
+  joker_unknown: "protocol: only known joker names are sent",
+  language_unknown: "protocol: the language picker lists only known languages",
+  not_found: "protocol: a missing route or record, not a player action",
+};
+const SRC = resolve(root, "src");
+const codes = new Map();
+for (const f of ["engine", "lib"].flatMap((d) => files(join(SRC, d)))) {
+  const src = stripJs(readFileSync(f, "utf8"));
+  for (const m of src.matchAll(/\bnew GameError\(|\bcheckCount\(/g)) {
+    const open = m.index + m[0].length - 1;
+    const args = balanced(src, open, "(", ")") ?? "";
+    // GameError: the first argument; checkCount: its last (the code)
+    let depth = 0, cut = -1, last = -1;
+    for (let i = 0; i < args.length; i++) {
+      if ("([{".includes(args[i])) depth++;
+      else if (")]}".includes(args[i])) depth--;
+      else if (args[i] === "," && depth === 0) (cut < 0 && (cut = i), (last = i));
+    }
+    const part = m[0].startsWith("new") ? (cut < 0 ? args : args.slice(0, cut)) : args.slice(last + 1);
+    for (const l of literalsOf(part)) if (/^\w+$/.test(l)) codes.set(l, `${relative(process.cwd(), f)}:${lineAt(src, m.index)}`);
+  }
+  for (const m of src.matchAll(/\berror:\s*"(\w+)"/g)) codes.set(m[1], `${relative(process.cwd(), f)}:${lineAt(src, m.index)}`); // error bodies
+}
+for (const [code, at] of codes) {
+  const keyed = Object.entries(CATALOGS).every(([lang, c]) => lang === "es-ES" || leaves(c).has(`error.${code}`) || [...leaves(c).keys()].some((k) => k.startsWith(`error.${code}.`)));
+  if (!keyed && !(code in INTERNAL_CODES)) problems.push(`error code «${code}» (${at}) has no error.${code} text in every catalog and is not in INTERNAL_CODES`);
+}
+for (const code of Object.keys(INTERNAL_CODES))
+  if (!codes.has(code) || leaves(CATALOGS.es).has(`error.${code}`)) problems.push(`INTERNAL_CODES «${code}» is not raised, or has a text now: remove it`);
+
+// Desktop shell dialogs and window titles (app/desktop/*.mjs): a literal is listed here with its reason, else a catalog text.
+const DESKTOP_OK = {
+  "¡Trivia!": "game name, the same in every language",
+  "lag probe": "throw-away probe window (plan 170)",
+  "client not built: run `npm run build -w app/client`": "developer message, no player sees it",
+  "demo client not built: run `TRIVIA_DEMO=1 npm run build -w app/client`": "developer message, no player sees it",
+  "log:": "log file label of a failed --check-mod, developer output",
+};
+const DESKTOP = resolve(root, "../desktop");
+for (const f of readdirSync(DESKTOP).filter((n) => n.endsWith(".mjs")).map((n) => join(DESKTOP, n))) {
+  const src = stripJs(readFileSync(f, "utf8"));
+  const found = [];
+  for (const m of src.matchAll(/\b(?:showErrorBox|showMessageBox)\(/g)) found.push([m.index, balanced(src, m.index + m[0].length - 1, "(", ")") ?? ""]);
+  for (const m of src.matchAll(/\btitle:\s*(?=["'`])/g)) {
+    const at = m.index + m[0].length;
+    const q = src[at];
+    found.push([m.index, src.slice(at, src.indexOf(q, at + 1) + 1)]);
+  }
+  for (const [at, expr] of found)
+    for (const raw of literalsOf(expr)) {
+      const l = raw.replace(/\\n/g, "").trim();
+      if (!(l in DESKTOP_OK) && !["error", "info", "warning", "question", "none"].includes(l)) problems.push(`${relative(process.cwd(), f)}:${lineAt(src, at)}: dialog or title literal «${l.slice(0, 60)}» is not in DESKTOP_OK`);
+    }
 }
 // Temporary exceptions: owned by an open task, and still needed.
 const list = process.argv.includes("--temporary");
