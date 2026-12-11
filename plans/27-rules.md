@@ -24,6 +24,7 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Its own mode `solo-endless` (decision 870, decision 868: Rules screens: approve the English text and layout?), tile «Endless» on the Mode screen's single-player step, its own rules screen: `rules.endless` (`goal`, `climb`, `points`, `end`, `jokers`), title `rules.name.endless`, jokers card like Standard's.
 - Gamemaster mode has Endless as a switch on its Choice screen, not mentioned on that mode's rules screen.
 - Rules for `rr-coop-endless` and `rr-competitive-endless`: `rules.endlessCoop`, `rules.endlessCompetitive` (with `jokers`), shown by `Rules.svelte` once the goal «Endless» is picked (title: mode name + «(Endless)»), as the other modes: once per mode (`rules_seen`), then from the Rules button and the Esc menu.
+- `timed-endless`: `rules.endlessTimed` (`claim`, `points`, `time`, `unclaimed`, `chill`, `climb`, `count`, `hearts`, `out`, `end`; no jokers card), title mode name + «(Endless)»; rules from decisions 871 to 875 (plans/13-game-modes.md).
 - Reachable from: Rules button (Player), and a «Rules» row in the Esc menu (`game/Overlay.svelte`).
 
 ## Open
@@ -31,6 +32,6 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.
 
 ## Review set (task 2462)
-- Gallery shots `rules-solo`, `rules-gamemaster`, `rules-rr-coop`, `rules-rr-coop-endless`, `rules-rr-competitive`, `rules-rr-competitive-endless`, `rules-timed` (step `rules` in `authoring/tools/gallery.py`); set `task-2462`, English only: `/gallery?set=task-2462`.
+- Gallery shots `rules-solo`, `rules-gamemaster`, `rules-rr-coop`, `rules-rr-coop-endless`, `rules-rr-competitive`, `rules-rr-competitive-endless`, `rules-timed`, `rules-timed-endless` (step `rules` in `authoring/tools/gallery.py`); set `task-2462`, English only: `/gallery?set=task-2462`.
 - Gallery saves have every mode's rules seen (other shots walk past the screen); save `rules` has none.
 - Browser check passed (keyboard, pad, mouse): first start shows rules and «Got it» goes on, second start skips, reopen from Player, Join and the Esc menu.

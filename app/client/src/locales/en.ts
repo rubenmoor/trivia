@@ -36,6 +36,18 @@ export const rulesEn = {
     end: "Quit from the menu (Esc): the ranking is final.",
     jokers: "Every player has their own:",
   },
+  endlessTimed: {
+    claim: "Compete with other players: press your button first to claim the question.",
+    points: "A claimed question has {claim} seconds to answer. Right = difficulty², wrong = −1.",
+    time: "Running out of time after claiming counts as wrong: −1.",
+    unclaimed: "Nobody claims? It ends after {question} seconds, a hint every {hint}.",
+    chill: "On the Chill pace, all times are doubled.",
+    climb: "One shared difficulty: right answers raise it, wrong or unclaimed ones lower it.",
+    count: "Each round has as many questions as there are players still in.",
+    hearts: "Everybody starts with {lives} hearts. No right answer in a round loses one.",
+    out: "No hearts left: the player drops out but keeps their points.",
+    end: "One player left wins. If the last players drop out together, nobody wins.",
+  },
   solo: {
     goal: "Climb {levels} levels, alone or as one team.",
     play: "On each level you pick one of {cards} question cards.",
