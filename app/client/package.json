@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/check-literals.mjs && vite build",
     "build:optimized": "vite build --mode optimized",
     "serve": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.node.json && npm run check:literals && node scripts/check-prompts.mjs",
