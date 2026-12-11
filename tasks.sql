@@ -12433,6 +12433,61 @@ INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, 
 INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, created_by_task, archived_by_decision) VALUES (233, 9, 'Rules screens: review and finish', NULL, '- Builds on `task 2460: Rules screens: write the English rules text for each game mode and build it into the game` (screen [app/client/src/game/screens/Rules.svelte](app/client/src/game/screens/Rules.svelte), keys `rules.*`, notes in [plans/27-rules.md](plans/27-rules.md)).
 - First: pictures of the rules screens for the developer, and a check in the browser that the screen works.
 - Later, once the developer approves the English: the translations, in a task of its own.', 'Every game mode now has a rules screen with English text. Before the text is translated, the developer looks at pictures of each screen and checks that it works in the game. This plan collects that review and the work that follows it.', '2026-12-10T05:31:59Z', NULL, NULL);
+INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, created_by_task, archived_by_decision) VALUES (234, 16, 'Endless as a goal: mode and goal screens, endless simultaneous', 400, 'Endless becomes a goal players pick, not a switch on a mode. The developer, 2026-12-10: endless changes the rules completely, so a switch on «Standard» is wrong; supersedes the switch part of `decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points` (skill ladder and points stay) and implements the endless part of `decision 868: Rules screens: approve the English text and layout?`. Built today as a switch by `task 2455`, `task 2456`, `task 2457`, `task 2458`, `task 2459` (flag `endless?: true` in `lib/types.ts`, `engine/state.ts`; `endless_invalid`).
+
+## Two choices: how you play, what for
+- How: alone or as one team, co-operative taking turns, competitive taking turns, competitive simultaneous (claiming)
+- What for (the goal): «12 questions to the top» or «Endless»
+- Every way of playing offers both goals; Gamemaster mode stays apart
+
+## Single player: Mode screen
+- Buttons: «12 questions to the top», «Endless» | vertical separator | «Gamemaster mode»
+- «12 questions to the top» is today''s Standard; its rules screen title stays «Standard game mode: rules» (decision 868)
+- Gamemaster mode: an Endless switch in its setup (today refused by `endless_invalid`): the skill ladder picks the difficulty, the gamemaster keeps control (change, undo questions); not mentioned on the Gamemaster rules screen (decision 868)
+- No Endless switch anywhere else
+
+## Local multiplayer: two screens
+- Screen «How do you play?» replaces today''s Co-operative/Competitive split (task 2457): «Co-operative: taking turns» (rr-coop), «Competitive: taking turns» (rr-competitive), «Competitive: simultaneous» (timed)
+- Screen «What''s the goal?», after each of the three: «12 questions to the top» or «Endless»
+- Back from the goal screen returns to «How do you play?»; Back there to the single/multiplayer choice
+- Key chips per decision 671
+
+## Engine: endless as a mode
+- Endless is a mode value, not a flag: solo, rr-coop, rr-competitive, timed each get an endless variant; Gamemaster keeps a flag
+- Skill ladder and points from decision 867 unchanged for solo, co-op, competitive taking turns
+- Old saves with `endless: true` still load (map flag → mode); save version per the save rules
+- Seen events, `rules_seen`, telemetry, achievements, career: the endless modes count as their own modes; achievements as decided for endless today (no win achievement: there is no win)
+
+## New: endless simultaneous (timed endless)
+- The developer''s rules, 2026-12-10:
+  - as timed: every question to all players, claim, `CLAIM_MS` to answer, hints, a round has as many questions as players left
+  - points race as the other endless modes: right = difficulty², a wrong answer costs points; a wrong answer does not drop the player out
+  - three hearts per player (`LIVES`); a player who answered no question in a round loses a heart; no hearts left: the player drops out
+  - no round 12, no sudden death; difficulty follows one shared skill ladder
+  - standings with overtakes as competitive taking turns (`game/Standings.svelte`, `game/standings.ts`)
+- Open, decisions for the developer before building:
+  - "answered no question" in a round: no claim at all, or no correct answer?
+  - cost of a wrong answer (−1 as solo invites claiming every question)
+  - after a wrong answer: may that player claim the same question again, may others?
+  - how the shared ladder moves (per right/wrong answer of anyone, per round?)
+  - when it ends: one player left (they win?), all out, or only by quitting; final ranking by points or by order of dropping out
+- Drama and sound as timed (pulsing heart at the last heart, last 3 s tick)
+
+## Rules screens
+- Each endless mode has its own rules screen (four blocks as `plans/27-rules.md`: goal, how it goes, how it ends, jokers); the «With the Endless switch» block goes
+- Titles: «Endless: rules» etc., mode names from `mode.*`
+- English first; joins the review of the rules text (`task 2463: Rules screens: the developer''s review of the English text and layout` or a review decision of its own) before `task 2464: Rules screens: translate the approved rules text into every UI language`
+
+## UI strings and docs
+- All new strings in every locale per `locales/style/<locale>.md`; rules text English only until approved
+- `endless_invalid` and its UI messages updated (task 2467)
+- Docs: `plans/13-game-modes.md`, `plans/27-rules.md`, `plans/14-input.md`; rg "Endless switch", "endless switch", `endless?: true` over code comments and `.md` (decision 200)
+
+## Done when
+- `npm run check`, `npm test`, `npm run build`, `qgen validate` pass; engine tests for every endless mode, old-save load included
+- `menu_check.mjs` walks Mode → goal screens for single player and multiplayer
+- `smoke.mjs --multiplayer` plays each endless multiplayer mode
+- gallery review set: single-player Mode screen, «How do you play?», «What''s the goal?», Gamemaster setup with the switch, each endless rules screen, timed endless game and standings; linked in a review decision for the developer', 'Endless play, where questions never run out and players collect points, is offered today as a switch on the normal game. It changes the rules completely, so players should pick it as a goal of its own, for every way of playing, including a new endless version of the simultaneous game.', '2026-12-11T01:19:33Z', NULL, NULL);
 
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (1, 1, 'write the masterplan', 'masterplan', 'done', NULL, '2026-10-11, plan 1 body; plans/decisions.md (D-52), plans/open-questions.md, plans/project.md (OQ-17 resolved)', 'Write plan 1, the masterplan of this milestone: expand on everything that needs to be done to achieve it,
 divided into parts. State in the masterplan that its own tasks are not implementation work: each of them writes the
@@ -53228,6 +53283,15 @@ Done when: no frame shows equal points with different ranks; gallery shot re-tak
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2469, 166, 'menu_check.mjs: walk stops at the Rules screen after the Mode screen', 'work', 'done', NULL, '2026-12-10, authoring/tools/menu_check.mjs', '`authoring/tools/menu_check.mjs` (pre-session menus check) fails at step «enter: mode» with "timeout: player screen": `onlyConfirm` presses Enter at most twice on the Mode screen and then waits for `#new-player`, but since the Rules screen (plans/27-rules.md, shown once per mode after the Mode screen) a fresh save gets the Rules screen in between. Seen 2026-12-10 while checking task 2459.
 - Fix: in `onlyConfirm` (and `checkLastChoice` / any walk that goes Mode → Player), press confirm on the Rules screen (`[data-focus-id="done"]`) when it shows.
 - Done when: `node authoring/tools/menu_check.mjs` (dev shell, after `npm run build -w app/client`) prints «menu check: ok».', '2026-12-10T06:31:10Z', '2026-12-10T07:00:48Z', 2459, 0, NULL, 'app', 'verifying', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2470, 233, 'Endless as its own game mode with its own rules screen; a switch only in Gamemaster mode', 'work', 'open', NULL, NULL, '`decision 868: Rules screens: approve the English text and layout?` says Endless is not a switch on the three modes (as `decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points` built it) but a mode of its own with a separate rules screen; in Gamemaster mode it is a switch (not mentioned on that mode''s rules screen).
+- Decide with the developer first if unclear how this fits the Mode screen (`pm decision add`).
+- Rework the mode flow, the saves and `engine/game.ts` accordingly; Endless rules screen from `rules.endless` in [app/client/src/locales/en.ts](app/client/src/locales/en.ts) (text kept, not shown now); notes in [plans/27-rules.md](plans/27-rules.md).
+- Done when: Endless is chosen as a mode, has its own rules screen, Gamemaster mode has the switch, checks pass.', '2026-12-11T01:09:54Z', NULL, 2463, 0, NULL, 'app', 'verifying', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2471, 233, 'Endless in the multiplayer modes after decision 868', 'work', 'open', NULL, NULL, '`task 2470: Endless as its own game mode with its own rules screen; a switch only in Gamemaster mode` made Endless a mode of its own (single player) and removed the UI switch from rr-coop and rr-competitive; the engine flag for them (`newSession` `endless`, `engine/endless-session.test.ts`) and the texts `rules.endlessCoop`, `rules.endlessCompetitive` in [app/client/src/locales/en.ts](app/client/src/locales/en.ts) remain, unreachable.
+- Ask the developer (`pm decision add`) how multiplayer Endless is chosen now (own mode tiles under Cooperative / Competitive?), then build it with its rules screens, or drop the dead engine code.
+- Done when: multiplayer Endless is reachable as decided, or the unused code and texts are gone; checks pass.', '2026-12-11T01:16:36Z', NULL, 2470, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2472, 234, 'create tasks for plan 234: Endless as a goal: mode and goal screens, endless simultaneous', 'split', 'open', 1000, NULL, 'Split plan 234 into tasks and identify all decisions that need to be made. If the plan already has tasks,
+bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-11T01:19:33Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
@@ -61747,6 +61811,23 @@ Timed:
 * a player who has not answered any question in any given round looses a heart
 * a player who lost all their hearts drops out
 ```', NULL, '2026-12-10T07:12:41Z', '2026-12-11T01:04:40Z', 2463, NULL, 'rule', NULL, '');
+INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (869, 'Rules screens: approve the revised English text and layout?', 'answered', '["Approve as shown", "Change (say what)"]', 'Review set: `/gallery?set=task-2463`; notes: [plans/27-rules.md](plans/27-rules.md). Changes from `decision 868: Rules screens: approve the English text and layout?`: title «Standard game mode: Rules»; separate bullets for losing and winning; «Jokers» card (count and rule of each); gamemaster: your three bullets; compete simultaneously: step-by-step rules. The Endless block is gone from the three screens (Endless as its own mode is a separate follow-up).
+
+Standard:
+![](pm-images/70e18ab42d70.png)
+
+Gamemaster:
+![](pm-images/76ac05d28291.png)
+
+Taking turns:
+![](pm-images/cdfedce2a213.png)
+
+Round-robin competitive:
+![](pm-images/bed586fba701.png)
+
+Compete simultaneously:
+![](pm-images/0518cc5d9ccf.png)', 'The rules screens that explain each game mode were rewritten after your last feedback: step-by-step bullets, a jokers section that explains every joker, and shorter wording. Please look at the new pictures and say whether they are right, or what still needs to change.', 'good. make sure that the joker explanations show the joker icons. also, the session customization for gamemaster mode might need a bit more help texts that explain rules', NULL, '2026-12-11T01:09:48Z', '2026-12-11T01:18:54Z', 2463, NULL, 'rule', NULL, '');
+INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (870, 'Endless is a goal, not a switch (except in Gamemaster mode)', 'answered', '[]', 'The developer, 2026-12-10, in chat; see decision 868.', 'Endless play changes the rules completely, so players pick it as a goal of its own for every way of playing. Only Gamemaster mode keeps endless as a switch, since that mode is customized anyway.', 'Two choices: how you play (alone or as a team; co-operative taking turns; competitive taking turns; competitive simultaneous) and the goal («12 questions to the top» or «Endless»); single player: «12 questions to the top», «Endless» | separator | «Gamemaster mode» with an Endless switch; endless simultaneous: points race, three hearts, a heart lost for a round without an answer', NULL, '2026-12-11T01:19:32Z', '2026-12-11T01:19:32Z', NULL, NULL, 'rule', NULL, '');
 
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (1, 1, '2026-10-11T23:14:36Z', '2026-10-11T23:16:05Z', 'done', NULL, 0, 'd7fb13f0580397cd7e3cb79641c26f1f67ace8b0', NULL, 'claude-opus-5-5[1m]', '102a6d61-be2f-483e-83e1-57951f33bbef', NULL, 14, 28, 8375, 677422, 59914, 0.78240839999999989, NULL, NULL, 73367, 'work', NULL, NULL);
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2, 12, '2026-10-11T23:16:05Z', '2026-10-11T23:17:00Z', 'done', NULL, 0, 'c4bab21ed411ec2cadb1435ebb3fa8c838bbca71', NULL, 'claude-opus-5-5[1m]', 'e075f121-119b-411e-af9c-9034110e6417', NULL, 6, 12, 5681, 191036, 29983, 0.3917392, NULL, NULL, 73367, 'work', NULL, NULL);
@@ -64802,6 +64883,9 @@ INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, b
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2946, 2462, '2026-12-10T07:00:52Z', '2026-12-10T07:05:33Z', 'done', NULL, 0, '413c80e597c2fc8aefe60665eda22598b70f6802', 'app', 'claude-sonnet-5-5', '6012e6de-b609-40a0-aa40-6df1e91f8cdd', NULL, 26, 46, 10704, 1576034, 76193, 0.5695074, 91640, 60, 496962, 'work', 1, 'sonnet');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2947, 2462, '2026-12-10T07:05:33Z', '2026-12-10T07:12:21Z', 'done', NULL, 0, '5ce224442eb2b3ef75843c9c6e2569bf95a39cea', 'app', 'claude-opus-5-5', '977f90d9-6e52-4094-b973-48432031df69', NULL, 30, 56, 13152, 1848709, 72608, 1.2138698, 88099, 60, 496962, 'verify', 1, 'opus');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2948, 2463, '2026-12-10T07:12:21Z', '2026-12-10T07:12:44Z', 'blocked', NULL, 0, '4276cd2cbd6213947cc108f31e76ffbd23bf5872', 'app', 'claude-sonnet-5-5', '9612862c-fe3d-4ab2-9997-955aaff6555e', NULL, 6, 12, 1226, 242554, 33525, 0.1706394, 48704, 60, 496962, 'work', 1, 'sonnet');
+INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2949, 2463, '2026-12-11T01:04:48Z', '2026-12-11T01:10:00Z', 'blocked', NULL, 0, 'ae1a4c4a0142fb641ff7ea72a0eec1b3368bca42', 'app', 'claude-sonnet-5-5', '33575a62-6f98-4757-8091-50437772c313', NULL, 19, 34, 10536, 934490, 58286, 0.43202100000000004, 71962, 60, 496962, 'work', 1, 'sonnet');
+INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2950, 2470, '2026-12-11T01:10:00Z', '2026-12-11T01:16:43Z', 'done', NULL, 0, '84fa480771c056405367aa3bdcf5c17c57d7cbc7', 'app', 'claude-sonnet-5-5', '7a7d9e7f-c9d2-44dd-a3e2-c561d3166ad9', NULL, 34, 66, 17547, 2777030, 100224, 0.8542010000000001, 115857, 60, 496962, 'work', 1, 'sonnet');
+INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2951, 2470, '2026-12-11T01:16:43Z', NULL, 'running', NULL, NULL, '6f402f8af4e58b466eeff60bf2a3082fb99bf99e', 'app', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 496962, 'verify', 1, 'opus');
 
 INSERT INTO task_try (id, task_id, try, note, evidence, created_at, verdict, findings, verify_run, decided_at) VALUES (1, 2402, 1, '2026-11-19, app/client/src/engine/{game,state}.ts, engine/session.test.ts, game/screens/Timed.svelte, authoring/tools/gallery{_saves.mjs,.py}, plans/13-game-modes.md, plans/decisions.md', 'Engine takes a heart from every seat in at an unclaimed time-out (it did not before): new test "timed: an unclaimed time-out takes a life from every seat in, at once (task 2402)" in engine/session.test.ts plus updated round-end / round-12 tests; node --test session.test.ts game.test.ts: 37 pass, 0 fail. Rule recorded as decision 772: Timed mode: an unclaimed time-out costs every player still in a heart (no second heart at that round''s end, so the round-12 repeat of decision 281 stays reachable; all_at_risk = every seat in on its last heart)
 No highlighted answer on an unclaimed time-out: Playwright on the built client (npm run serve via gallery.py''s Server), real 2-seat timed session (gallery save session-2: pad + keyboard/mouse), real clock, nobody claims; DOM at the reveal: all 4 answer tiles plain "answer glass" (no right/wrong/dim), 0 badges, on both questions; screenshots /tmp/t2402/shots/q1-2-during.png, q2-3-after.png read: correct answer not marked
@@ -65928,6 +66012,11 @@ First start shows rules before Player/Join, Got it carries on: scratch Playwrigh
 Second start doesn''t show them: solo again went straight to Player: PASS.
 Reopen from Player, Join and Esc menu, keyboard (Enter, Backspace, Esc) and pad (A, B), mouse: 20 checks, ALL PASS; nothing broken, no code fix needed.
 npm run check (type-check, knip, ruff) passes.', '2026-12-10T07:05:28Z', 'accepted', 'Set work/gallery/sets/task-2462/en has 5 distinct English rules shots (solo, gamemaster, rr-coop, rr-competitive, timed), viewed; menu_check.mjs passes; own CDP browser run, 43 checks pass: first start shows rules for all 5 modes, Got it via Enter/pad A goes on, rules_seen saved, second start skips (same page and after reload), reopen from Player/Join/Esc menu with mouse, Space, arrows+Enter, Backspace/Esc/pad B back; npm run check passes; link /gallery?set=task-2462 in evidence and plans/27-rules.md', 2947, '2026-12-10T07:12:15Z');
+INSERT INTO task_try (id, task_id, try, note, evidence, created_at, verdict, findings, verify_run, decided_at) VALUES (140, 2470, 1, '2026-12-11, engine/game.ts, choiceDraft.ts, Choice/Mode/Rules.svelte, locales, gallery, plans', 'Endless chosen as a mode: Mode screen tile `mode-endless` (single-player step); gallery rules step clicked it and reached the screen (`trivia-gallery --only rules-endless`).
+Own rules screen: screenshot "Endless mode: Rules" with goal/climb/points/end bullets and Jokers card, text from `rules.endless`.
+Gamemaster has the switch: Choice toggle `endless` in gamemaster config only; engine test starts gamemaster with `endless: true` (200), solo with `endless` refused (409) in `src/engine/endless.test.ts`.
+`npm run check`, `npm test` (all pass after test update), `npm run build`, `qgen validate` all OK.
+Follow-up added for multiplayer Endless.', '2026-12-11T01:16:37Z', NULL, NULL, NULL, NULL);
 
 INSERT INTO task_decision (task_id, decision_id) VALUES (25, 1);
 INSERT INTO task_decision (task_id, decision_id) VALUES (26, 1);
@@ -66761,6 +66850,7 @@ INSERT INTO task_decision (task_id, decision_id) VALUES (2442, 841);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2442, 852);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2447, 860);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2463, 868);
+INSERT INTO task_decision (task_id, decision_id) VALUES (2463, 869);
 
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (150, 146);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (639, 1726);
@@ -67510,6 +67600,7 @@ INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (313, 
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (773, 772, '');
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (864, 222, '');
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (865, 864, '');
+INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (870, 867, '');
 
 INSERT INTO summary (id, task_id, body, head_commit, created_at) VALUES (1, 1132, '# Trivia: executive summary
 
