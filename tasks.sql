@@ -53275,7 +53275,7 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - Translate `rules.*` in [es.ts](app/client/src/locales/es.ts), [de.ts](app/client/src/locales/de.ts), [zh-Hans.ts](app/client/src/locales/zh-Hans.ts) and [zh-Hant.ts](app/client/src/locales/zh-Hant.ts); in [es-ES.ts](app/client/src/locales/es-ES.ts) only where Spain''s Spanish differs from `es`.
 - Read each locale''s guide in [app/client/src/locales/style/](app/client/src/locales/style/) first: glossary terms (mode names, joker names, gamemaster), form of address (de: no plural address, infinitive style), button conventions. New bad patterns found go into the guide.
 - Keep the placeholders: numbers and joker names come from the engine and `joker.*.name`, never typed into a string.
-- Remove the `rules` exception from `SAME_OK` in [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs) and its comment.
+- Remove the `rules` exception and its comment from [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs): in `SAME_OK`, or in the temporary exception list (entry owned by this task) once `task 2485: Literals check: compare every catalog with en, permanent and temporary exception lists` has moved it there.
 - Make a review set of the rules shots in every UI language: `trivia-gallery --set task-<id> --only <shots>` (the shots `task 2462: Rules screens: gallery shots for review and a browser check` added); look at each picture for text that overflows or is cut.
 - Update [plans/27-rules.md](plans/27-rules.md): status, "Strings" (no more English copies).
 
@@ -53450,8 +53450,105 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 - Victory in `timed-endless`: without the tower the left column holds only the winner''s seat tag, floating; the review in `task 2482` decides, or give the column something (e.g. the winner''s points).
 
 Done when: the gallery shots `timed-endless-question`, `timed-endless-wrong`, a new `timed-endless-nobody-wins` and `timed-endless-end` looked at; `npm run check`, `npm test`, `npm run build` pass.', '2026-12-11T04:15:13Z', '2026-12-11T13:03:30Z', 2476, 0, NULL, 'app', 'verifying', NULL, NULL, NULL, 0, NULL);
-INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2484, 235, 'create tasks for plan 235: UI translations complete: stricter check, audit, translate what''s missing', 'split', 'open', 1000, NULL, 'Split plan 235 into tasks and identify all decisions that need to be made. If the plan already has tasks,
-bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-11T16:06:17Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2484, 235, 'create tasks for plan 235: UI translations complete: stricter check, audit, translate what''s missing', 'split', 'done', 1000, '2026-12-11, tasks 2485, 2486, 2487, 2488, 2489, 2490, 2491 added (all work tree app); task 2464''s body: its rules exception may sit in the temporary exception list after task 2485; no decision needed; no files changed', 'Split plan 235 into tasks and identify all decisions that need to be made. If the plan already has tasks,
+bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-11T16:06:17Z', '2026-12-11T16:08:05Z', NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2485, 235, 'Literals check: compare every catalog with en, permanent and temporary exception lists', 'work', 'open', NULL, NULL, 'Step 1 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`. Today [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs) compares en/de/zh leaves only with `es` (the source, [es.ts](app/client/src/locales/es.ts)); `es` is never compared with `en`, so `rules.*` (`rulesEn`, 63 leaves) is English in every catalog and nothing fails; English pasted into de/zh passes when `es` differs; `SAME_OK` holds `/^rules\./`, a temporary exception with no owner.
+
+## What to do
+- In [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs):
+  - `es`, `de`, `zh-Hans`, `zh-Hant`: a leaf identical to `en`''s fails (only leaves with letters once `{param}`s are stripped, as today''s rule). Keep today''s "same as in es" rule for en/de/zh.
+  - `es-ES` ([es-ES.ts](app/client/src/locales/es-ES.ts), an override): its own leaves are checked like `es`''s.
+  - Permanent `SAME_OK`: per locale or for all, each entry with one line of reason (names, key letters, formats like `{games} · {won}`, loanwords such as de «Team», «Standard»). Today''s entries move there, except `rules`.
+  - Temporary exceptions: a separate list; each entry has a key pattern and the id of the open task that removes it; the comment at the entry says `PLACEHOLDER(<task id>)` (AGENTS.md, "Unpolished game parts"). First entry: `rules.*` → `task 2464: Rules screens: translate the approved rules text into every UI language`.
+  - An exception whose task is closed fails: the script asks `pm show <id>` when `pm` is on `PATH`; without `pm` (nix sandbox, a player''s build) that part is skipped, the rest still runs.
+  - An exception that matches no failing leaf fails too (nothing stale).
+  - A listing mode (a flag, e.g. `--temporary`): prints the temporary exceptions with their tasks, exit 1 if any; the release check will use it.
+- Every leaf the stricter check newly reports:
+  - rightly the same (name, loanword, format): permanent `SAME_OK` with its reason;
+  - an untranslated text: a temporary exception owned by `task 2489: Translate every catalog key the audit lists, in every shipping catalog`. Don''t translate here.
+- Docs: [plans/15a-ui-translation.md](plans/15a-ui-translation.md) (what the check compares, the two lists); the `npm run check` line in [AGENTS.md](AGENTS.md) only if it changes.
+- 2464''s body already says where its exception will be; nothing to edit there.
+
+## Done when
+- `npm run check` passes with only owned temporary exceptions (each names an open task).
+- Shown once by hand, not committed: an English leaf pasted into `de.ts` fails; a temporary exception with a closed task''s id fails.
+- The task note lists the temporary exceptions per owning task (count of leaves per locale).
+- The project''s checks pass.', '2026-12-11T16:07:49Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2486, 235, 'Release check: a step that fails while a temporary translation exception is left', 'work', 'open', NULL, NULL, 'Step 1 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`. `trivia-release-check` ([authoring/steam/release_check.py](authoring/steam/release_check.py)) doesn''t look at translations today; a release must not ship with a text that is knowingly untranslated.
+
+## What to do
+- A new step (name e.g. `translations`) in [authoring/steam/release_check.py](authoring/steam/release_check.py), for the full build and `--demo`: runs the listing mode that `task 2485: Literals check: compare every catalog with en, permanent and temporary exception lists` added to [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs); fails while any temporary exception is left and names each (locale or pattern, owning task) in the report `work/steam/<tag>/release-check.md`.
+- `--skip <step>` works as for the other steps.
+- Test in [authoring/steam/test_release_check.py](authoring/steam/test_release_check.py): the step fails on a test exception and passes with none.
+- One line each: `trivia-release-check` in [AGENTS.md](AGENTS.md) ("Commands") and the release-check part of [README.md](README.md); [plans/15a-ui-translation.md](plans/15a-ui-translation.md) names the step.
+
+## Done when
+- With today''s `rules` exception (`task 2464: Rules screens: translate the approved rules text into every UI language`) the step fails and names it; `--skip` skips it; the test passes.
+- The project''s checks pass.', '2026-12-11T16:07:49Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2487, 235, 'npm run build runs the literals check first', 'work', 'open', NULL, NULL, 'Step 1 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`. Today only `npm run check` runs `check:literals`; `npm run build` (vite, [app/client/package.json](app/client/package.json)) checks nothing, so a build with an untranslated text succeeds. `decision 865: Languages and bundles: offered iff the UI catalog is complete; both base bundles in every build; no question fallback` asks for build checks of this kind.
+
+## What to do
+- [app/client/package.json](app/client/package.json): `build` runs [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs) before `vite build` (the check takes seconds); the same for the demo build (`TRIVIA_DEMO=1`).
+- The script''s last part reads `app/data/` (pools per catalog language) and `check:literals` also runs `subset-fonts.mjs --check`: verify that `nix build .#app` ([flake.nix](flake.nix)), `trivia-desktop-build` and `TRIVIA_DEMO=1 npm run build -w app/client` still work. Where one can''t see `app/data/` or the fonts, split the catalog part out (a flag or an own entry point) and let the build run only that; `npm run check` keeps running everything.
+- Docs: the `npm run build` line in [AGENTS.md](AGENTS.md) ("Commands") and [plans/15a-ui-translation.md](plans/15a-ui-translation.md).
+
+## Done when
+- A catalog leaf made equal to `en` by hand (not committed) makes `npm run build` fail with the check''s message; reverted, the build passes.
+- `nix build .#app` and `trivia-desktop-build` pass (evidence: their output or exit codes in the task note).
+- The project''s checks pass.', '2026-12-11T16:07:49Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2488, 235, 'Audit: on-screen text outside the catalogs and a list per locale of what is untranslated', 'work', 'open', NULL, NULL, 'Step 1 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`: the full list of what is not translated, as the input of step 2. No translating in this task.
+
+## What to do
+- Catalog leaves: run the stricter check of `task 2485: Literals check: compare every catalog with en, permanent and temporary exception lists` with its temporary exceptions switched off, and read every catalog in [app/client/src/locales/](app/client/src/locales/) (`es`, `es-ES`, `de`, `zh-Hans`, `zh-Hant`) against `en` once by eye for what the check can''t see: English or Spanish words inside an otherwise translated leaf, a leaf in the wrong language, half-translated plurals. Also the permanent `SAME_OK` list: is every entry really the same word in that language?
+- Text outside the catalogs that reaches the screen or a screen reader and that the literals check misses: `aria-*`, `title`, `alt`, `placeholder` attributes and strings built in TS under [app/client/src/](app/client/src/); engine messages shown on screen ([app/client/src/](app/client/src/) engine code, error texts); the desktop shell''s dialogs, menus and window titles ([app/desktop/](app/desktop/)); the `/comodines` page; `PLACEHOLDER(<task id>)` texts (list them with their task, they stay).
+- Where the literals check could catch a class it misses today cheaply (e.g. `aria-label="…"` literals), add a follow-up task to this plan; don''t build it here.
+- Result, in [plans/15a-ui-translation.md](plans/15a-ui-translation.md) (a section "Audit 2026-12") and in the task note: per locale, key → current text; and a second list, file:line → text, for on-screen text outside the catalogs. `rules.*` only as one line (owned by `task 2464: Rules screens: translate the approved rules text into every UI language`).
+- Every catalog leaf found that the check doesn''t report yet: make the check report it if cheap, else list it for the translation task.
+
+## Done when
+- The two lists exist in [plans/15a-ui-translation.md](plans/15a-ui-translation.md); an empty list says "none" and how it was looked for.
+- The task note gives the counts per locale.
+- The project''s checks pass.', '2026-12-11T16:07:50Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2489, 235, 'Translate every catalog key the audit lists, in every shipping catalog', 'work', 'open', NULL, NULL, 'Step 2 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`. Input: the per-locale list (key → current text) in [plans/15a-ui-translation.md](plans/15a-ui-translation.md), section "Audit 2026-12", from `task 2488: Audit: on-screen text outside the catalogs and a list per locale of what is untranslated`, and the temporary exceptions in [app/client/scripts/check-literals.mjs](app/client/scripts/check-literals.mjs) that name this task.
+
+## What to do
+- Read [app/client/src/locales/style/](app/client/src/locales/style/)`<locale>.md` before touching a locale (glossary, form of address; de: no plural address, infinitive style); new bad patterns found go into the guide.
+- Translate every listed key in [es.ts](app/client/src/locales/es.ts), [de.ts](app/client/src/locales/de.ts), [zh-Hans.ts](app/client/src/locales/zh-Hans.ts), [zh-Hant.ts](app/client/src/locales/zh-Hant.ts); [es-ES.ts](app/client/src/locales/es-ES.ts) only where Spain''s Spanish differs from `es`. Keep `{param}`s and plural forms.
+- Not `rules.*`: its English awaits the developer (`task 2464: Rules screens: translate the approved rules text into every UI language`, `task 2482: Endless as a goal: gallery review set and the developer''s review of screens and English rules text`).
+- A leaf that is rightly the same as `en` (name, loanword, format): into the permanent `SAME_OK` list with its one-line reason, not translated by force.
+- Remove every temporary exception that names this task.
+- Mark the translated keys as done in the audit section of [plans/15a-ui-translation.md](plans/15a-ui-translation.md).
+- Task note: the list of screens whose text changed (the gallery task needs it).
+
+## Done when
+- No temporary exception is left except `task 2464`''s (`rules.*`) and, if open, those of the task for text outside the catalogs.
+- `npm run check`, `npm test`, `npm run build`, `qgen validate` pass.', '2026-12-11T16:07:50Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2490, 235, 'On-screen text outside the catalogs: move it into the catalogs and translate it', 'work', 'open', NULL, NULL, 'Step 2 of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`. Input: the second list (file:line → text) in [plans/15a-ui-translation.md](plans/15a-ui-translation.md), section "Audit 2026-12", from `task 2488: Audit: on-screen text outside the catalogs and a list per locale of what is untranslated`: `aria-*`, `title`, alt texts, engine messages shown on screen, desktop shell dialogs, `/comodines`.
+
+- If that list is empty: drop this task with that reason (`pm task drop … --release`).
+
+## What to do
+- Client ([app/client/src/](app/client/src/)): each listed text becomes a catalog key in [es.ts](app/client/src/locales/es.ts) (the source, `Catalog` type) and every other catalog; the code reads it through the catalog. `rg` for an existing key with the same text first (decision 199).
+- Desktop shell ([app/desktop/](app/desktop/), `.mjs`, can''t import client TS): use the shell''s existing way of localising its texts if it has one; else the smallest table in the shell, keyed by the save''s language, with a comment naming the source.
+- Read [app/client/src/locales/style/](app/client/src/locales/style/)`<locale>.md` first; new bad patterns into it.
+- `PLACEHOLDER(<task id>)` texts stay as they are.
+- Mark the entries as done in the audit section; task note: the screens whose text changed.
+
+## Done when
+- Every entry of the list is in the catalogs (or the shell''s table) in es, es-ES (where it differs), en, de, zh-Hans, zh-Hant, or listed with the reason it stays.
+- `npm run check`, `npm test`, `npm run build`, `qgen validate` pass; no temporary exception left except `task 2464: Rules screens: translate the approved rules text into every UI language`''s.', '2026-12-11T16:07:51Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2491, 235, 'Gallery review set of the screens with newly translated text, checked for overflow', 'work', 'open', NULL, NULL, 'Last task of `plan 235: UI translations complete: stricter check, audit, translate what''s missing`: the translations of `task 2489: Translate every catalog key the audit lists, in every shipping catalog` and `task 2490: On-screen text outside the catalogs: move it into the catalogs and translate it` seen on screen.
+
+## What to do
+- The screens whose text changed: from those two tasks'' notes (`pm show 2489`, `pm show 2490`) and their commits'' diffs of [app/client/src/locales/](app/client/src/locales/); map them to shots with `trivia-gallery --list`.
+- `trivia-gallery --set task-<this task''s id> --only <shots>` in every UI language (es, es-ES, en, de, zh-Hans, zh-Hant); never a full run.
+- Look at every picture: text that overflows, is cut, wraps badly or is still in another language. Fix by rewording within the locale''s style guide ([app/client/src/locales/style/](app/client/src/locales/style/)); a layout change that is more than a line of CSS becomes a follow-up task. Re-shoot what changed.
+- A changed text with no shot (e.g. a desktop shell dialog): say so in the note and how it was checked instead.
+
+## Done when
+- The review set exists; the task note links it, `/gallery?set=task-<id>`, and lists what was found and fixed.
+- The manifest lists no unmatched text for the shots of the set.
+- `npm run check`, `npm test`, `npm run build`, `qgen validate` pass; no temporary exception left except `task 2464: Rules screens: translate the approved rules text into every UI language`''s.', '2026-12-11T16:07:51Z', NULL, 2484, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
@@ -62036,6 +62133,9 @@ Endless simultaneous in play: standings after an answer, last heart, the end:
 ![](pm-images/4c12cd7fd18f.png)
 
 Noted while looking: no overflow or cut text; the standings panel covers part of answers B and D on the reveal; rules titles read «Endless mode: Rules» and «Co-operative: taking turns (Endless): Rules».', 'Endless is no longer a switch on a game mode but a goal players pick: a Game mode screen alone, and two screens in local multiplayer (how you play, then what the goal is). Each endless way of playing now has its own English rules screen, and a new simultaneous endless mode has its game screens. The developer has to say whether these look and read right before the rules are translated into the other languages.', 'looks good. the "how do you play" screen: float "co-operative" and "competitive" out of the buttons and put those as caption on top. use a vertical separator to separate the co-operative game mode from the competitive ones', NULL, '2026-12-11T13:36:37Z', '2026-12-11T16:00:30Z', 2482, NULL, 'rule', NULL, '');
+INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (879, 'Endless as a goal: approve the changed «How do you play?» screen?', 'pending', '["Approve as shown", "Change (the developer says what)"]', 'Review set (English): `/gallery?set=task-2482`; rules text [plans/27-rules.md](plans/27-rules.md). Changed per `decision 878: Endless as a goal: approve the screens and the English rules text?`: «How do you play?», captions «Co-operative» | «Competitive», buttons «Taking turns», «Taking turns», «Simultaneous».
+
+![](pm-images/5c50afe9bcde.png)', 'When several people play together on one screen, the game first asks how they want to play. After the developer''s feedback the two group names, co-operative and competitive, now sit as captions above their buttons, with a line separating the co-operative group from the competitive ones. The developer has to say whether this looks right before the rules text is translated.', NULL, NULL, '2026-12-11T16:08:09Z', NULL, 2482, NULL, 'rule', NULL, '');
 
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (1, 1, '2026-10-11T23:14:36Z', '2026-10-11T23:16:05Z', 'done', NULL, 0, 'd7fb13f0580397cd7e3cb79641c26f1f67ace8b0', NULL, 'claude-opus-5-5[1m]', '102a6d61-be2f-483e-83e1-57951f33bbef', NULL, 14, 28, 8375, 677422, 59914, 0.78240839999999989, NULL, NULL, 73367, 'work', NULL, NULL);
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2, 12, '2026-10-11T23:16:05Z', '2026-10-11T23:17:00Z', 'done', NULL, 0, 'c4bab21ed411ec2cadb1435ebb3fa8c838bbca71', NULL, 'claude-opus-5-5[1m]', 'e075f121-119b-411e-af9c-9034110e6417', NULL, 6, 12, 5681, 191036, 29983, 0.3917392, NULL, NULL, 73367, 'work', NULL, NULL);
@@ -65124,6 +65224,7 @@ INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, b
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2979, 2481, '2026-12-11T13:28:01Z', '2026-12-11T13:31:40Z', 'done', NULL, 0, 'f66c15a90ee7577b1b47e3af1b750565cfac0176', 'app', 'claude-opus-5-5', 'd0597a73-e19b-4837-90e7-a936964e0aa2', NULL, 10, 20, 4042, 445708, 43649, 0.5192536, 58683, 60, 496962, 'verify', 2, 'opus');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2980, 2482, '2026-12-11T13:31:41Z', '2026-12-11T13:36:41Z', 'blocked', NULL, 0, '9cfa30f3446844f46f3d92a220f91c4aa4c2f851', 'app', 'claude-sonnet-5-5', 'd87befd7-7d8d-4e32-8fc1-4b8583156150', NULL, 21, 20, 3748, 538952, 72892, 0.3829832, 88237, 60, 496962, 'work', 1, 'sonnet');
 INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2981, 2482, '2026-12-11T16:00:39Z', NULL, 'running', NULL, NULL, '569401be6b2925f95c420c6b724530c5814840d3', 'app', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 496962, 'work', 1, 'sonnet');
+INSERT INTO run (id, task_id, started_at, ended_at, result, reason, exit_code, base_commit, worktree, model, session_id, continues_run, turns, input_tokens, output_tokens, cache_read_tokens, cache_creation_tokens, cost_usd, context_tokens, cache_minutes, pid, kind, try, asked_model) VALUES (2982, 2484, '2026-12-11T16:06:18Z', '2026-12-11T16:08:11Z', 'done', NULL, 0, '5f3c27f569201fcdf5df3a469149e6d686602b18', NULL, 'claude-fable-5-2', 'cdef2685-9a3f-4feb-afcc-a7ac5541da40', NULL, 8, 14, 10514, 349693, 69227, 1.5982426, 69819, 60, 496962, 'work', NULL, 'fable');
 
 INSERT INTO task_try (id, task_id, try, note, evidence, created_at, verdict, findings, verify_run, decided_at) VALUES (1, 2402, 1, '2026-11-19, app/client/src/engine/{game,state}.ts, engine/session.test.ts, game/screens/Timed.svelte, authoring/tools/gallery{_saves.mjs,.py}, plans/13-game-modes.md, plans/decisions.md', 'Engine takes a heart from every seat in at an unclaimed time-out (it did not before): new test "timed: an unclaimed time-out takes a life from every seat in, at once (task 2402)" in engine/session.test.ts plus updated round-end / round-12 tests; node --test session.test.ts game.test.ts: 37 pass, 0 fail. Rule recorded as decision 772: Timed mode: an unclaimed time-out costs every player still in a heart (no second heart at that round''s end, so the round-12 repeat of decision 281 stays reachable; all_at_risk = every seat in on its last heart)
 No highlighted answer on an unclaimed time-out: Playwright on the built client (npm run serve via gallery.py''s Server), real 2-seat timed session (gallery save session-2: pad + keyboard/mouse), real clock, nobody claims; DOM at the reveal: all 4 answer tiles plain "answer glass" (no right/wrong/dim), 0 badges, on both questions; screenshots /tmp/t2402/shots/q1-2-during.png, q2-3-after.png read: correct answer not marked
@@ -67201,6 +67302,7 @@ INSERT INTO task_decision (task_id, decision_id) VALUES (2475, 873);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2475, 874);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2475, 875);
 INSERT INTO task_decision (task_id, decision_id) VALUES (2482, 878);
+INSERT INTO task_decision (task_id, decision_id) VALUES (2482, 879);
 
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (150, 146);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (639, 1726);
@@ -67959,6 +68061,14 @@ INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2482, 247
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2482, 2479);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2482, 2480);
 INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2482, 2481);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2486, 2485);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2487, 2485);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2488, 2485);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2489, 2488);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2490, 2488);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2490, 2489);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2491, 2489);
+INSERT INTO task_prerequisite_tasks (task_id, prerequisite_id) VALUES (2491, 2490);
 
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (33, 38, 'default bundles only: non-base bundles off by default');
 INSERT INTO decision_supersedes (decision_id, superseded_id, note) VALUES (99, 33, 'jokers field only: presets Estándar / Sin límite / Personalizado are back on the configure screen; Como las cartas dropped');
