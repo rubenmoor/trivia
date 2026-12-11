@@ -18,7 +18,7 @@
   const KEY = {
     solo: "solo", "solo-endless": "endless", gamemaster: "gamemaster", "rr-coop": "rrCoop", "rr-coop-endless": "endlessCoop",
     "rr-competitive": "rrCompetitive", "rr-competitive-endless": "endlessCompetitive", timed: "timed",
-    "timed-endless": "timed", // PLACEHOLDER(2481): timed's rules until its own screen
+    "timed-endless": "endlessTimed",
   } as const;
   const NAME = {
     solo: "mode.standard", "solo-endless": "mode.endless", gamemaster: "mode.gamemaster", "rr-coop": "mode.rrCoop", "rr-coop-endless": "mode.rrCoop",
@@ -34,12 +34,12 @@
     "rr-coop": ["goal", "play", "lose", "win"],
     "rr-competitive": ["goal", "play", "lose", "win"],
     timed: ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
-    "timed-endless": ["claim", "lose", "rounds", "count", "hearts", "out", "unclaimed", "win"],
+    "timed-endless": ["claim", "points", "climb", "count", "hearts", "out", "end"],
   } as const satisfies Record<GameMode, readonly string[]>;
   const hasJokers = $derived(mode !== "gamemaster" && baseMode(mode) !== "timed");
   const title = $derived(
     mode === "solo" ? t("rules.name.solo") : mode === "solo-endless" ? t("rules.name.endless")
-    : mode === "rr-coop-endless" || mode === "rr-competitive-endless" ? `${t(NAME[mode])} (${t("mode.endless")})` : t(NAME[mode]));
+    : mode === "rr-coop-endless" || mode === "rr-competitive-endless" || mode === "timed-endless" ? `${t(NAME[mode])} (${t("mode.endless")})` : t(NAME[mode]));
 
   const seconds = (ms: number) => ms / 1000;
   const pace = paceMs("hectic");

@@ -958,7 +958,8 @@ def greeting_timed(r):
 def rules(r):
     """The Rules screen of each mode, English text, on the first start of the mode (task 2462)."""
     for kind, mode in (("single", "solo"), ("single", "solo-endless"), ("single", "gamemaster"), ("multi", "rr-coop"), ("multi", "rr-coop-endless"),
-                       ("multi", "rr-competitive"), ("multi", "rr-competitive-endless"), ("multi", "timed")):
+                       ("multi", "rr-competitive"), ("multi", "rr-competitive-endless"), ("multi", "timed"),
+                       ("multi", "timed-endless")):
         to_mode(r, "rules")
         if kind == "multi":
             pick_multi(r, mode)
@@ -1324,7 +1325,7 @@ STEPS = [
     (["mods", "mods-notice", "mods-crashed", "mods-empty"], mods),
     (["mode-how", "mode-goal", "join-empty", "join-name-picker", "join-5", "greeting-session", "join-8", "join-keyboard-timed",
       "choice-rr-coop", "choice-timed", "choice-rr-competitive", "bundles-session"], multiplayer),
-    (["rules-solo", "rules-solo-endless", "rules-gamemaster", "rules-rr-coop", "rules-rr-coop-endless", "rules-rr-competitive", "rules-rr-competitive-endless", "rules-timed"], rules),
+    (["rules-solo", "rules-solo-endless", "rules-gamemaster", "rules-rr-coop", "rules-rr-coop-endless", "rules-rr-competitive", "rules-rr-competitive-endless", "rules-timed", "rules-timed-endless"], rules),
     (["greeting-timed-2", "greeting-timed-8"], greeting_timed),
     (["start-resume-session", "start-resume-session-2", "start-resume-session-5", "start-resume-session-8", "menu-session", "seat-lost"], in_session),
     (["level-rr-coop", "select-rr-coop", "correct-rr-coop", "wrong-rr-coop", "victory-rr-coop", "level-rr-competitive",
