@@ -68,3 +68,4 @@ Seen in review; guidance, not a lint. Wrong → right.
 - Colloquial «aus» for a state: «Mods gefunden, aus bis zur Freigabe» → «Mods gefunden, deaktiviert bis zur Freigabe» (`mods.held`)
 - Vague purge wording: «Näxt & Weg: tschüss, Thema „…“» → «Alle Fragen zum Thema „…“ entfernen» (`joker.skip.purge`, review 2026-10-16)
 - Old joker names, don't use (D-108): «Zaunpfahl» → «Wink», «Näxt» → «Näxt & Weg», «Gang runter» → «Glücksfee»
+- Rules screen (task 2464): «Wer zuerst den Knopf drückt» not plural address; «Person»/«Personen» for players, «man» for impersonal («Ohne Herzen scheidet man aus»)

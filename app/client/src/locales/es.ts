@@ -2,7 +2,6 @@
 // Players are addressed as «ustedes» (D-6). Leaves: a string, a plural map ({ one, other, … }) or a
 // string[] of variants. `error` holds the engine's refusals by code (plan 22).
 
-import { rulesEn } from "./en.ts";
 
 const es = {
   app: {
@@ -337,8 +336,88 @@ const es = {
     difficulty: "Dificultad {start}–{end}",
   },
   /** The Mode screens (MD-7, task 1463): «Solo o en grupo» or «Multijugador», then the mode; names English first in code, Spanish per 15a. */
-  /** English until the developer approves it (task 2460). */
-  rules: rulesEn,
+  rules: {
+    title: "Reglas",
+    open: "Reglas",
+    gotIt: "Entendido",
+    name: { solo: "Modo de juego estándar", endless: "Modo sin fin" },
+    jokersTitle: "Comodines",
+    endless: {
+      goal: "Sin niveles y sin final: jueguen todo el tiempo que quieran.",
+      climb: "Las respuestas correctas suben la dificultad, más rápido en racha; las incorrectas la bajan.",
+      points: "Puntos como en la carrera: correcta = dificultad², incorrecta = −1.",
+      end: "Salgan desde el menú (Esc) para ver sus puntos.",
+      jokers: "Para toda la partida:",
+    },
+    endlessCoop: {
+      goal: "Sin niveles ni final: el equipo sigue jugando, por turnos.",
+      climb: "Dificultad del equipo: las correctas suben, más rápido en racha; las incorrectas bajan.",
+      points: "Un solo puntaje del equipo: correcta = dificultad², incorrecta = −1.",
+      end: "Nadie queda fuera. Salgan desde el menú (Esc) para ver el resultado.",
+      jokers: "El equipo los comparte:",
+    },
+    endlessCompetitive: {
+      goal: "Sin niveles ni final: todos siguen jugando por turnos, nadie queda fuera.",
+      climb: "Por jugador: las correctas suben, más rápido en racha; las incorrectas bajan.",
+      points: "Puntos propios: correcta = dificultad², incorrecta = −1.",
+      ranks: "Las preguntas usan la dificultad promedio de todos. El puesto sigue los puntos; los empates comparten puesto.",
+      end: "Salgan desde el menú (Esc): la clasificación queda final.",
+      jokers: "Cada jugador tiene los suyos:",
+    },
+    endlessTimed: {
+      claim: "Compitan con los demás: quien presione su botón primero se queda con la pregunta.",
+      points: "Quien se queda con la pregunta tiene {claim} segundos para responder. Correcta = dificultad², incorrecta = −1.",
+      time: "Quedarse sin tiempo después de reclamarla cuenta como incorrecta: −1.",
+      unclaimed: "¿Nadie la reclama? Termina a los {question} segundos, con una pista cada {hint}.",
+      chill: "En el ritmo Tranquilo, todos los tiempos se duplican.",
+      climb: "Una dificultad compartida: las correctas la suben; las incorrectas o sin reclamar la bajan.",
+      count: "Cada ronda tiene tantas preguntas como jugadores que siguen en juego.",
+      hearts: "Todos empiezan con {lives} corazones. Quien no acierta en una ronda pierde uno.",
+      out: "Sin corazones, el jugador queda fuera pero conserva sus puntos.",
+      end: "Gana el último jugador en pie. Si los últimos quedan fuera a la vez, nadie gana.",
+    },
+    solo: {
+      goal: "Suban {levels} niveles, solos o como un solo equipo.",
+      play: "En cada nivel se elige una de {cards} cartas de pregunta.",
+      lose: "Una respuesta incorrecta termina la partida.",
+      win: "Respondan bien en el nivel {levels} para ganar la partida.",
+      jokers: "Para toda la partida:",
+    },
+    gamemaster: {
+      goal: "Una persona, el anfitrión, maneja la partida mientras los demás intentan subir todos los niveles.",
+      play: "Cada sesión en el modo anfitrión se personaliza.",
+      levels: "Niveles y cartas: se elige cuántos niveles tiene la partida y cuántas cartas de pregunta ofrece cada nivel.",
+      difficulty: "Dificultad: un rango de fácil a difícil, para toda la partida o nivel por nivel.",
+      media: "Las preguntas de video y audio se pueden activar o apagar.",
+      jokers: "Comodines: un ajuste (estándar o ilimitado) o su propia cantidad de cada comodín.",
+      answers: "Avance: tras una respuesta, el juego espera a que se envíe o sigue de inmediato.",
+      end: "Durante la partida, el anfitrión mantiene el control y puede cambiar y deshacer preguntas.",
+    },
+    rrCoop: {
+      goal: "Todos juegan juntos como un solo equipo e intentan superar los {levels} niveles.",
+      play: "Los jugadores se turnan en el orden en que entraron, una pregunta cada uno. Todos pueden opinar, pero solo quien tiene el turno elige y confirma la respuesta.",
+      lose: "Una respuesta incorrecta termina la partida para todos.",
+      win: "Una respuesta correcta en el nivel {levels} gana para todos.",
+      jokers: "El equipo los comparte:",
+    },
+    rrCompetitive: {
+      goal: "Una carrera al nivel {levels}: cada jugador sube su propia escalera.",
+      play: "Los jugadores se turnan en el orden en que entraron, una pregunta cada uno. Cada jugador tiene su propio nivel y sus propias cartas de pregunta.",
+      lose: "Una respuesta incorrecta saca solo a ese jugador; los demás siguen.",
+      win: "Gana el primero en responder bien en el nivel {levels}, y también el último jugador que quede.",
+      jokers: "Cada jugador tiene los suyos:",
+    },
+    timed: {
+      claim: "Compitan con los demás: quien presione su botón primero se queda con la pregunta y tiene {claim} segundos para responder.",
+      lose: "Una respuesta incorrecta, o quedarse sin tiempo tras reclamarla, y el jugador queda fuera.",
+      rounds: "La ronda 1 tiene preguntas del nivel 1, la ronda 2 del nivel 2, y así sucesivamente.",
+      count: "Cada ronda tiene tantas preguntas como jugadores que siguen en juego.",
+      hearts: "Un jugador que no dio ninguna respuesta correcta en una ronda pierde un corazón. Todos empiezan con {lives} corazones.",
+      out: "Un jugador que perdió todos sus corazones queda fuera.",
+      unclaimed: "¿Nadie reclama una pregunta? Termina a los {question} segundos, con una pista nueva cada {hint} segundos. En el ritmo Tranquilo, todos los tiempos se duplican.",
+      win: "La ronda {levels} es muerte súbita: la primera respuesta correcta gana, y la pregunta se repite si nadie acierta.",
+    },
+  },
   mode: {
     kindTitle: "¿Quién juega?",
     howTitle: "¿Cómo se juega?",

@@ -47,3 +47,4 @@ Seen in review; guidance, not a lint. Wrong → right.
 - Spain-only words in `es`: «Pulsa otra vez» → «Presiona otra vez» (decision 59)
 - Vague purge wording: «Paso y fuera: adiós al tema «…»» → «Quitar todas las preguntas del tema «…»» (`joker.skip.purge`, review 2026-10-16)
 - Old joker names, don't use (D-108): «Paso» → «Paso y fuera», «Bájale» → «Hada madrina», «Cambiazo» → «Doña Exigente», «Francotirador» → «Tiro mágico»
+- Rules text (task 2464): impersonal («se elige una de {cards} cartas») or «ustedes»; «Salgan», «Presione» → es-ES overrides «Salid», «pulse»
