@@ -1,7 +1,6 @@
 // German catalog (plans/15a-ui-translation.md, LUI-5): Claude's draft, native-speaker check in the
 // playtest. No plural address, infinitive prompts (style/de.md). Joker names: pm decisions 54–58.
 import type { Catalog } from "./es.ts";
-import { rulesEn } from "./en.ts";
 
 export const de = {
   app: {
@@ -298,8 +297,88 @@ export const de = {
     lineBundles: "Fragenpakete: {bundles}",
     difficulty: "Schwierigkeit {start}–{end}",
   },
-  /** English until the developer approves it (task 2460). */
-  rules: rulesEn,
+  rules: {
+    title: "Regeln",
+    open: "Regeln",
+    gotIt: "Verstanden",
+    name: { solo: "Standardspiel", endless: "Endlosmodus" },
+    jokersTitle: "Joker",
+    endless: {
+      goal: "Keine Stufen und kein Sieg: spielen, so lange man will.",
+      climb: "Richtige Antworten erhöhen die Schwierigkeit, in einer Serie schneller; falsche senken sie.",
+      points: "Punkte wie in der Karriere: richtig = Schwierigkeit², falsch = −1.",
+      end: "Über das Menü (Esc) beenden, um die Punkte zu sehen.",
+      jokers: "Für das ganze Spiel:",
+    },
+    endlessCoop: {
+      goal: "Keine Stufen, kein Sieg: das Team spielt reihum weiter.",
+      climb: "Schwierigkeit des Teams: richtige Antworten steigern sie, in einer Serie schneller; falsche senken sie.",
+      points: "Eine Teampunktzahl: richtig = Schwierigkeit², falsch = −1.",
+      end: "Niemand scheidet aus. Über das Menü (Esc) beenden, um das Ergebnis zu sehen.",
+      jokers: "Das Team teilt sie:",
+    },
+    endlessCompetitive: {
+      goal: "Keine Stufen, kein Sieg: alle spielen reihum weiter, niemand scheidet aus.",
+      climb: "Pro Person: richtige Antworten steigern sie, in einer Serie schneller; falsche senken sie.",
+      points: "Eigene Punkte: richtig = Schwierigkeit², falsch = −1.",
+      ranks: "Die Fragen richten sich nach der durchschnittlichen Schwierigkeit aller. Der Rang folgt den Punkten; bei Gleichstand teilen sich Personen einen Rang.",
+      end: "Über das Menü (Esc) beenden: Das Ranking ist dann endgültig.",
+      jokers: "Jede Person hat eigene:",
+    },
+    endlessTimed: {
+      claim: "Gegeneinander: Wer zuerst den eigenen Knopf drückt, sichert sich die Frage.",
+      points: "Für eine gesicherte Frage bleiben {claim} Sekunden zum Antworten. Richtig = Schwierigkeit², falsch = −1.",
+      time: "Läuft nach dem Sichern die Zeit ab, zählt das als falsch: −1.",
+      unclaimed: "Niemand sichert sich die Frage? Sie endet nach {question} Sekunden, alle {hint} Sekunden gibt es einen Hinweis.",
+      chill: "Im Tempo „Gemütlich“ sind alle Zeiten doppelt so lang.",
+      climb: "Eine gemeinsame Schwierigkeit: richtige Antworten erhöhen sie, falsche oder nicht gesicherte senken sie.",
+      count: "Jede Runde hat so viele Fragen, wie noch Personen im Spiel sind.",
+      hearts: "Alle starten mit {lives} Herzen. Wer in einer Runde nicht richtig antwortet, verliert eines.",
+      out: "Ohne Herzen scheidet man aus, behält aber seine Punkte.",
+      end: "Wer zuletzt übrig bleibt, gewinnt. Scheiden die letzten gleichzeitig aus, gewinnt niemand.",
+    },
+    solo: {
+      goal: "{levels} Stufen erklimmen, allein oder als ein Team.",
+      play: "Auf jeder Stufe eine von {cards} Fragenkarten wählen.",
+      lose: "Eine falsche Antwort beendet das Spiel.",
+      win: "Auf Stufe {levels} richtig antworten, um das Spiel zu gewinnen.",
+      jokers: "Für das ganze Spiel:",
+    },
+    gamemaster: {
+      goal: "Eine Person, die Spielleitung, steuert das Spiel, während die anderen versuchen, alle Stufen zu erklimmen.",
+      play: "Jede Runde im Spielleitermodus wird individuell eingerichtet.",
+      levels: "Stufen und Karten: festlegen, wie viele Stufen das Spiel hat und wie viele Fragenkarten jede Stufe bietet.",
+      difficulty: "Schwierigkeit: ein Bereich von leicht bis schwer, für das ganze Spiel oder Stufe für Stufe.",
+      media: "Video- und Audiofragen lassen sich ein- oder ausschalten.",
+      jokers: "Joker: eine Voreinstellung (Standard oder unbegrenzt) oder eine eigene Anzahl pro Joker.",
+      answers: "Weiter: Nach einer Antwort wartet das Spiel auf das Absenden oder geht sofort weiter.",
+      end: "Während des Spiels behält die Spielleitung die Kontrolle und kann Fragen ändern und rückgängig machen.",
+    },
+    rrCoop: {
+      goal: "Alle spielen zusammen als ein Team und versuchen, alle {levels} Stufen zu schaffen.",
+      play: "Reihum in der Reihenfolge des Beitritts, jeweils eine Frage. Alle dürfen mitreden, aber nur wer an der Reihe ist, wählt die Antwort und legt sie fest.",
+      lose: "Eine falsche Antwort beendet das Spiel für alle.",
+      win: "Eine richtige Antwort auf Stufe {levels} gewinnt für alle.",
+      jokers: "Das Team teilt sie:",
+    },
+    rrCompetitive: {
+      goal: "Ein Rennen zu Stufe {levels}: Jede Person erklimmt ihre eigene Leiter.",
+      play: "Reihum in der Reihenfolge des Beitritts, jeweils eine Frage. Jede Person hat eine eigene Stufe und eigene Fragenkarten.",
+      lose: "Eine falsche Antwort schickt nur diese Person aus dem Spiel; die anderen spielen weiter.",
+      win: "Wer zuerst auf Stufe {levels} richtig antwortet, gewinnt, ebenso die Person, die zuletzt übrig bleibt.",
+      jokers: "Jede Person hat eigene:",
+    },
+    timed: {
+      claim: "Gegeneinander: Wer zuerst den eigenen Knopf drückt, sichert sich die Frage und hat {claim} Sekunden zum Antworten.",
+      lose: "Eine falsche Antwort oder ablaufende Zeit nach dem Sichern, und die Person scheidet aus.",
+      rounds: "Runde 1 hat Fragen der Stufe 1, Runde 2 der Stufe 2 und so weiter.",
+      count: "Jede Runde hat so viele Fragen, wie noch Personen im Spiel sind.",
+      hearts: "Wer in einer Runde keine richtige Antwort gegeben hat, verliert ein Herz. Alle starten mit {lives} Herzen.",
+      out: "Wer alle Herzen verloren hat, scheidet aus.",
+      unclaimed: "Niemand sichert sich eine Frage? Sie endet nach {question} Sekunden, alle {hint} Sekunden gibt es einen neuen Hinweis. Im Tempo „Gemütlich“ sind alle Zeiten doppelt so lang.",
+      win: "Runde {levels} ist ein plötzlicher Tod: Die erste richtige Antwort gewinnt, und die Frage wiederholt sich, wenn niemand sie trifft.",
+    },
+  },
   mode: {
     kindTitle: "Wer spielt?",
     howTitle: "Wie wird gespielt?",

@@ -1,6 +1,6 @@
 # 27 — Rules screens
 
-**Status:** approved (decision 876, task 2463); text revised after decisions 868 and 869 (joker icons, gamemaster setup help), English only; translation follows (task 2464)
+**Status:** approved (decision 876, task 2463); text revised after decisions 868 and 869 (joker icons, gamemaster setup help), translated in every UI language (task 2464)
 
 Every game mode has one full rules screen, the same layout for all. The text says only what is particular to the mode; the basics (pick one of four answers) are taken as known.
 
@@ -17,7 +17,8 @@ Every game mode has one full rules screen, the same layout for all. The text say
 
 ## Strings
 - English text: `rulesEn` in `locales/en.ts` (`en.rules`): `title`, `open`, `gotIt`, then per mode `solo`, `endless`, `gamemaster`, `rrCoop`, `rrCompetitive`, `timed` with `goal`, `play`, `end`, `jokers`; gamemaster adds `levels`, `difficulty`, `media`, `jokers`, `answers` (session setup help, decision 869); joker rows show the joker icon.
-- The other catalogs (es, de, zh-Hans, zh-Hant; es-ES inherits) hold the same English object (`rulesEn`) until the text is approved; `scripts/check-literals.mjs` lets `rules.*` equal es for now.
+- Translated in `es`, `de`, `zh-Hans`, `zh-Hant`; `es-ES` overrides only the «vosotros», «pulsa», «vídeo» and perfect leaves (task 2464). No English copies left; `scripts/check-literals.mjs` has no `rules` exception.
+- Mode names in the title come from `mode.*`; the gamemaster is «anfitrión» / «Spielleitung» / «主持人» as in the guides; de has no plural address.
 - Mode names on the screen reuse `mode.*`.
 
 ## Endless (task 2470)
@@ -38,3 +39,6 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Gallery shots `rules-solo`, `rules-gamemaster`, `rules-rr-coop`, `rules-rr-coop-endless`, `rules-rr-competitive`, `rules-rr-competitive-endless`, `rules-timed`, `rules-timed-endless` (step `rules` in `authoring/tools/gallery.py`); set `task-2462`, English only: `/gallery?set=task-2462`.
 - Gallery saves have every mode's rules seen (other shots walk past the screen); save `rules` has none.
 - Browser check passed (keyboard, pad, mouse): first start shows rules and «Got it» goes on, second start skips, reopen from Player, Join and the Esc menu.
+
+## Translation review set (task 2464)
+- Gallery set `task-2464` (the same eight shots, all six UI languages): `/gallery?set=task-2464`; no overflow or cut text seen.

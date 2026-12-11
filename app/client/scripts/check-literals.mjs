@@ -214,8 +214,6 @@ const SAME_OK = [
 ];
 /** Temporary: untranslated leaves, each owned by an open task (`pm show`; closed = fails). PLACEHOLDER(<task id>). */
 const TEMPORARY = [
-  // PLACEHOLDER(2464): rules text English in every catalog until approved and translated
-  { re: /^rules\./, task: 2464, subject: "Rules screens: translate the approved rules text into every UI language" },
 ];
 
 const isLeaf = (v) => typeof v === "string" || Array.isArray(v) || "other" in v;

@@ -22,6 +22,32 @@ export const esES = {
     body: "Si aceptáis, al cerrarse el juego envía datos anónimos de las partidas: qué preguntas se respondieron, si bien o mal, nivel, dificultad y comodines.",
     change: "Lo podéis cambiar en el menú.",
   },
+  rules: {
+    endless: {
+      goal: "Sin niveles y sin final: jugad todo el tiempo que queráis.",
+      end: "Salid desde el menú (Esc) para ver vuestros puntos.",
+    },
+    endlessCoop: {
+      end: "Nadie queda fuera. Salid desde el menú (Esc) para ver el resultado.",
+    },
+    endlessCompetitive: {
+      end: "Salid desde el menú (Esc): la clasificación queda final.",
+    },
+    endlessTimed: {
+      claim: "Competid con los demás: quien pulse su botón primero se queda con la pregunta.",
+    },
+    solo: {
+      goal: "Subid {levels} niveles, solos o como un solo equipo.",
+      win: "Responded bien en el nivel {levels} para ganar la partida.",
+    },
+    gamemaster: {
+      media: "Las preguntas de vídeo y audio se pueden activar o apagar.",
+    },
+    timed: {
+      claim: "Competid con los demás: quien pulse su botón primero se queda con la pregunta y tiene {claim} segundos para responder.",
+      hearts: "Un jugador que no ha dado ninguna respuesta correcta en una ronda pierde un corazón. Todos empiezan con {lives} corazones.",
+    },
+  },
   flag: {
     pickerTitle: "Escribid una nota",
     copyFailed: "No se ha podido copiar: seleccionad el texto y copiadlo.",

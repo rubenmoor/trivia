@@ -1,7 +1,6 @@
 // Traditional Chinese catalog (plans/15a-ui-translation.md): OpenCC s2twp of zh-Hans plus a Taiwan vocabulary pass (decision 762), no native-speaker check yet (plan 141).
 // Style guide: style/zh-Hant.md. Joker names: decision 775 (Set A), final.
 import type { Catalog } from "./es.ts";
-import { rulesEn } from "./en.ts";
 
 export const zhHant = {
   app: {
@@ -293,8 +292,88 @@ export const zhHant = {
     lineBundles: "題包：{bundles}",
     difficulty: "難度{start}–{end}",
   },
-  /** English until the developer approves it (task 2460). */
-  rules: rulesEn,
+  rules: {
+    title: "規則",
+    open: "規則",
+    gotIt: "明白了",
+    name: { solo: "標準模式", endless: "無盡模式" },
+    jokersTitle: "錦囊",
+    endless: {
+      goal: "沒有關卡，也沒有終點：想玩多久就玩多久。",
+      climb: "答對會提高難度，連續答對提高得更快；答錯會降低難度。",
+      points: "積分和生涯一樣：答對 = 難度²，答錯 = −1。",
+      end: "從選單（Esc）退出，查看你的積分。",
+      jokers: "整局通用：",
+    },
+    endlessCoop: {
+      goal: "沒有關卡，也沒有終點：團隊輪流一直玩下去。",
+      climb: "團隊難度：答對會升，連續答對升得更快；答錯會降。",
+      points: "全隊共用一個積分：答對 = 難度²，答錯 = −1。",
+      end: "沒有人出局。從選單（Esc）退出，查看結果。",
+      jokers: "全隊共用：",
+    },
+    endlessCompetitive: {
+      goal: "沒有關卡，也沒有終點：大家輪流一直玩下去，沒有人出局。",
+      climb: "每位玩家各自計算：答對會升，連續答對升得更快；答錯會降。",
+      points: "各自的積分：答對 = 難度²，答錯 = −1。",
+      ranks: "題目按所有人的平均難度出。名次按積分排，同分並列。",
+      end: "從選單（Esc）退出：名次就此定下。",
+      jokers: "每位玩家各有一份：",
+    },
+    endlessTimed: {
+      claim: "與其他玩家對抗：誰先按下按鈕，誰就搶到這道題。",
+      points: "搶到的題有{claim}秒作答時間。答對 = 難度²，答錯 = −1。",
+      time: "搶到後超時算答錯：−1。",
+      unclaimed: "沒人搶？{question}秒後結束，每{hint}秒給一次提示。",
+      chill: "悠閒節奏下，所有時間加倍。",
+      climb: "共用一個難度：答對會升，答錯或無人搶答會降。",
+      count: "每一輪的題數等於仍在場的玩家人數。",
+      hearts: "每人開局有{lives}顆心。一輪中沒有答對，就失去一顆心。",
+      out: "心用完的玩家出局，但保留積分。",
+      end: "只剩一位玩家時，他獲勝。如果最後幾位同時出局，則無人獲勝。",
+    },
+    solo: {
+      goal: "闖過{levels}關，單人或作為一個團隊。",
+      play: "每一關從{cards}張題卡中選一張。",
+      lose: "答錯一題，遊戲結束。",
+      win: "在第{levels}關答對，即可通關。",
+      jokers: "整局通用：",
+    },
+    gamemaster: {
+      goal: "由一個人，也就是主持人，掌控遊戲，其他人努力闖過所有關卡。",
+      play: "主持人模式的每一局都可以自訂。",
+      levels: "關卡和題卡：選擇遊戲有幾關，每一關提供幾張題卡。",
+      difficulty: "難度：從簡單到困難的範圍，可用於整局，也可以逐關設定。",
+      media: "影片和音訊題可以開啟或關閉。",
+      jokers: "錦囊：選一個預設（標準或無限），或自訂每種錦囊的數量。",
+      answers: "繼續方式：答題後，遊戲要麼等待送出，要麼立即繼續。",
+      end: "遊戲中，主持人始終掌控全局，可以更換和復原題目。",
+    },
+    rrCoop: {
+      goal: "所有人組成一個團隊，一起闖過全部{levels}關。",
+      play: "玩家按加入的順序輪流，每人一題。大家都可以商量，但只有輪到的玩家選擇並鎖定答案。",
+      lose: "答錯一題，所有人的遊戲都結束。",
+      win: "在第{levels}關答對，所有人獲勝。",
+      jokers: "全隊共用：",
+    },
+    rrCompetitive: {
+      goal: "衝向第{levels}關的比賽：每位玩家爬自己的階梯。",
+      play: "玩家按加入的順序輪流，每人一題。每位玩家有自己的關卡和自己的題卡。",
+      lose: "答錯只會讓這位玩家出局，其他人繼續。",
+      win: "第一個在第{levels}關答對的玩家獲勝，最後留下的玩家也獲勝。",
+      jokers: "每位玩家各有一份：",
+    },
+    timed: {
+      claim: "與其他玩家對抗：誰先按下按鈕，誰就搶到這道題，並有{claim}秒作答時間。",
+      lose: "答錯，或搶到後超時，該玩家出局。",
+      rounds: "第1輪是第1關的題，第2輪是第2關的題，以此類推。",
+      count: "每一輪的題數等於仍在場的玩家人數。",
+      hearts: "一輪中沒有答對的玩家失去一顆心。每人開局有{lives}顆心。",
+      out: "心用完的玩家出局。",
+      unclaimed: "沒人搶題？{question}秒後結束，每{hint}秒給一次新提示。悠閒節奏下，所有時間加倍。",
+      win: "第{levels}輪是決勝輪：第一個答對的人獲勝，沒人答對則重出一題。",
+    },
+  },
   mode: {
     kindTitle: "誰來玩？",
     howTitle: "你們怎麼玩？",

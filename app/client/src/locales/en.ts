@@ -3,8 +3,8 @@
 import type { Catalog } from "./es.ts";
 
 /** The rules screen's text, one set per mode (plans/27-rules.md, task 2460). `{levels}`, `{cards}`, `{jokers}`, `{lives}`,
- * `{question}`, `{claim}`, `{hint}` come from the engine's constants. Other catalogs hold this English until it is approved. */
-export const rulesEn = {
+ * `{question}`, `{claim}`, `{hint}` come from the engine's constants. */
+const rulesEn = {
   title: "Rules",
   open: "Rules",
   gotIt: "Got it",

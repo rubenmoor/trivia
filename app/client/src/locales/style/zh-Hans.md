@@ -46,3 +46,4 @@ Seen in review; guidance, not a lint. Wrong → right.
 - Space between Chinese and digits («第 3 关») → «第3关»
 - «标记» for flagging a question → «举报»
 - Bare «成就» for Steam achievements → «Steam 成就»
+- Rules text (task 2464): no space between Chinese and `{param}` or digits («第{levels}关», «{claim}秒»)
