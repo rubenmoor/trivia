@@ -108,8 +108,9 @@ function literalsOf(expr) {
   return [...expr.matchAll(/"([^"]*)"|'([^']*)'|`((?:[^`\\]|\\.)*)`/g)].map((m) => m[1] ?? m[2] ?? m[3]).filter((l) => LETTER.test(l));
 }
 
-/** The first literal with text in a dynamic attribute expression; a catalog key (`flag.on`) is no text. */
-const dynamicText = (expr) => literalsOf(expr).find((l) => !/^[a-z]\w*(\.\w+)+$/i.test(l)) ?? null;
+/** The first literal with text in a dynamic attribute expression; a catalog key (`flag.on`) or a dynamic key
+ * prefix (`mods.kind.` of t(`mods.kind.${k}`)) is no text. */
+const dynamicText = (expr) => literalsOf(expr).find((l) => !/^[a-z]\w*(\.\w+)+\.?$|^[a-z]\w*\.$/i.test(l)) ?? null;
 
 function lineAt(src, offset) {
   return src.slice(0, offset).split("\n").length;
