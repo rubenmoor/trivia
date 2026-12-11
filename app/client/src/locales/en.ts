@@ -8,9 +8,13 @@ export const rulesEn = {
   title: "Rules",
   open: "Rules",
   gotIt: "Got it",
-  /** The «Endless» switch's rules (plans/27-rules.md): a block on the rules of solo, rr-coop and rr-competitive. */
+  /** Title of a mode's screen where the mode's own name isn't enough (decision 868). */
+  name: { solo: "Standard game mode" },
+  /** The jokers section (decision 868): each joker's `joker.*.rule`, with how many there are. */
+  jokersTitle: "Jokers",
+  /** Endless mode's text, kept for its own rules screen (decision 868; no screen yet). */
   endless: {
-    title: "With the Endless switch",
+    title: "Endless mode",
     solo: {
       goal: "No levels, no win: play as long as you like.",
       climb: "Right answers raise difficulty, faster in a streak; wrong ones lower it.",
@@ -32,34 +36,40 @@ export const rulesEn = {
     },
   },
   solo: {
-    goal: "Climb through {levels} levels, alone or as one team around the TV.",
+    goal: "Climb {levels} levels, alone or as one team.",
     play: "On each level you pick one of {cards} question cards.",
-    end: "One wrong answer ends the game. Answer correctly on level {levels} and you win.",
-    jokers: "Jokers for the whole game: {jokers}.",
+    lose: "One wrong answer ends the game.",
+    win: "Answer correctly on level {levels} to beat the game.",
+    jokers: "For the whole game:",
   },
   gamemaster: {
-    goal: "One person, the gamemaster, runs the game while the others try to climb all the levels (normally {levels}).",
-    play: "Before the game, the gamemaster sets the difficulty, question bundles, levels, cards per level and whether answers have to be locked in. The menu (Esc) changes all of this at any time.",
-    end: "A wrong answer ends the game, unless the gamemaster undoes it. The gamemaster can also skip, block or replace a question, and jump to another level.",
-    jokers: "The gamemaster decides how many jokers there are and when the players get them.",
+    goal: "One person, the gamemaster, runs the game while the others try to climb all the levels.",
+    play: "Each session in gamemaster mode is customized.",
+    end: "During the game, the gamemaster remains in control and can change and undo questions.",
   },
   rrCoop: {
     goal: "Everybody plays together as one team and tries to clear all {levels} levels.",
     play: "Players take turns in the order they joined, one question each. Everyone may talk it over, but only the player whose turn it is picks and locks in the answer.",
-    end: "One wrong answer ends the game for everybody. A right answer on level {levels} wins it for everybody.",
-    jokers: "The team shares one set of jokers: {jokers}.",
+    lose: "One wrong answer ends the game for everybody.",
+    win: "A right answer on level {levels} wins it for everybody.",
+    jokers: "The team shares them:",
   },
   rrCompetitive: {
     goal: "A race to level {levels}: every player climbs their own ladder.",
     play: "Players take turns in the order they joined, one question each. Every player has their own level and their own question cards.",
-    end: "A wrong answer puts only that player out; the others play on. The first to answer correctly on level {levels} wins, and so does the last player left.",
-    jokers: "Every player has their own jokers: {jokers}.",
+    lose: "A wrong answer puts only that player out; the others play on.",
+    win: "The first to answer correctly on level {levels} wins, and so does the last player left.",
+    jokers: "Every player has their own:",
   },
   timed: {
-    goal: "Everybody answers the same questions at the same time. Be the last one standing after {levels} rounds.",
-    play: "Round 1 has level 1 questions, round 2 level 2, and so on; each round asks one question per player still in. Press your button first to claim the question, then you have {claim} seconds to answer. Nobody claims it? It ends after {question} seconds, with a new hint every {hint} seconds. On the Chill pace, all times are doubled.",
-    end: "A wrong answer, or running out of time after claiming, puts you out. At the end of a round, everyone who gave no right answer in it loses a heart; you start with {lives}. Round {levels} is sudden death: the first right answer wins, and the question repeats if nobody gets it.",
-    jokers: "There are no jokers.",
+    claim: "Compete with other players: whoever presses their button first claims the question and has {claim} seconds to answer.",
+    lose: "One wrong answer, or running out of time after claiming, and the player drops out.",
+    rounds: "Round 1 has level 1 questions, round 2 level 2, and so on.",
+    count: "Each round has as many questions as there are players still in.",
+    hearts: "A player who has given no right answer in a round loses a heart. Everybody starts with {lives} hearts.",
+    out: "A player who has lost all their hearts drops out.",
+    unclaimed: "Nobody claims a question? It ends after {question} seconds, with a new hint every {hint} seconds. On the Chill pace, all times are doubled.",
+    win: "Round {levels} is sudden death: the first right answer wins, and the question repeats if nobody gets it.",
   },
 };
 

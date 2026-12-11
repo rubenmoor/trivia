@@ -1,11 +1,11 @@
 # 27 — Rules screens
 
-**Status:** built (task 2460: Rules screens: write the English rules text for each game mode and build it into the game); English only, awaiting the developer's review of wording and layout; translation follows after approval
+**Status:** built (task 2460); text and layout revised after decision 868 (task 2463), English only, awaiting the developer's second review; translation follows after approval
 
 Every game mode has one full rules screen, the same layout for all. The text says only what is particular to the mode; the basics (pick one of four answers) are taken as known.
 
 ## Screen
-- `game/screens/Rules.svelte`, screen name `Rules` (mods can replace it): title = mode name + «Rules», four blocks (goal, how it goes, how it ends, jokers), «Back» and «Got it» (primary, Enter/A).
+- `game/screens/Rules.svelte`, screen name `Rules` (mods can replace it): title = mode name + «Rules» (solo: «Standard game mode: Rules», decision 868), one bullet card per mode (lead line + bullets) and, on solo/rr-coop/rr-competitive, a «Jokers» card with every joker's rule and count (`rules.jokersTitle`, `joker.*.rule`), «Back» and «Got it» (primary, Enter/A).
 - Numbers come from the engine, never typed into strings: levels `LEVELS`, cards `PER_LEVEL`, jokers `STANDARD_JOKERS` with the joker names from `joker.*.name`, lives `LIVES`, seconds `QUESTION_MS`, `CLAIM_MS` and the hint time of `paceMs("hectic")` (`engine/choice.ts`, `engine/selection.ts`).
 - Facts were taken from the code (`engine/game.ts`), not from older plan text.
 
@@ -29,6 +29,7 @@ Every game mode has one full rules screen, the same layout for all. The text say
 - Reachable from: Rules button (Player, Join) and a «Rules» row in the Esc menu (`game/Overlay.svelte`, any mode, over the menu like Credits).
 
 ## Open
+- Endless: decision 868 wants its own mode with its own rules screen, not a switch (solo, co-op, competitive); the «With the Endless switch» block is off the screen, its text kept in `rules.endless` for that screen; the mode itself is a follow-up task
 - Multiplayer modes are not built yet (`BUILT_MODES`); their rules show once they are.
 - Gamemaster mode: the rules go to everybody on the first start; a separate gamemaster-only view is not done.
 
