@@ -144,6 +144,8 @@ export function t(key: TextKey, params?: Params): string {
   return missing(key);
 }
 
+if (trace) (window as unknown as { __galleryT: typeof t }).__galleryT = t; // the gallery renders error lines through it
+
 /** The lines of a variant entry. Missing → `[⟦key⟧]`. */
 export function variants(key: VariantsKey): readonly string[] {
   const v = lookup(key);
