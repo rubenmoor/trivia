@@ -25,4 +25,6 @@ Differences from `es` only.
 Seen in review; guidance, not a lint. Wrong → right.
 - «ustedes» leaking in because a new `es` string got no override: every new `es` string that addresses the players gets its `es-ES` leaf in the same change
   - fixed in task 800: `outlook.none` «… que ya vieron» → «… que ya habéis visto»; `outlook.exhausted` «Ya vieron todas …» → «Ya habéis visto todas …»
+- Latin American preterite for a just-finished event inherited from `es`: every new `es` string with «-ó»/«se acabó» for something that just happened gets its `es-ES` perfect in the same change
+  - fixed in task 2490: `error.claim_taken` «… ya reclamó …» → «… ya ha reclamado …»; `error.not_your_claim`; `error.not_expired` «no se acabó» → «no se ha acabado»
 - Overriding a leaf that reads the same in Spain: leave it to `es`
