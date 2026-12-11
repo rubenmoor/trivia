@@ -12433,6 +12433,61 @@ INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, 
 INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, created_by_task, archived_by_decision) VALUES (233, 9, 'Rules screens: review and finish', NULL, '- Builds on `task 2460: Rules screens: write the English rules text for each game mode and build it into the game` (screen [app/client/src/game/screens/Rules.svelte](app/client/src/game/screens/Rules.svelte), keys `rules.*`, notes in [plans/27-rules.md](plans/27-rules.md)).
 - First: pictures of the rules screens for the developer, and a check in the browser that the screen works.
 - Later, once the developer approves the English: the translations, in a task of its own.', 'Every game mode now has a rules screen with English text. Before the text is translated, the developer looks at pictures of each screen and checks that it works in the game. This plan collects that review and the work that follows it.', '2026-12-10T05:31:59Z', NULL, NULL);
+INSERT INTO plan (id, milestone_id, subject, priority, body, intro, created_at, created_by_task, archived_by_decision) VALUES (234, 16, 'Endless as a goal: mode and goal screens, endless simultaneous', 400, 'Endless becomes a goal players pick, not a switch on a mode. The developer, 2026-12-10: endless changes the rules completely, so a switch on «Standard» is wrong; supersedes the switch part of `decision 867: Endless: a switch on solo and the multiplayer kinds, skill ladder 1..15, career points` (skill ladder and points stay) and implements the endless part of `decision 868: Rules screens: approve the English text and layout?`. Built today as a switch by `task 2455`, `task 2456`, `task 2457`, `task 2458`, `task 2459` (flag `endless?: true` in `lib/types.ts`, `engine/state.ts`; `endless_invalid`).
+
+## Two choices: how you play, what for
+- How: alone or as one team, co-operative taking turns, competitive taking turns, competitive simultaneous (claiming)
+- What for (the goal): «12 questions to the top» or «Endless»
+- Every way of playing offers both goals; Gamemaster mode stays apart
+
+## Single player: Mode screen
+- Buttons: «12 questions to the top», «Endless» | vertical separator | «Gamemaster mode»
+- «12 questions to the top» is today''s Standard; its rules screen title stays «Standard game mode: rules» (decision 868)
+- Gamemaster mode: an Endless switch in its setup (today refused by `endless_invalid`): the skill ladder picks the difficulty, the gamemaster keeps control (change, undo questions); not mentioned on the Gamemaster rules screen (decision 868)
+- No Endless switch anywhere else
+
+## Local multiplayer: two screens
+- Screen «How do you play?» replaces today''s Co-operative/Competitive split (task 2457): «Co-operative: taking turns» (rr-coop), «Competitive: taking turns» (rr-competitive), «Competitive: simultaneous» (timed)
+- Screen «What''s the goal?», after each of the three: «12 questions to the top» or «Endless»
+- Back from the goal screen returns to «How do you play?»; Back there to the single/multiplayer choice
+- Key chips per decision 671
+
+## Engine: endless as a mode
+- Endless is a mode value, not a flag: solo, rr-coop, rr-competitive, timed each get an endless variant; Gamemaster keeps a flag
+- Skill ladder and points from decision 867 unchanged for solo, co-op, competitive taking turns
+- Old saves with `endless: true` still load (map flag → mode); save version per the save rules
+- Seen events, `rules_seen`, telemetry, achievements, career: the endless modes count as their own modes; achievements as decided for endless today (no win achievement: there is no win)
+
+## New: endless simultaneous (timed endless)
+- The developer''s rules, 2026-12-10:
+  - as timed: every question to all players, claim, `CLAIM_MS` to answer, hints, a round has as many questions as players left
+  - points race as the other endless modes: right = difficulty², a wrong answer costs points; a wrong answer does not drop the player out
+  - three hearts per player (`LIVES`); a player who answered no question in a round loses a heart; no hearts left: the player drops out
+  - no round 12, no sudden death; difficulty follows one shared skill ladder
+  - standings with overtakes as competitive taking turns (`game/Standings.svelte`, `game/standings.ts`)
+- Open, decisions for the developer before building:
+  - "answered no question" in a round: no claim at all, or no correct answer?
+  - cost of a wrong answer (−1 as solo invites claiming every question)
+  - after a wrong answer: may that player claim the same question again, may others?
+  - how the shared ladder moves (per right/wrong answer of anyone, per round?)
+  - when it ends: one player left (they win?), all out, or only by quitting; final ranking by points or by order of dropping out
+- Drama and sound as timed (pulsing heart at the last heart, last 3 s tick)
+
+## Rules screens
+- Each endless mode has its own rules screen (four blocks as `plans/27-rules.md`: goal, how it goes, how it ends, jokers); the «With the Endless switch» block goes
+- Titles: «Endless: rules» etc., mode names from `mode.*`
+- English first; joins the review of the rules text (`task 2463: Rules screens: the developer''s review of the English text and layout` or a review decision of its own) before `task 2464: Rules screens: translate the approved rules text into every UI language`
+
+## UI strings and docs
+- All new strings in every locale per `locales/style/<locale>.md`; rules text English only until approved
+- `endless_invalid` and its UI messages updated (task 2467)
+- Docs: `plans/13-game-modes.md`, `plans/27-rules.md`, `plans/14-input.md`; rg "Endless switch", "endless switch", `endless?: true` over code comments and `.md` (decision 200)
+
+## Done when
+- `npm run check`, `npm test`, `npm run build`, `qgen validate` pass; engine tests for every endless mode, old-save load included
+- `menu_check.mjs` walks Mode → goal screens for single player and multiplayer
+- `smoke.mjs --multiplayer` plays each endless multiplayer mode
+- gallery review set: single-player Mode screen, «How do you play?», «What''s the goal?», Gamemaster setup with the switch, each endless rules screen, timed endless game and standings; linked in a review decision for the developer', 'Endless play, where questions never run out and players collect points, is offered today as a switch on the normal game. It changes the rules completely, so players should pick it as a goal of its own, for every way of playing, including a new endless version of the simultaneous game.', '2026-12-11T01:19:33Z', NULL, NULL);
 
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (1, 1, 'write the masterplan', 'masterplan', 'done', NULL, '2026-10-11, plan 1 body; plans/decisions.md (D-52), plans/open-questions.md, plans/project.md (OQ-17 resolved)', 'Write plan 1, the masterplan of this milestone: expand on everything that needs to be done to achieve it,
 divided into parts. State in the masterplan that its own tasks are not implementation work: each of them writes the
@@ -53235,6 +53290,8 @@ INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, crea
 INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2471, 233, 'Endless in the multiplayer modes after decision 868', 'work', 'open', NULL, NULL, '`task 2470: Endless as its own game mode with its own rules screen; a switch only in Gamemaster mode` made Endless a mode of its own (single player) and removed the UI switch from rr-coop and rr-competitive; the engine flag for them (`newSession` `endless`, `engine/endless-session.test.ts`) and the texts `rules.endlessCoop`, `rules.endlessCompetitive` in [app/client/src/locales/en.ts](app/client/src/locales/en.ts) remain, unreachable.
 - Ask the developer (`pm decision add`) how multiplayer Endless is chosen now (own mode tiles under Cooperative / Competitive?), then build it with its rules screens, or drop the dead engine code.
 - Done when: multiplayer Endless is reachable as decided, or the unused code and texts are gone; checks pass.', '2026-12-11T01:16:36Z', NULL, 2470, 0, NULL, 'app', 'implementing', NULL, NULL, NULL, 0, NULL);
+INSERT INTO task (id, plan_id, subject, kind, status, priority, note, body, created_at, retired_at, created_by_task, web, model, worktree, phase, tries, verify_model, verify, extra_tries, revert) VALUES (2472, 234, 'create tasks for plan 234: Endless as a goal: mode and goal screens, endless simultaneous', 'split', 'open', 1000, NULL, 'Split plan 234 into tasks and identify all decisions that need to be made. If the plan already has tasks,
+bring them in line with the plan. A task that writes a plan gets `--kind plan`.', '2026-12-11T01:19:33Z', NULL, NULL, 0, NULL, NULL, 'implementing', NULL, NULL, NULL, 0, NULL);
 
 INSERT INTO decision (id, subject, status, options, body, intro, answer, reason, created_at, closed_at, created_by_task, signoff, kind, decided_by_task, consequences) VALUES (1, 'Target count per difficulty (1–15) for 5000 approved base questions?', 'answered', '["1: 250 · 2: 350 · 3–8: 450 each · 9–11: 330 each · 12–13: 230 each · 14–15: 125 each (sum 5000)", "masterplan draft: 1–2: 490 each · 3–8: 420 each · 9–11: 300 each · 12–13: 200 each · 14–15: 100 each (sum 5000)", "flat: 333 per level (5 extra at 6–10)"]', 'Milestone 1, part 1 (D-52). Today (2026-10-11) approved base by difficulty: 1: 36 · 2: 67 · 3: 96 · 4: 104 · 5: 112 · 6: 147 · 7: 101 · 8: 67 · 9: 74 · 10: 57 · 11: 61 · 12: 38 · 13: 48 · 14: 19 · 15: 8.
 The targets steer `draft` (part 2: aim at the gaps) and are the milestone''s exit check.
