@@ -5,7 +5,7 @@
   // Types of exported signatures stay exported.
   "ignoreExportsUsedInFile": { "interface": true, "type": true },
   // System tools; tsc hoisted from the workspaces.
-  "ignoreBinaries": ["tsc", "unshare", "pulseaudio", "ffmpeg", "trivia-desktop"],
+  "ignoreBinaries": ["tsc", "unshare", "pulseaudio", "ffmpeg", "trivia-desktop", "pm"],
   "ignoreIssues": {
     // task 765: Delete app/server, ServerStore, the trivia command and nix build .#app
     "app/client/src/lib/store.ts": ["exports"]

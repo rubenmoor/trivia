@@ -3,6 +3,7 @@
 // the shipping catalogs against `es`: shortcut keys, `{param}` sets, untranslated leaves (LUI-5).
 // Usage: node scripts/check-literals.mjs [path…]  (default src/game src/lib src/App.svelte; relative to app/client)
 import { readdirSync, readFileSync, statSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -112,7 +113,7 @@ function check(path) {
   return hits.map(([offset, what]) => ({ line: lineAt(raw, offset), what }));
 }
 
-const args = process.argv.slice(2);
+const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const paths = (args.length ? args : ["src/game", "src/lib", "src/App.svelte"]).map((p) => resolve(root, p));
 let failed = 0;
 for (const file of paths.flatMap(files)) {
@@ -147,9 +148,30 @@ const SCREENS = {
 };
 /** Screens that show answers `A`–`D`. */
 const ANSWERS = ["question", "timed"];
-/** Leaves that may read as in `es`: names, shortcut keys, symbols; `rules`: English everywhere until approved (task 2460). */
 SCREENS.timed = SCREENS.question; // Timed binds the Question screen's keys (decision 290)
-const SAME_OK = [/^rules\./, /^app\.title$/, /^overlay\.mods$/, /^mods\.(open|title)$/, /^consent\.no$/, /^screen\.start\.(name|close)$/, /^credits\.(audio|video)$/, /\.key$/, /Key$/];
+/** Permanent: leaves that may read the same as in `es` / `en`, one reason each (the comment). */
+const SAME_OK = [
+  /^app\.title$/, // game name
+  /^overlay\.mods$/, // «Mods» in every language
+  /^mods\.(open|title)$/, // «Mods»
+  /^consent\.no$/, // «No»
+  /^screen\.start\.(name|close)$/, // proper name field, «Cerrar» shared
+  /^credits\.(audio|video)$/, // «Audio», «Video»
+  /^(standings|seat)\.team$/, // de «Team», loanword
+  /^overlay\.soundtrack$/, // de «Soundtrack», loanword
+  /^credits\.version$/, // de «Version {version}», same word
+  /^mods\.kind\.code$/, // de «Code», loanword
+  /^configure\.presets\.standard$/, // de «Standard», loanword
+  /^screen\.player\.placeholder$/, // de «Name», same word
+  /^picker\.letters$/, // zh: Latin letters for the name picker, as en
+  /\.key$/, // shortcut letters
+  /Key$/, // shortcut letters
+];
+/** Temporary: untranslated leaves, each owned by an open task (`pm show`; closed = fails). PLACEHOLDER(<task id>). */
+const TEMPORARY = [
+  // PLACEHOLDER(2464): rules text English in every catalog until approved and translated
+  { re: /^rules\./, task: 2464, subject: "Rules screens: translate the approved rules text into every UI language" },
+];
 
 const isLeaf = (v) => typeof v === "string" || Array.isArray(v) || "other" in v;
 const texts = (v) => (typeof v === "string" ? [v] : Object.values(v));
@@ -165,6 +187,8 @@ function leaves(node, path = "", out = new Map()) {
 }
 
 const base = leaves(es);
+const enLeaves = leaves(CATALOGS.en);
+for (const t of TEMPORARY) t.used = {};
 const problems = [];
 for (const [lang, catalog] of Object.entries(CATALOGS)) {
   const own = leaves(catalog);
@@ -174,9 +198,18 @@ for (const [lang, catalog] of Object.entries(CATALOGS)) {
     if (texts(v).some((t) => typeof t !== "string" || (!t.trim() && !/[oO]pen$/.test(p)))) problems.push(`${lang}: ${p} is empty (only an opening-mark prefix \`…Open\` may be)`);
     else if (b === undefined) problems.push(`${lang}: ${p} is not in es`);
     else if (params(v) !== params(b)) problems.push(`${lang}: ${p} has {${params(v)}}, es {${params(b)}}`);
-    else if ((lang === "en" || lang === "de" || lang.startsWith("zh")) && JSON.stringify(v) === JSON.stringify(b) && !SAME_OK.some((r) => r.test(p))
-      && /\p{L}/u.test(texts(v).join("").replace(/\{\w+\}/g, "")))
-      problems.push(`${lang}: ${p} is the same as in es`);
+    else {
+      const same = [];
+      const pv = JSON.stringify(v);
+      if ((lang === "en" || lang === "de" || lang.startsWith("zh")) && pv === JSON.stringify(b)) same.push("es");
+      const e = enLeaves.get(p);
+      if (lang !== "en" && e !== undefined && pv === JSON.stringify(e)) same.push("en");
+      if (same.length && /\p{L}/u.test(texts(v).join("").replace(/\{\w+\}/g, "")) && !SAME_OK.some((r) => r.test(p))) {
+        const t = TEMPORARY.find((x) => x.re.test(p));
+        if (t) (t.used[lang] ??= []).push(p);
+        else problems.push(`${lang}: ${p} is the same as in ${same.join(" and ")}`);
+      }
+    }
   }
   for (const [screen, keys] of Object.entries(SCREENS)) {
     const live = [...keys, "flag.key"].map((p) => [p, full.get(p)]);
@@ -199,6 +232,19 @@ for (const lang of Object.keys(CATALOGS)) {
     if (!has) problems.push(`${lang}: no base bundle with questions in app/data/${dir} (looked for ${files.join(", ") || "no base bundle lists it"})`);
   }
 }
+// Temporary exceptions: owned by an open task, and still needed.
+const list = process.argv.includes("--temporary");
+for (const t of TEMPORARY) {
+  const n = Object.entries(t.used).map(([l, a]) => `${l} ${a.length}`).join(", ");
+  if (!n) problems.push(`temporary exception ${t.re} (task ${t.task}) matches no untranslated leaf: remove it`);
+  if (list) console.log(`task ${t.task}: ${t.subject}: ${t.re} (${n || "none"})`);
+  const r = spawnSync("pm", ["show", String(t.task)], { encoding: "utf8" });
+  if (r.status === 0) {
+    const st = /^# Task \d+:.*?\((\w+)/m.exec(r.stdout)?.[1];
+    if (st !== "open") problems.push(`temporary exception ${t.re}: task ${t.task} is ${st ?? "unknown"}, not open: translate the leaves or name an open task`);
+  }
+}
+if (list) process.exit(TEMPORARY.length ? 1 : 0);
 for (const p of problems) console.log(`src/locales: ${p}`);
 if (problems.length) console.error(`${problems.length} catalog problem(s).`);
 if (failed || problems.length) process.exit(1);
